@@ -17,7 +17,15 @@ Generated deterministically from `src/data/question-bank.json` via `python3 scri
 - **Chapter routing:** `{1: 147, 2: 102, 3: 124, 5: 386, 6: 103, 7: 105, 8: 26, 209: 37}`
 - **Subject breakdown:** `{'Anatomy': 147, 'Clinical': 37, 'Histology': 102, 'Microbiology': 105, 'Parasitology': 26, 'Pathology': 386, 'Pharmacology': 103, 'Physiology': 124}`
 
+## Validation Results (Verified Read-Only Against `ASU-Medical-Portal` Validators)
+
+- `questionQualityIssues()` across all 1,030 items: **`0` errors**
+- `validateModuleFile()` across all 1,030 items: **`0` errors**
+- Exact `contentFingerprint()` overlap with existing `MUG-3.json` (2,547 items): `0` exact matches (`1` internal batch duplicate kept verbatim; fuzzy/near duplicates should be reviewed later during deduplication)
+
 ## How to Import into `asu.codes` (`ASU-Medical-Portal`)
+
+> **Heads-up from dry-run:** In the current `ASU-Medical-Portal/src/imports/year-3/semester-1/MUG-3.json`, `MUG3-CH1-ANAT-1036` (along with `-1031`..`-1039`) sits in other chapters (`2`, `3`, `5`, `6`), while `import-batch.ts`'s `nextQuestionId()` only scans the target chapter. Before importing, update `nextQuestionId()` to scan across all `bank.chapters` so it doesn't collide on `MUG3-CH1-ANAT-1036`.
 
 1. Copy `MUG-3_batch_2026-12-24_final-urogenital-1-all_1030.json` into the `MUG-3` `_ready/` intake folder:
 
