@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+playwright-report/
+test-results/
+__pycache__/
+*.pyc
+*.pdf

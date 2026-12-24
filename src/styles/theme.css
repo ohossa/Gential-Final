@@ -1,0 +1,420 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-heading: 'Archivo', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-arabic: 'Amiri', Georgia, serif;
+
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--surface);
+  --color-card-elevated: var(--surface-elevated);
+  --color-muted: var(--surface-muted);
+  --color-muted-foreground: var(--fg-muted);
+  --color-border: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-brand: var(--brand);
+  --color-brand-text: var(--brand-text);
+  --color-brand-soft: var(--brand-soft);
+
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-text: var(--success-text);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-text: var(--danger-text);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-warn-text: var(--warn-text);
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f6f7fa;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-muted: #edf0f5;
+  --surface-hover: #f1f4f9;
+  --fg: #0d0f1a;
+  --fg-muted: #525969;
+  --fg-subtle: #606878;
+  --border-subtle: rgba(13, 15, 26, 0.09);
+  --border-strong: rgba(13, 15, 26, 0.18);
+
+  /* Functional layer (Liquid Glass discipline: ONLY floating chrome) */
+  --glass-bg: rgba(246, 247, 250, 0.88);
+  --glass-border: rgba(13, 15, 26, 0.1);
+  --glass-shadow: 0 8px 28px rgba(13, 15, 26, 0.07);
+
+  /* Brand & semantic tokens (matching asu.codes emerald DNA) */
+  --brand: #059669;
+  --brand-hover: #047857;
+  --brand-text: #047857;
+  --brand-soft: rgba(16, 185, 129, 0.11);
+  --focus-ring: #047857;
+
+  --success: #16a34a;
+  --success-soft: #f0fdf4;
+  --success-border: #86efac;
+  --success-text: #166534;
+
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-border: #fca5a5;
+  --danger-text: #991b1b;
+
+  --warn: #d97706;
+  --warn-soft: #fffbeb;
+  --warn-border: #fcd34d;
+  --warn-text: #92400e;
+
+  --shadow-card: 0 1px 2px rgba(13, 15, 26, 0.04), 0 4px 16px rgba(13, 15, 26, 0.04);
+  --shadow-card-hover: 0 8px 28px rgba(13, 15, 26, 0.09);
+
+  /* Subject tokens (light values >= 5.0:1 text on soft pill) */
+  --subj-pathology: #ef4444;
+  --subj-pathology-text: #b91c1c;
+  --subj-pathology-soft: #fef2f2;
+
+  --subj-anatomy: #3b82f6;
+  --subj-anatomy-text: #1d4ed8;
+  --subj-anatomy-soft: #eff6ff;
+
+  --subj-pharmacology: #f97316;
+  --subj-pharmacology-text: #c2410c;
+  --subj-pharmacology-soft: #fff7ed;
+
+  --subj-physiology: #10b981;
+  --subj-physiology-text: #047857;
+  --subj-physiology-soft: #ecfdf5;
+
+  --subj-microbiology: #ec4899;
+  --subj-microbiology-text: #be185d;
+  --subj-microbiology-soft: #fdf2f8;
+
+  --subj-histology: #8b5cf6;
+  --subj-histology-text: #6d28d9;
+  --subj-histology-soft: #f5f3ff;
+
+  --subj-parasitology: #f43f5e;
+  --subj-parasitology-text: #be123c;
+  --subj-parasitology-soft: #fff1f2;
+
+  --subj-clinical: #06b6d4;
+  --subj-clinical-text: #0e7490;
+  --subj-clinical-soft: #ecfeff;
+
+  --subj-predicted: #f59e0b;
+  --subj-predicted-text: #92400e;
+  --subj-predicted-soft: #fffbeb;
+
+  --subj-mock: #6366f1;
+  --subj-mock-text: #3730a3;
+  --subj-mock-soft: #eef2ff;
+
+  --dot-color: rgba(13, 15, 26, 0.055);
+  --scrollbar-track: transparent;
+  --scrollbar-thumb: rgba(13, 15, 26, 0.22);
+  accent-color: var(--brand);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0c0e16;
+  --surface: #141724;
+  --surface-elevated: #1b1f30;
+  --surface-muted: #1e2234;
+  --surface-hover: #21263a;
+  --fg: #f1f3f9;
+  --fg-muted: #a3abc2;
+  --fg-subtle: #96a0ba;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  --glass-bg: rgba(12, 14, 22, 0.86);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+
+  --brand: #10b981;
+  --brand-hover: #34d399;
+  --brand-text: #6ee7b7;
+  --brand-soft: rgba(16, 185, 129, 0.14);
+  --focus-ring: #5eead4;
+
+  --success: #22c55e;
+  --success-soft: rgba(34, 197, 94, 0.13);
+  --success-border: rgba(74, 222, 128, 0.45);
+  --success-text: #86efac;
+
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.13);
+  --danger-border: rgba(248, 113, 113, 0.45);
+  --danger-text: #fca5a5;
+
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.13);
+  --warn-border: rgba(251, 191, 36, 0.42);
+  --warn-text: #fde68a;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.22);
+  --shadow-card-hover: 0 12px 32px rgba(0, 0, 0, 0.42);
+
+  --subj-pathology: #f87171;
+  --subj-pathology-text: #fca5a5;
+  --subj-pathology-soft: rgba(239, 68, 68, 0.15);
+
+  --subj-anatomy: #60a5fa;
+  --subj-anatomy-text: #93c5fd;
+  --subj-anatomy-soft: rgba(59, 130, 246, 0.15);
+
+  --subj-pharmacology: #fb923c;
+  --subj-pharmacology-text: #fdba74;
+  --subj-pharmacology-soft: rgba(249, 115, 22, 0.15);
+
+  --subj-physiology: #34d399;
+  --subj-physiology-text: #6ee7b7;
+  --subj-physiology-soft: rgba(16, 185, 129, 0.15);
+
+  --subj-microbiology: #f472b6;
+  --subj-microbiology-text: #f9a8d4;
+  --subj-microbiology-soft: rgba(236, 72, 153, 0.15);
+
+  --subj-histology: #a78bfa;
+  --subj-histology-text: #c4b5fd;
+  --subj-histology-soft: rgba(139, 92, 246, 0.16);
+
+  --subj-parasitology: #fb7185;
+  --subj-parasitology-text: #fda4af;
+  --subj-parasitology-soft: rgba(244, 63, 94, 0.15);
+
+  --subj-clinical: #22d3ee;
+  --subj-clinical-text: #67e8f9;
+  --subj-clinical-soft: rgba(6, 182, 212, 0.15);
+
+  --subj-predicted: #fbbf24;
+  --subj-predicted-text: #fcd34d;
+  --subj-predicted-soft: rgba(245, 158, 11, 0.15);
+
+  --subj-mock: #818cf8;
+  --subj-mock-text: #a5b4fc;
+  --subj-mock-soft: rgba(99, 102, 241, 0.18);
+
+  --dot-color: rgba(255, 255, 255, 0.045);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.24);
+  accent-color: var(--brand);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--bg);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+
+  button, a, input, select, textarea {
+    font-family: inherit;
+  }
+
+  :where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2.5px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  @media (pointer: coarse) {
+    input, select, textarea {
+      font-size: max(1rem, 16px);
+    }
+  }
+}
+
+/* ── Shared Surface & Functional Layer Utilities ───────── */
+.chrome-glass {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  backdrop-filter: blur(24px) saturate(1.5);
+  -webkit-backdrop-filter: blur(24px) saturate(1.5);
+}
+
+.content-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 22px;
+}
+
+.content-card-interactive {
+  background-color: var(--surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 22px;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 200ms ease,
+              border-color 200ms ease;
+}
+
+.content-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--border-strong);
+}
+
+.content-card-interactive:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.hero-dot-bg {
+  background-image: radial-gradient(circle, var(--dot-color) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native <dialog> styling */
+dialog.app-dialog {
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 24px;
+  background-color: var(--surface-elevated);
+  color: var(--fg);
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.28);
+  max-width: min(94vw, 680px);
+  width: 100%;
+  max-height: min(88dvh, 760px);
+  margin: auto;
+  overflow: hidden;
+}
+
+dialog.app-dialog::backdrop {
+  background-color: rgba(8, 10, 18, 0.56);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Quiet, purposeful feedback motion ──────────────────── */
+@keyframes correctPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.015); }
+  100% { transform: scale(1); }
+}
+
+@keyframes wrongShake {
+  0%, 100% { transform: translateX(0); }
+  22% { transform: translateX(-4px); }
+  48% { transform: translateX(4px); }
+  74% { transform: translateX(-2px); }
+}
+
+@keyframes viewEnter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-correct { animation: correctPop 240ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-wrong { animation: wrongShake 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
+.animate-view-enter { animation: viewEnter 220ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+/* ── Accessibility media queries ────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .chrome-glass {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background-color: var(--surface) !important;
+  }
+  dialog.app-dialog::backdrop {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background-color: rgba(8, 10, 18, 0.78);
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --fg-muted: #272e3d;
+    --border-subtle: rgba(13, 15, 26, 0.28);
+    --border-strong: rgba(13, 15, 26, 0.5);
+  }
+  .dark {
+    --fg-muted: #dde3f0;
+    --border-subtle: rgba(255, 255, 255, 0.28);
+    --border-strong: rgba(255, 255, 255, 0.52);
+  }
+}
+
+@media (forced-colors: active) {
+  :where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline-color: Highlight !important;
+  }
+  .content-card,
+  .content-card-interactive,
+  dialog.app-dialog {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* ── Print-friendly Cram / Study sheets ─────────────────── */
+@media print {
+  header, nav, .no-print, [data-print-hide] {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .content-card {
+    box-shadow: none !important;
+    border: 1px solid #d1d5db !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

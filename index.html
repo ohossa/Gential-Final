@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f7fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0e16" media="(prefers-color-scheme: dark)" />
+    <title>FINAL UROGENITAL 1 — Genital System Question Bank &amp; Mock Exams</title>
+    <meta
+      name="description"
+      content="Interactive study portal for Ain Shams University Faculty of Medicine Year 3 — 1,030 pure Genital System & Breast questions (694 MCQs, 315 essays, 21 integrated cases) and 3 full simulated mock exams."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FINAL UROGENITAL 1 — 1,030+ Genital Question Bank &amp; 3 Mock Exams" />
+    <meta property="og:description" content="100% pure Genital System & Breast bank aligned to the 45-mark blueprint. Interactive MCQs, self-graded essays, integrated cases, and 3 timed mock exams." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('ug1-theme');
+          var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = pref === 'dark' ? true : pref === 'light' ? false : sysDark;
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
