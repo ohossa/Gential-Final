@@ -21,6 +21,7 @@ export function SearchDialog({
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const activeItemRef = useRef<HTMLButtonElement>(null);
   const [query, setQuery] = useState('');
   const [kind, setKind] = useState('all');
   const [subject, setSubject] = useState('all');
@@ -43,6 +44,10 @@ export function SearchDialog({
   useEffect(() => {
     setActiveIdx(0);
   }, [query, subject, kind]);
+
+  useEffect(() => {
+    activeItemRef.current?.scrollIntoView({ block: 'nearest' });
+  }, [activeIdx]);
 
   const openResult = (r: SearchResult) => {
     onClose();
@@ -182,6 +187,7 @@ export function SearchDialog({
               {results.map((r, i) => (
                 <li key={`${r.kind}-${r.id}`}>
                   <button
+                    ref={i === activeIdx ? activeItemRef : undefined}
                     type="button"
                     onClick={() => openResult(r)}
                     onMouseEnter={() => setActiveIdx(i)}

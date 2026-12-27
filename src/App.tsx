@@ -38,6 +38,8 @@ export function App() {
   const [activeSession, setActiveSession] = useState<ActiveSession | null>(() =>
     loadActiveSession(),
   );
+  // Isolated single-item session for #/item/:id so opening search/recall links never wipes an unfinished drill
+  const [itemSession, setItemSession] = useState<ActiveSession | null>(null);
   const [themePref, setThemePref] = useState<ThemePref>(() => loadThemePref());
   const [soundEnabled, setSoundEnabled] = useState<boolean>(() => loadSoundEnabled());
   const [searchOpen, setSearchOpen] = useState(false);
@@ -115,11 +117,11 @@ export function App() {
     [],
   );
 
-  // If user opens a direct #/item/:id link (from search or recall tracker), spin up a single-item view
+  // If user opens a direct #/item/:id link (from search or recall tracker), run it in isolated ephemeral state
   const itemRouteObj = route.page === 'item' ? ITEM_BY_ID.get(route.itemId) : undefined;
   useEffect(() => {
     if (route.page === 'item' && itemRouteObj) {
-      setActiveSession({
+      setItemSession({
         id: `item-${itemRouteObj.id}-${Date.now()}`,
         title: `${itemRouteObj.subjectLabel} · ${itemRouteObj.code}`,
         subtitle: itemRouteObj.topic,
@@ -133,6 +135,8 @@ export function App() {
         submitted: false,
         startedAt: Date.now(),
       });
+    } else if (route.page !== 'item') {
+      setItemSession(null);
     }
   }, [route, itemRouteObj]);
 
@@ -150,8 +154,10 @@ export function App() {
   }, []);
 
   const handleFinishSession = useCallback(() => {
-    if (!activeSession) return;
-    const items = activeSession.itemIds
+    const isItemView = route.page === 'item';
+    const current = isItemView ? itemSession : activeSession;
+    if (!current || current.submitted) return;
+    const items = current.itemIds
       .map((id) => ITEM_BY_ID.get(id))
       .filter((x): x is NonNullable<typeof x> => Boolean(x));
 
@@ -160,12 +166,12 @@ export function App() {
     const missedIds: string[] = [];
 
     for (const item of items) {
-      const a = activeSession.answers[item.id];
+      const a = current.answers[item.id];
       if (item.type === 'mcq') {
         const isCorrect = a?.selectedIndex === item.correctIndex;
         if (isCorrect) correct += 1;
         else missedIds.push(item.id);
-        if (activeSession.mode === 'exam' && a?.selectedIndex !== undefined) {
+        if (current.mode === 'exam' && a?.selectedIndex !== undefined) {
           nextProgress = recordItemAttempt(
             nextProgress,
             item.id,
@@ -183,26 +189,36 @@ export function App() {
     const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
 
     nextProgress = appendHistory(nextProgress, {
-      id: `hist-${Date.now()}`,
+      id: `hist-${current.id}`,
       kind: 'drill',
-      title: activeSession.title,
-      subtitle: activeSession.subtitle,
-      subjectId: activeSession.subjectId,
+      title: current.title,
+      subtitle: current.subtitle,
+      subjectId: current.subjectId,
       score: correct,
       total,
       percent,
-      durationSeconds: activeSession.elapsedSeconds,
+      durationSeconds: current.elapsedSeconds,
       completedAt: Date.now(),
       missedIds,
     });
     setProgress(nextProgress);
-    setActiveSession({ ...activeSession, submitted: true });
+    if (isItemView) {
+      setItemSession({ ...current, submitted: true });
+    } else {
+      setActiveSession({ ...current, submitted: true });
+    }
     playFeedback('complete', soundEnabled);
     window.scrollTo({ top: 0, behavior: 'auto' });
-  }, [activeSession, progress, soundEnabled]);
+  }, [activeSession, itemSession, progress, route.page, soundEnabled]);
 
   const handleTickTimer = useCallback(() => {
     setActiveSession((prev) =>
+      prev && !prev.submitted ? { ...prev, elapsedSeconds: prev.elapsedSeconds + 1 } : prev,
+    );
+  }, []);
+
+  const handleTickItemTimer = useCallback(() => {
+    setItemSession((prev) =>
       prev && !prev.submitted ? { ...prev, elapsedSeconds: prev.elapsedSeconds + 1 } : prev,
     );
   }, []);
@@ -243,13 +259,14 @@ export function App() {
 
       {route.page === 'subject' && (
         <SubjectView
+          key={route.subjectId}
           subjectId={route.subjectId}
           progress={progress}
           onStartSession={startSession}
         />
       )}
 
-      {(route.page === 'study' || (route.page === 'item' && itemRouteObj)) && activeSession && (
+      {route.page === 'study' && activeSession && (
         <QuizView
           session={activeSession}
           progress={progress}
@@ -274,6 +291,32 @@ export function App() {
               subtitle: `${missedIds.length} items to master`,
               backRoute: activeSession.backRoute,
               subjectId: activeSession.subjectId,
+              itemIds: missedIds,
+            })
+          }
+        />
+      )}
+
+      {route.page === 'item' && itemRouteObj && itemSession && (
+        <QuizView
+          session={itemSession}
+          progress={progress}
+          onUpdateSession={setItemSession}
+          onTickTimer={handleTickItemTimer}
+          onRecordAttempt={handleRecordAttempt}
+          onToggleFlag={handleToggleFlag}
+          onFinishSession={handleFinishSession}
+          onExit={() => {
+            const back = itemSession.backRoute;
+            setItemSession(null);
+            navigate(back);
+          }}
+          onRetryMissed={(missedIds) =>
+            startSession({
+              title: `Retry Missed — ${itemSession.title}`,
+              subtitle: `${missedIds.length} items to master`,
+              backRoute: itemSession.backRoute,
+              subjectId: itemSession.subjectId,
               itemIds: missedIds,
             })
           }
@@ -309,11 +352,11 @@ export function App() {
         <MockRunnerView
           key={route.form}
           form={route.form}
-          onSaveMockResult={({ form, title, score, total, durationSeconds }) => {
+          onSaveMockResult={({ form, title, score, total, durationSeconds, historyId }) => {
             const percent = total > 0 ? Math.round((score / total) * 100) : 0;
             setProgress((prev) =>
               appendHistory(prev, {
-                id: `mock-${form}-${Date.now()}`,
+                id: historyId,
                 kind: 'mock',
                 mockForm: form,
                 title,

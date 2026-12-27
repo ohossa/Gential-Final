@@ -46,6 +46,7 @@ export function QuizView({
 }) {
   const [showTimer, setShowTimer] = useState(true);
   const [mapOpen, setMapOpen] = useState(false);
+  const [confirmFinish, setConfirmFinish] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'correct' | 'wrong' | 'flagged'>('all');
   const mapDialogRef = useRef<HTMLDialogElement>(null);
 
@@ -57,7 +58,8 @@ export function QuizView({
     [session.itemIds],
   );
 
-  const currentItem = items[session.currentIndex];
+  const safeIndex = items.length > 0 ? Math.min(Math.max(0, session.currentIndex), items.length - 1) : 0;
+  const currentItem = items[safeIndex];
   const currentAns = currentItem ? session.answers[currentItem.id] : undefined;
   const flagSet = useMemo(() => new Set(progress.flagged), [progress.flagged]);
 
@@ -76,46 +78,49 @@ export function QuizView({
     if (!mapOpen && d.open) d.close();
   }, [mapOpen]);
 
-  // Keyboard shortcuts
-  useEffect(() => {
+  // Keep keyboard handler fresh without re-attaching listeners on 1-second timer ticks
+  const keyHandlerRef = useRef<(e: KeyboardEvent) => void>(() => {});
+  keyHandlerRef.current = (e: KeyboardEvent) => {
     if (session.submitted || !currentItem || mapOpen) return;
-    const onKey = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement | null;
-      const typing =
-        target &&
-        (target.tagName === 'TEXTAREA' ||
-          target.tagName === 'INPUT' ||
-          target.tagName === 'SELECT');
-      const onButton = target?.tagName === 'BUTTON' || target?.tagName === 'A';
-      if (e.metaKey || e.ctrlKey || e.altKey || typing) return;
+    const target = e.target as HTMLElement | null;
+    const typing =
+      target &&
+      (target.tagName === 'TEXTAREA' ||
+        target.tagName === 'INPUT' ||
+        target.tagName === 'SELECT');
+    const onButton = target?.tagName === 'BUTTON' || target?.tagName === 'A';
+    if (e.metaKey || e.ctrlKey || e.altKey || typing) return;
 
-      const key = e.key.toLowerCase();
-      if (key === 'arrowright') {
+    const key = e.key.toLowerCase();
+    if (key === 'arrowright') {
+      e.preventDefault();
+      goTo(Math.min(items.length - 1, safeIndex + 1));
+    } else if (key === 'arrowleft') {
+      e.preventDefault();
+      goTo(Math.max(0, safeIndex - 1));
+    } else if (key === 'f') {
+      e.preventDefault();
+      onToggleFlag(currentItem.id);
+    } else if (key === 'enter' && !onButton && currentAns && (currentAns.selectedIndex !== undefined || currentAns.selfGrade)) {
+      e.preventDefault();
+      if (safeIndex < items.length - 1) goTo(safeIndex + 1);
+    } else if (currentItem.type === 'mcq' && (session.mode === 'exam' || currentAns?.selectedIndex === undefined)) {
+      const idx = 'abcde'.indexOf(key) >= 0 ? 'abcde'.indexOf(key) : '12345'.indexOf(key);
+      if (idx >= 0 && idx < currentItem.options.length) {
         e.preventDefault();
-        goTo(Math.min(items.length - 1, session.currentIndex + 1));
-      } else if (key === 'arrowleft') {
-        e.preventDefault();
-        goTo(Math.max(0, session.currentIndex - 1));
-      } else if (key === 'f') {
-        e.preventDefault();
-        onToggleFlag(currentItem.id);
-      } else if (key === 'enter' && !onButton && currentAns && (currentAns.selectedIndex !== undefined || currentAns.selfGrade)) {
-        e.preventDefault();
-        if (session.currentIndex < items.length - 1) goTo(session.currentIndex + 1);
-      } else if (currentItem.type === 'mcq' && (session.mode === 'exam' || currentAns?.selectedIndex === undefined)) {
-        const idx = 'abcde'.indexOf(key) >= 0 ? 'abcde'.indexOf(key) : '12345'.indexOf(key);
-        if (idx >= 0 && idx < currentItem.options.length) {
-          e.preventDefault();
-          selectMcq(currentItem, idx);
-        }
-      } else if (currentItem.type === 'essay' && (key === 'r' || (key === ' ' && !onButton))) {
-        e.preventDefault();
-        revealEssay(currentItem.id);
+        selectMcq(currentItem, idx);
       }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  });
+    } else if (currentItem.type === 'essay' && (key === 'r' || (key === ' ' && !onButton))) {
+      e.preventDefault();
+      revealEssay(currentItem.id);
+    }
+  };
+
+  useEffect(() => {
+    const listener = (e: KeyboardEvent) => keyHandlerRef.current(e);
+    window.addEventListener('keydown', listener);
+    return () => window.removeEventListener('keydown', listener);
+  }, []);
 
   const goTo = (index: number) => {
     onUpdateSession((prev) => (prev ? { ...prev, currentIndex: index } : prev));
@@ -763,20 +768,43 @@ export function QuizView({
             })}
           </div>
         </div>
-        <div className="flex items-center justify-between border-t border-[var(--border-subtle)] px-5 py-3">
+        <div className="flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] px-5 py-3">
+          {!confirmFinish ? (
+            <button
+              type="button"
+              onClick={() => setConfirmFinish(true)}
+              className="min-h-[42px] rounded-full bg-[var(--brand)] px-5 text-xs font-bold text-white cursor-pointer"
+            >
+              Finish &amp; Score Now
+            </button>
+          ) : (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setConfirmFinish(false);
+                  setMapOpen(false);
+                  onFinishSession();
+                }}
+                className="min-h-[42px] rounded-full bg-[var(--danger)] px-4 text-xs font-bold text-white cursor-pointer"
+              >
+                Confirm Finish
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmFinish(false)}
+                className="min-h-[42px] rounded-full border border-[var(--border-subtle)] px-3.5 text-xs font-semibold text-[var(--fg)] cursor-pointer"
+              >
+                Keep Going
+              </button>
+            </div>
+          )}
           <button
             type="button"
             onClick={() => {
+              setConfirmFinish(false);
               setMapOpen(false);
-              onFinishSession();
             }}
-            className="min-h-[42px] rounded-full bg-[var(--brand)] px-5 text-xs font-bold text-white cursor-pointer"
-          >
-            Finish &amp; Score Now
-          </button>
-          <button
-            type="button"
-            onClick={() => setMapOpen(false)}
             className="min-h-[42px] rounded-full border border-[var(--border-subtle)] px-4 text-xs font-semibold text-[var(--fg)] cursor-pointer"
           >
             Close

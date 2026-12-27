@@ -18,7 +18,22 @@ export function CasesView({
   const [poolFilter, setPoolFilter] = useState<'all' | 'official' | 'predicted'>('all');
   const [selectedId, setSelectedId] = useState<string | null>(initialCaseId ?? null);
   const [revealedParts, setRevealedParts] = useState<Record<string, boolean>>({});
-  const [drafts, setDrafts] = useState<Record<string, string>>({});
+  const [drafts, setDrafts] = useState<Record<string, string>>(() => {
+    try {
+      const raw = localStorage.getItem('ug1-case-drafts-v1');
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+    } catch {
+      return {};
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('ug1-case-drafts-v1', JSON.stringify(drafts));
+    } catch {}
+  }, [drafts]);
 
   useEffect(() => {
     setSelectedId(initialCaseId ?? null);
@@ -33,6 +48,27 @@ export function CasesView({
   const activeCase: CaseItem | undefined = selectedId
     ? BANK.cases.find((c) => c.id === selectedId)
     : undefined;
+
+  if (selectedId && !activeCase) {
+    return (
+      <div className="mx-auto max-w-2xl px-4 py-16 text-center space-y-4">
+        <h1 className="text-2xl font-bold m-0 text-[var(--fg)]">Case not found</h1>
+        <p className="text-sm text-[var(--fg-muted)] m-0">
+          No clinical case matches <code className="text-[var(--fg)]">{selectedId}</code>.
+        </p>
+        <button
+          type="button"
+          onClick={() => {
+            setSelectedId(null);
+            navigate('#/cases');
+          }}
+          className="min-h-[44px] rounded-full bg-[var(--brand)] px-6 text-sm font-bold text-white cursor-pointer"
+        >
+          Back to All Cases
+        </button>
+      </div>
+    );
+  }
 
   if (activeCase) {
     const cp = progress.cases[activeCase.id];

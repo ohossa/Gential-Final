@@ -13,7 +13,12 @@ export type AppRoute =
 export function parseHash(hash: string): AppRoute {
   const clean = hash.replace(/^#/, '').replace(/^\/+/, '');
   if (!clean) return { page: 'home' };
-  const parts = clean.split('/').map((p) => decodeURIComponent(p));
+  let parts: string[];
+  try {
+    parts = clean.split('/').map((p) => decodeURIComponent(p));
+  } catch {
+    return { page: 'home' };
+  }
   const [head, arg] = parts;
 
   if (head === 'subject' && arg) return { page: 'subject', subjectId: arg };

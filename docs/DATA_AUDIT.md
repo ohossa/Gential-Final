@@ -19,11 +19,11 @@ The 2019 Paper 2 Recall Tracker table in the PDF contains 22 items. Five rows ha
 
 | Row | Focus | PDF Label | Verified Item |
 | :---: | :--- | :--- | :--- |
-| `#1` | *(see tracker)* | `Micro MCQ #16` | `microbiology-m-q14` (`Q14`) |
-| `#2` | *(see tracker)* | `Micro MCQ #17` | `microbiology-m-q15` (`Q15`) |
-| `#3` | *(see tracker)* | `Micro MCQ #18` | `microbiology-m-q16` (`Q16`) |
-| `#9` | Preterm labor | `Para MCQ #4` | `parasitology-e-tv3` (`TV3`, essay) |
-| `#17` | *(see tracker)* | `Micro MCQ #10` | `microbiology-m-q8` (`Q8`) |
+| `#1` | 36-week pregnant woman, +ve Streptococcus agalactiae | `Micro MCQ #16` | `microbiology-m-q14` (`Q14`) |
+| `#2` | Infant with conjunctivitis (ophthalmia neonatorum) | `Micro MCQ #17` | `microbiology-m-q15` (`Q15`) |
+| `#3` | Rubella infection in 1st trimester — highest fetal risk | `Micro MCQ #18` | `microbiology-m-q16` (`Q16`) |
+| `#9` | Trichomonas vaginalis complication in pregnancy | `Para MCQ #4` | `parasitology-e-tv3` (`TV3`, essay) |
+| `#17` | Latent syphilis in pregnancy (original note: ampicillin) | `Micro MCQ #10` | `microbiology-m-q8` (`Q8`) |
 
 ## Preserved Source-PDF Quirks (`sourceNote` / `blueprintNote`)
 
@@ -35,7 +35,11 @@ No printed answers or marks were silently rewritten. Known ambiguities from the 
 4. **`predicted-m-m31`:** Mid-stem self-correction from `ovarian tumor` to `BREAST condition` (`blue-dome cysts` belongs to fibrocystic disease of the breast).
 5. **`predicted-p-case-10` & `predicted-p-case-10-genital`:** Both predicted cases are labeled `P-Case 10` in the PDF (and `P-Case 2` is skipped); both are preserved intact with distinct IDs.
 6. **Mock Form C (`mock-c`):** Individual printed essay mark badges sum to `27 Marks` (`7 Patho + 7 Anat + 6 Pharma + 7 Minor`), giving a raw total of `47 Marks`, while the PDF rubric header prints `25M` / `45*`.
-7. **Mock Form C Essay #13 (`mock-c-e-minor-5`):** PDF key summarizes proliferative vs. secretory endometrial changes without listing the 3 uterine wall layers (endometrium, myometrium, perimetrium).
+7. **Mock Form C Essay #14 (`mock-c-e-minor-5`):** PDF key summarizes proliferative vs. secretory endometrial changes without listing the 3 uterine wall layers (endometrium, myometrium, perimetrium).
+
+## Post-Extraction Adversarial Medical Audit (2026-12-24)
+
+Following a 6-agent read-only audit of all questions, critical/high medical inaccuracies (e.g., `tunica vaginalis` vs `albuginea`, sacral `S2–S4` erection outflow, LH peak vs surge onset, Colles' vs Scarpa's fascia, colostrum lactose/fat, orchiopexy 6–18 mo guideline, fertilin oolemma binding, ergot 2nd-line framing, rifampicin + POP contraindication, abiraterone vs apalutamide, metronidazole safety in pregnancy, gonadorelin vs leuprolide, GBS `36–37 6/7` wk window & 81% stat, invasive mole metastasis, PCOS anovulation, ILC Case 6 spread, penile vs urethral SCC, valacyclovir 1st-episode dose, and ampicillin latent syphilis note) were corrected directly in `src/data/question-bank.json` and mirrored into `ASU-Medical-Portal` `MUG-3.json` via `scripts/audit_fixes.py`, with transparent `sourceNote` annotations where the original PDF wording differed.
 
 ## Safe Formatting
 

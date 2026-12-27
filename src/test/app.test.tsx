@@ -144,4 +144,70 @@ describe('App end-to-end study flows', () => {
     const after = JSON.parse(localStorage.getItem('ug1-progress-v1') || '{}');
     expect(Object.keys(after.items)).toHaveLength(0);
   });
+
+  it('preserves active study session when opening a direct #/item/:id link', async () => {
+    const firstMcq = BANK.mcqs[0];
+    const savedSession = {
+      id: 'sess-keep-me',
+      title: 'Keep Me Alive',
+      subtitle: 'Pathology Drill',
+      backRoute: '#/subject/pathology',
+      subjectId: 'pathology',
+      itemIds: [BANK.mcqs[0].id, BANK.mcqs[1].id],
+      mode: 'study',
+      currentIndex: 0,
+      answers: {},
+      elapsedSeconds: 42,
+      submitted: false,
+      startedAt: Date.now(),
+    };
+    localStorage.setItem('ug1-active-session-v1', JSON.stringify(savedSession));
+    window.location.hash = `#/item/${encodeURIComponent(firstMcq.id)}`;
+    render(<App />);
+
+    expect(await screen.findByText(firstMcq.question)).toBeInTheDocument();
+    const stillSaved = JSON.parse(localStorage.getItem('ug1-active-session-v1') || '{}');
+    expect(stillSaved.id).toBe('sess-keep-me');
+    expect(stillSaved.itemIds).toHaveLength(2);
+  });
+
+  it('expands CramView to all items when printing instead of truncating at 60', async () => {
+    window.location.hash = '#/cram';
+    render(<App />);
+    expect(await screen.findByRole('heading', { name: /Rapid Cram & Print Sheet/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Load More/i })).toBeInTheDocument();
+
+    fireEvent(window, new Event('beforeprint'));
+    expect(screen.queryByRole('button', { name: /Load More/i })).not.toBeInTheDocument();
+    fireEvent(window, new Event('afterprint'));
+    expect(screen.getByRole('button', { name: /Load More/i })).toBeInTheDocument();
+  });
+
+  it('shows not-found view for invalid #/cases/:id and survives malformed hash / backup JSON', async () => {
+    localStorage.setItem(
+      'ug1-progress-v1',
+      JSON.stringify({ version: 1, items: { bad: null, good: { status: 'correct', attempts: 1, lastSeenAt: 1 } }, cases: { x: null } }),
+    );
+    window.location.hash = '#/cases/does-not-exist';
+    render(<App />);
+    expect(await screen.findByRole('heading', { name: /Case not found/i })).toBeInTheDocument();
+
+    window.location.hash = '#/item/%E0%A4%A';
+    fireEvent(window, new HashChangeEvent('hashchange'));
+    expect(await screen.findByRole('heading', { name: /FINAL UROGENITAL 1/i })).toBeInTheDocument();
+  });
+
+  it('resets subject filters when switching directly between subjects', async () => {
+    const user = userEvent.setup();
+    window.location.hash = '#/subject/pathology';
+    render(<App />);
+
+    await user.click(await screen.findByRole('button', { name: /MCQs \(201\)/i }));
+    expect(screen.getByRole('button', { name: /MCQs \(201\)/i })).toHaveAttribute('aria-pressed', 'true');
+
+    window.location.hash = '#/subject/anatomy';
+    fireEvent(window, new HashChangeEvent('hashchange'));
+    expect(await screen.findByRole('heading', { name: 'Anatomy' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^All \(122\)/i })).toHaveAttribute('aria-pressed', 'true');
+  });
 });

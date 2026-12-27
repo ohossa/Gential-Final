@@ -142,7 +142,7 @@ export function shuffleCopy<T>(items: T[]): T[] {
 }
 
 export interface SearchResult {
-  kind: 'mcq' | 'essay' | 'case' | 'mock-mcq' | 'mock-essay' | 'recall';
+  kind: 'mcq' | 'essay' | 'case' | 'mock-mcq' | 'mock-essay';
   id: string;
   code: string;
   subject: string;

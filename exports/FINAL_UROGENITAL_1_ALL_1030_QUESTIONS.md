@@ -8,12 +8,11 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 | :--- | :---: | :---: |
 | Pathology | `5` | 386 |
 | Anatomy | `1` | 147 |
-| Pharmacology | `6` | 103 |
+| Pharmacology | `6` | 112 |
 | Physiology | `3` | 124 |
-| Microbiology | `7` | 105 |
+| Microbiology | `7` | 129 |
 | Histology | `2` | 102 |
-| Parasitology | `8` | 26 |
-| Clinical | `209` | 37 |
+| Parasitology | `8` | 30 |
 
 ---
 
@@ -88,7 +87,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Mention the microscopic features of fibrocystic disease of the breast.
 
-- **Model Answer:** 1. Cysts: Dilated ducts forming 'blue-dome cysts'. | 2. Fibrosis: Increased dense fibrous stroma. | 3. Adenosis / Hyperplasia: Increased number of acini or epithelial layers. | 4. Apocrine metaplasia: Large cells with granular eosinophilic cytoplasm.
+- **Model Answer:** 4 hallmark microscopic features of fibrocystic change: (1) Cyst formation (blue-dome cysts) with apocrine metaplasia, (2) Stromal fibrosis (with scattered lymphocytes), (3) Adenosis (sclerosing adenosis mimics carcinoma but preserves myoepithelial layer), (4) Ductal epithelial hyperplasia (± atypia — atypical hyperplasia increases breast cancer risk).
 
 
 **[P1] (1.5M) ** — _Diseases of Scrotal Sac & Testis_ (PDF p.4)
@@ -151,14 +150,14 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** List risk factors of testicular tumors.
 
-- **Model Answer:** Cryptorchidism, isochromosome 12p [i(12p)], ITGCN (in situ lesion), intersex syndrome.
+- **Model Answer:** Risk factors: cryptorchidism (most important), prior contralateral germ cell tumor, family history, disorders of sex development/gonadal dysgenesis, and Klinefelter syndrome (mediastinal GCTs). | Precursor & genetic findings (not risk factors): GCNIS (formerly ITGCN) and isochromosome 12p — i(12p).
 
 
 **[P10] (1.5M) ** — _Diseases of Scrotal Sac & Testis_ (PDF p.6)
 
-- **Q:** All testicular tumors are malignant except...
+- **Q:** All testicular germ cell tumors are malignant except...
 
-- **Model Answer:** Mature teratoma in children.
+- **Model Answer:** Mature teratoma in prepubertal children (postpubertal mature teratomas behave as malignant; note non-germ-cell sex cord–stromal tumors such as Leydig/Sertoli tumors are mostly benign).
 
 
 **[P11] (1.5M) ** — _Diseases of Scrotal Sac & Testis_ (PDF p.6)
@@ -186,7 +185,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Tumor markers of testicular germ cell tumors.
 
-- **Model Answer:** Seminoma: 10% hCG. Yolk sac: 90% AFP. Choriocarcinoma: 100% hCG. Mixed: 90% hCG/AFP. Embryonal & teratoma: negative.
+- **Model Answer:** Pure seminoma: never elevates AFP (~10–15% mildly ↑ β-hCG). Yolk sac tumor: markedly ↑ AFP. Choriocarcinoma: markedly ↑ β-hCG. Pure teratoma: negative. Embryonal carcinoma: usually negative or mildly ↑ AFP/β-hCG. LDH correlates with overall germ cell tumor burden.
 
 
 **[P15] (1.5M) ** — _Diseases of Scrotal Sac & Testis_ (PDF p.7)
@@ -200,7 +199,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Hormones from Sertoli vs. Leydig cell tumors.
 
-- **Model Answer:** Sertoli: estrogen. Leydig: testosterone.
+- **Model Answer:** Leydig cell tumor: secretes androgens (and/or estrogens → gynecomastia in adults, precocious puberty in boys). Sertoli cell tumor: usually hormonally silent (rarely secretes estrogen or androgen).
 
 
 **[P17] (1.5M) ** — _Diseases of Scrotal Sac & Testis_ (PDF p.7)
@@ -221,7 +220,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Pathogenesis of BPH.
 
-- **Model Answer:** ↑ 5α-reductase converts testosterone -> DHT -> androgen receptor activates growth factors -> hyperplasia of glands & fibromuscular stroma in central/transition zone.
+- **Model Answer:** Transition zone (periurethral region; median & lateral lobes) hyperplasia driven by dihydrotestosterone (DHT), produced from testosterone by prostatic stromal 5α-reductase (type II); stromal growth factors induce nodular epithelial & stromal proliferation causing urethral compression.
 
 
 **[P20] (1.5M) ** — _Diseases of Prostate_ (PDF p.7)
@@ -277,7 +276,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Hormone-dependent prostate cancer treatment basis.
 
-- **Model Answer:** Orchiectomy and estrogen/antiandrogen administration.
+- **Model Answer:** Androgen deprivation therapy (ADT): surgical orchiectomy or medical castration with GnRH agonists (with initial antiandrogen flare blockade) or GnRH antagonists, plus AR antagonists/CYP17A1 inhibitors. (Historic estrogen therapy is obsolete due to thromboembolic risk.)
 
 
 **[P28] (1.5M) ** — _Diseases of Prostate_ (PDF p.9)
@@ -291,7 +290,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Marker of spread vs. bone metastasis in prostate cancer.
 
-- **Model Answer:** Spread: acid phosphatase. Bone metastasis: acid & alkaline phosphatase.
+- **Model Answer:** PSA (prostate-specific antigen): primary serum marker for screening/monitoring response & recurrence. Prostatic acid phosphatase (PAP): legacy/obsolete marker. Alkaline phosphatase: non-specific marker of osteoblastic bone turnover (also elevated in liver disease).
 
 
 **[P30] (1.5M) ** — _Diseases of Vulva & Vagina_ (PDF p.9)
@@ -326,7 +325,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** HPV types in condyloma acuminatum vs. VIN.
 
-- **Model Answer:** Condyloma: HPV 6, 11. VIN: HPV 16.
+- **Model Answer:** High-risk HPV (especially HPV-16, also 18, 31, 33) — usual/warty/basaloid VIN; or differentiated VIN (chronic lichen sclerosus, HPV-independent, TP53).
 
 
 **[P35] (1.5M) ** — _Diseases of Vulva & Vagina_ (PDF p.10)
@@ -340,14 +339,14 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Causes of vaginitis.
 
-- **Model Answer:** Disturbed flora (loss of Döderlein bacilli), monilial (Candida), trichomonal.
+- **Model Answer:** Disturbed vaginal flora — loss of Lactobacilli (Döderlein bacilli) replaced by Gardnerella vaginalis & anaerobes (bacterial vaginosis), causing elevated pH (>4.5) and fishy amine odor.
 
 
 **[P37] (1.5M) ** — _Diseases of Vulva & Vagina_ (PDF p.10)
 
 - **Q:** Microscopic picture of sarcoma botryoides.
 
-- **Model Answer:** Embryonal rhabdomyosarcoma with myxomatous areas.
+- **Model Answer:** Embryonal rhabdomyosarcoma beneath intact stratified squamous vaginal epithelium showing a dense subepithelial 'cambium layer' of malignant rhabdomyoblasts, loose myxomatous stroma, and eosinophilic 'strap cells' with cross-striations.
 
 
 **[P38] (1.5M) ** — _Diseases of Vulva & Vagina_ (PDF p.10)
@@ -403,7 +402,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Sites/types of endometriosis.
 
-- **Model Answer:** Pelvic: ovary (chocolate cyst), cervix, ligaments, tubes, vagina, peritoneum, rectovaginal septum.
+- **Model Answer:** Pelvic: ovaries (chocolate cyst/endometrioma), uterosacral ligaments, pouch of Douglas, fallopian tubes, uterine serosa. | Extrapelvic: bowel/appendix, bladder, surgical scars (e.g. C-section), umbilicus, and rarely pleura/lung.
 
 
 **[P46] (1.5M) ** — _Diseases of Body of Uterus_ (PDF p.12)
@@ -417,14 +416,14 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Causes of endometrial hyperplasia.
 
-- **Model Answer:** Unopposed estrogen: anovulation/persistent Graafian follicle, exogenous steroids, estrogenic ovarian tumors (PCOS, granulosa-theca), nulliparity, obesity.
+- **Model Answer:** Unopposed estrogen exposure: chronic anovulation (PCOS, persistent Graafian follicle), exogenous estrogen / tamoxifen, estrogen-secreting ovarian tumors (granulosa-theca cell tumors), and obesity (peripheral adipose aromatization).
 
 
 **[P48] (1.5M) ** — _Diseases of Body of Uterus_ (PDF p.12)
 
 - **Q:** Microscopic picture of endometrial hyperplasia.
 
-- **Model Answer:** Without atypia vs. with atypia (EIN). Simple: cystic dilatation (Swiss cheese). Complex: crowded back-to-back glands with outpouching.
+- **Model Answer:** Modern WHO 2-tier system: (1) Hyperplasia without atypia (↑ gland-to-stroma ratio, dilated/crowded glands, low ~1–3% progression). (2) Atypical hyperplasia / EIN (back-to-back glands + cytologic atypia: enlarged rounded nuclei, loss of polarity, prominent nucleoli; ~25–30% cancer risk).
 
 
 **[P49] (1.5M) ** — _Diseases of Body of Uterus_ (PDF p.12)
@@ -487,7 +486,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Causes of abnormal uterine bleeding by age.
 
-- **Model Answer:** Prepuberty: precocious puberty. Adolescence: anovulation. Reproductive: anovulation, organic lesions, pregnancy complications. Perimenopausal: anovulation/organic. Postmenopausal: organic lesions/atrophy.
+- **Model Answer:** Anovulation / precocious puberty; always rule out organic causes including vaginal foreign body, vulvovaginitis, trauma, or sarcoma botryoides.
 
 
 **[P58] (1.5M) ** — _Gestational Trophoblastic Disease (GTD)_ (PDF p.14)
@@ -501,7 +500,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Complete mole fertilization mechanism.
 
-- **Model Answer:** Empty/dead egg fertilized by 2 sperms (or duplicated single sperm; 46,XX diploid).
+- **Model Answer:** 85–90%: single sperm fertilizing an empty ovum with duplication of paternal chromosomes (46,XX diploid). 10–15%: dispermy fertilizing an empty ovum (46,XX or 46,XY diploid). All chromosomes are paternally derived (androgenetic).
 
 
 **[P60] (1.5M) ** — _Gestational Trophoblastic Disease (GTD)_ (PDF p.14)
@@ -536,7 +535,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Write short notes on invasive mole.
 
-- **Model Answer:** Complete mole penetrating myometrium/perforating wall; no distant mets like choriocarcinoma; causes bleeding, rupture & high hCG.
+- **Model Answer:** Complete mole penetrating the myometrium (and potentially perforating the uterine wall). It may occasionally embolize/metastasize to the lungs or vagina (hydropic villi persist, unlike choriocarcinoma), causes bleeding, rupture, and persistently high β-hCG, and carries a far better prognosis/chemo-response than choriocarcinoma.
 
 
 **[P65] (1.5M) ** — _Gestational Trophoblastic Disease (GTD)_ (PDF p.15)
@@ -592,7 +591,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Current primary origin for high-grade ovarian serous carcinoma.
 
-- **Model Answer:** Primary adenocarcinoma/STIC in fallopian tube.
+- **Model Answer:** Serous tubal intraepithelial carcinoma (STIC) arising in the distal fallopian tube fimbriae (precursor to many high-grade serous ovarian carcinomas, not itself invasive).
 
 
 **[P73] (1.5M) ** — _Diseases of Fallopian Tube & Ovaries_ (PDF p.16)
@@ -641,14 +640,14 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Microscopic picture of PCOS.
 
-- **Model Answer:** Thickened tunica albuginea, multiple cystic follicles with hyperplastic luteinized theca interna; NO corpora lutea or albicans.
+- **Model Answer:** Enlarged ovaries with thickened gray-white capsule/cortex, multiple subcapsular follicular cysts with hyperplastic luteinized theca interna, and rare/absent corpora lutea or corpora albicantia (due to oligo-/anovulation).
 
 
 **[P80] (1.5M) ** — _Diseases of Fallopian Tube & Ovaries_ (PDF p.17)
 
 - **Q:** Clinical manifestations of PCOS.
 
-- **Model Answer:** Hyperestrinism (endometrial hyperplasia/AUB), Stein-Leventhal syndrome, sterility, 2ry amenorrhea, virilism/hirsutism.
+- **Model Answer:** Anovulation, oligomenorrhea/amenorrhea, infertility, hirsutism, acne, obesity/insulin resistance, and enlarged polycystic ovaries (historically termed Stein–Leventhal syndrome).
 
 
 **[P81] (1.5M) ** — _Diseases of Fallopian Tube & Ovaries_ (PDF p.18)
@@ -676,7 +675,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Sex cord–stromal tumors of ovary.
 
-- **Model Answer:** Granulosa–theca cell tumors, Sertoli–Leydig cell tumors.
+- **Model Answer:** Granulosa cell tumor, thecoma, fibroma, fibrothecoma, and Sertoli–Leydig cell tumor.
 
 
 **[P85] (1.5M) ** — _Diseases of Fallopian Tube & Ovaries_ (PDF p.18)
@@ -704,7 +703,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Gross picture of serous cystadenoma.
 
-- **Model Answer:** Thin-walled unilocular cyst with clear straw-colored fluid & smooth surfaces (± papillae).
+- **Model Answer:** Smooth-walled unilocular/multilocular thin-walled cyst filled with clear watery serous fluid, lined by simple cuboidal-to-columnar ciliated epithelium without complex papillae or invasion (florid papillae suggest borderline or malignant disease).
 
 
 **[P89] (1.5M) ** — _Diseases of Fallopian Tube & Ovaries_ (PDF p.19)
@@ -739,7 +738,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Yellow tinge in theca cell tumor.
 
-- **Model Answer:** Foci of luteinization.
+- **Model Answer:** Abundant intracytoplasmic lipid droplets within steroid-producing/luteinized stromal cells.
 
 
 **[P94] (1.5M) ** — _Diseases of Fallopian Tube & Ovaries_ (PDF p.20)
@@ -767,7 +766,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Clinical features & complications of ovarian tumors.
 
-- **Model Answer:** Asymptomatic, abdominal mass, pressure (edema/urinary), hormonal effects; torsion, pseudomyxoma peritonei, infection, sterility, Meigs' syndrome, malignant change.
+- **Model Answer:** Mucinous cystadenoma/cystadenocarcinoma (note: pseudomyxoma peritonei most commonly originates from an appendiceal mucinous neoplasm, rarely from primary ovarian mucinous tumors).
 
 
 **[P98] (1.5M) ** — _Diseases of Breast_ (PDF p.20)
@@ -788,7 +787,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Clinical presentation of fibrocystic changes.
 
-- **Model Answer:** Palpable lumps, serous/serosanguineous nipple discharge.
+- **Model Answer:** Premenstrual cyclic breast pain/tenderness (mastalgia), bilateral lumpy/nodular breasts (especially upper outer quadrants), and occasional serous/greenish nipple discharge (bloody discharge requires excluding intraductal papilloma or carcinoma).
 
 
 **[P101] (1.5M) ** — _Diseases of Breast_ (PDF p.21)
@@ -830,7 +829,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** In fibroadenoma, fibroblasts secrete...
 
-- **Model Answer:** Growth factors.
+- **Model Answer:** Estrogen-sensitive stromal fibroblasts secrete growth factors (paracrine signaling) that stimulate benign proliferation of both fibrous stroma and ductal epithelium (biphasic fibroepithelial tumor).
 
 
 **[P107] (1.5M) ** — _Diseases of Breast_ (PDF p.22)
@@ -856,7 +855,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[P110] (1.5M) ** — _Diseases of Breast_ (PDF p.22)
 
-- **Q:** Most common tumor in females worldwide.
+- **Q:** Most common non-skin malignant tumor (cancer) in females worldwide.
 
 - **Model Answer:** Breast carcinoma.
 
@@ -872,7 +871,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Risk factors of breast carcinoma.
 
-- **Model Answer:** Age >50, family history, early menarche (<12)/late menopause (>55), nulliparity/late 1st pregnancy, benign disease, radiation, exogenous estrogen/OCP, obesity, high fat, alcohol, smoking.
+- **Model Answer:** Age >50, family history, BRCA1/BRCA2 germline mutations, early menarche (<12)/late menopause (>55), nulliparity/late 1st pregnancy, proliferative breast disease (especially atypical hyperplasia), ionizing radiation, prolonged exogenous estrogen/postmenopausal HRT (small transient effect with OCPs), and obesity.
 
 
 **[P113] (1.5M) ** — _Diseases of Breast_ (PDF p.23)
@@ -907,7 +906,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** LCIS carries increased risk of cancer in...
 
-- **Model Answer:** Both / contralateral breast.
+- **Model Answer:** Both ipsilateral and contralateral breasts (bilateral increased risk ~8–10×).
 
 
 **[P118] (1.5M) ** — _Diseases of Breast_ (PDF p.24)
@@ -928,7 +927,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Immunophenotype of invasive breast carcinomas.
 
-- **Model Answer:** Ductal: 2/3 ER/PR+, 1/3 HER2+. Lobular/colloid/tubular: ER/PR+, rarely HER2+. Medullary: triple-negative.
+- **Model Answer:** ER/PR+: ~70–80% (most IDC & ILC). HER2+: ~15–20% (modern ASCO/CAP range; older texts quote up to ~30%). Medullary carcinoma: typically triple-negative (ER−/PR−/HER2−).
 
 
 **[P121] (1.5M) ** — _Diseases of Breast_ (PDF p.24)
@@ -949,7 +948,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Compare Bowen disease vs. Erythroplasia of Queyrat vs. Bowenoid papulosis (location, HPV link & progression).
 
-- **Model Answer:** Bowen: shaft/scrotum, solitary plaque, older men, 5–10% SCC risk. Erythroplasia of Queyrat: glans/prepuce, velvety red plaque, higher SCC risk. Bowenoid papulosis: younger men, multiple pigmented papules, HPV-16, usually benign.
+- **Model Answer:** Bowen disease: shaft/scrotum, solitary gray-white plaque, high-risk HPV-16, ~10% progress to invasive SCC. | Erythroplasia of Queyrat: glans/inner prepuce, velvety red plaque, high-risk HPV-16, higher risk of invasive SCC. | Bowenoid papulosis: shaft/glans in younger sexually active adults, multiple red-brown papules, high-risk HPV-16, virtually never progresses to invasive SCC.
 
 
 **[PE2] (2.0M) ** — _Extended Pathology Comparisons_ (PDF p.25)
@@ -963,7 +962,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Outline the Gleason grading system and common sites/type of metastasis of prostatic adenocarcinoma.
 
-- **Model Answer:** Gleason sums two predominant patterns (primary + secondary, each 1–5 → total 6–10 clinically). Metastasis: osteoblastic lesions in lumbar spine/pelvis via Batson's plexus + obturator/internal iliac lymph nodes.
+- **Model Answer:** Gleason grading adds the primary (most prevalent) + secondary pattern scores (each 1–5; theoretical sum 2–10, clinically reported 6–10 today; grouped into Grade Groups 1–5).
 
 
 **[PE4] (2.0M) ** — _Extended Pathology Comparisons_ (PDF p.25)
@@ -984,14 +983,14 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** List the 4 major histologic types of epithelial ovarian tumors and one key marker/feature of each.
 
-- **Model Answer:** Serous (most common, psammoma bodies, CA-125), Mucinous (multiloculated mucin, pseudomyxoma risk), Endometrioid (endometriosis link), Clear cell (hobnail cells, endometriosis link).
+- **Model Answer:** 4 major epithelial types: (1) Serous (most common, psammoma bodies), (2) Mucinous (large multilocular; pseudomyxoma peritonei is usually appendiceal primary), (3) Endometrioid (endometrial-like glands), (4) Clear cell (hobnail cells). (Also note transitional/Brenner tumor.)
 
 
 **[PE7] (2.0M) ** — _Extended Pathology Comparisons_ (PDF p.26)
 
 - **Q:** Distinguish Luminal A, Luminal B, HER2-enriched, and Triple-Negative breast cancers by receptors & prognosis.
 
-- **Model Answer:** Luminal A (ER+/PR+/HER2−, low Ki-67, best prognosis), Luminal B (ER+/PR+/HER2±, high Ki-67, intermediate), HER2+ (ER−/PR−/HER2+, trastuzumab target), Triple-negative (all −, BRCA1 link, worst prognosis).
+- **Model Answer:** Luminal A (ER+/PR+, HER2−, low Ki-67 — best prognosis, endocrine therapy). | Luminal B (ER+/PR+, ± HER2+, high Ki-67 — intermediate/worse prognosis than A). | HER2-enriched (ER−/PR−/HER2+ — aggressive baseline prognosis, markedly improved with anti-HER2/trastuzumab therapy). | Triple-negative / Basal-like (ER−/PR−/HER2− — worst prognosis, BRCA1 link, chemotherapy).
 
 
 **[PE8] (2.0M) ** — _Extended Pathology Comparisons_ (PDF p.26)
@@ -1094,7 +1093,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q6] ★★★** — _2018–20_ (PDF p.27)
 
-- **Q:** Adenomyosis is classified as a type of which condition?
+- **Q:** Adenomyosis (endometrial glands & stroma within myometrium) was historically termed 'internal ___':
 
   - A. Endometrial carcinoma
 
@@ -1104,7 +1103,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Pelvic inflammatory disease
 
-- **Answer:** B (Endometriosis) — Adenomyosis (endometrial glands/stroma within myometrium) is internal endometriosis.
+- **Answer:** B (Endometriosis) — Adenomyosis was historically called 'internal endometriosis', though modern pathology classifies adenomyosis and endometriosis as distinct entities.
 
 
 **[Q7] ★★★** — _2018–20_ (PDF p.28)
@@ -1175,11 +1174,11 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - B. Keratin pearls
 
-  - C. Apocrine metaplasia (no lymphadenopathy) ✅
+  - C. Apocrine metaplasia ✅
 
   - D. Signet-ring cells
 
-- **Answer:** C (Apocrine metaplasia (no lymphadenopathy)) — Fibrocystic change shows cysts, fibrosis, adenosis, and apocrine metaplasia without nodal spread.
+- **Answer:** C (Apocrine metaplasia) — Fibrocystic change shows cysts, fibrosis, adenosis, and apocrine metaplasia without nodal spread.
 
 
 **[Q12] ★★★** — _2018–20_ (PDF p.28)
@@ -1244,7 +1243,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q16] ★★★** — _2018–20_ (PDF p.29)
 
-- **Q:** According to the PYQ recall sheet, normal prostatic acini in older men classically contain:
+- **Q:** Normal prostatic acini in older men classically contain:
 
   - A. Psammoma bodies
 
@@ -1554,7 +1553,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Granulomatous prostatitis
 
-- **Answer:** C (Chronic non-bacterial prostatitis (CPPS)) — Chronic non-bacterial prostatitis (chronic pelvic pain syndrome) is the most common type: negative cultures with ↑ WBCs in secretions.
+- **Answer:** C (Chronic non-bacterial prostatitis (CPPS)) — Chronic prostatitis/chronic pelvic pain syndrome (CPPS) is the most common type — includes inflammatory (IIIA, ↑ WBCs) and non-inflammatory (IIIB, normal WBCs) subtypes.
 
 
 **[Q37] ** — _Patho Past HY_ (PDF p.33)
@@ -1614,7 +1613,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Beta-hCG
 
-- **Answer:** B (Acid and alkaline phosphatase) — PSA is the screening/follow-up tumor marker; acid phosphatase indicates spread, and acid + alkaline phosphatase indicate bone metastasis.
+- **Answer:** B (Acid and alkaline phosphatase) — PSA is the primary serum marker for screening and monitoring prostate cancer; PAP is largely obsolete and ALP is a non-specific marker of osteoblastic bone metastases.
 
 
 **[Q41] ** — _Patho Past HY_ (PDF p.33)
@@ -1734,7 +1733,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Malignant transformation
 
-- **Answer:** B (Red (carneous) degeneration) — Red (carneous) degeneration is acute hemorrhagic infarction of a leiomyoma during pregnancy when it outgrows its blood supply.
+- **Answer:** B (Red (carneous) degeneration) — Rapid enlargement of a uterine leiomyoma in pregnancy outstrips blood supply, causing hemorrhagic infarction — red (carneous) degeneration (necrobiosis).
 
 
 **[Q49] ** — _Patho Past HY_ (PDF p.35)
@@ -2025,7 +2024,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - E. Nothing
 
-- **Answer:** D (Monitoring PSA levels) — PIN has intact basement membrane; monitoring PSA levels is the inferred best management option (memo p.14–15).
+- **Answer:** D (Monitoring PSA levels) — High-grade PIN has an intact basement membrane (precursor lesion); management is typically close PSA monitoring with repeat biopsy if PSA rises or lesions are multifocal.
 
 
 **[Q68] ** — _Male Patho_ (PDF p.38)
@@ -2261,7 +2260,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Without treatment progresses to invasive
 
-- **Answer:** A (Commonly multifocal) — Note from memo: multifocal & progression are supported; cytology/cohesion not explicitly tested in memo text.
+- **Answer:** A (Commonly multifocal) — Source note: multifocal growth and progression are classic for bladder CIS; urinary cytology usually detects discohesive malignant cells, making 'tightly cohesive' medically false despite the PDF key listing A.
 
 - _Note:_ Original PDF note: this urinary-bladder CIS recall stayed in the Male Patho sheet and its memo explanation notes the answer key is uncertain (tightly cohesive is usually FALSE for CIS, yet PDF key lists A).
 
@@ -2331,7 +2330,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - E. Early extensive mets
 
-- **Answer:** A (Excellent response to radiation therapy) — Classic seminoma is exquisitely radiosensitive.
+- **Answer:** A (Excellent response to radiation therapy) — Classic seminoma is exquisitely radiosensitive. (Mildly elevated β-hCG can occur in ~10–15% of cases, while AFP is always normal.)
 
 
 **[Q86] ** — _Male Patho_ (PDF p.41)
@@ -2342,13 +2341,13 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - B. Epididymitis
 
-  - C. Orchitis ✅
+  - C. Varicocele ✅
 
   - D. Prostatitis
 
   - E. Cystitis
 
-- **Answer:** C (Orchitis) — Memo lists urethral stricture, epididymitis, prostatitis, seminal vesicle, vas & ascending bladder/kidney spread (not orchitis).
+- **Answer:** C (Varicocele) — Gonococcal infection can ascend to cause urethral stricture, prostatitis, epididymitis (and contiguous epididymo-orchitis), seminal vesiculitis, and ascending urinary infection. Varicocele is a dilated pampiniform venous plexus — not a complication of gonorrhea.
 
 
 **[Q87] ** — _Male Patho_ (PDF p.41)
@@ -2365,7 +2364,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - E. Nothing
 
-- **Answer:** D (Monitoring PSA levels) — Intraepithelial lesion with intact BM; PSA monitoring (inferred from memo p.14–15).
+- **Answer:** D (Monitoring PSA levels) — High-grade PIN is an intraepithelial precursor with an intact basement membrane; manage with close PSA monitoring and repeat biopsy if PSA rises or lesions are multifocal.
 
 
 **[Q88] ** — _Male Patho_ (PDF p.41)
@@ -2404,7 +2403,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q90] ** — _Male Patho_ (PDF p.41)
 
-- **Q:** 25yo man, normal-sized descended testes, biopsy shows ONLY Sertoli cells in seminiferous tubules. Most likely?
+- **Q:** 25yo man, small/atrophic descended testes, biopsy shows ONLY Sertoli cells with complete absence of germ cells. Diagnosis?
 
   - A. Infertility ✅
 
@@ -2416,7 +2415,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - E. Mildly decreased sperm count
 
-- **Answer:** A (Infertility) — No germ cells present → infertility (inferred from stem; Sertoli-cell-only not detailed in memo).
+- **Answer:** A (Infertility) — Biopsy showing exclusively Sertoli cells with complete absence of germ cells defines Sertoli-cell-only syndrome (germ cell aplasia), presenting with non-obstructive azoospermia and infertility (testes are typically small/atrophic, occasionally normal-sized in focal forms).
 
 - _Note:_ Original PDF explanation notes this answer (Infertility) is inferred from the stem since Sertoli-cell-only syndrome was not detailed in the source memo.
 
@@ -2463,13 +2462,15 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - B. Epididymitis
 
-  - C. Orchitis ✅
+  - C. Varicocele ✅
 
   - D. Prostatitis
 
   - E. Cystitis
 
-- **Answer:** C (Orchitis) — Orchitis is not listed in the memo's gonorrhea complications.
+- **Answer:** C (Varicocele) — Gonococcal infection can ascend to cause urethral stricture, prostatitis, epididymitis (and contiguous epididymo-orchitis), seminal vesiculitis, and ascending urinary infection. Varicocele is a dilated pampiniform plexus — not a complication of gonorrhea.
+
+- _Note:_ Replaced ambiguous 'Orchitis' distractor from source PDF with 'Varicocele' (contiguous gonococcal epididymo-orchitis can occur).
 
 
 **[Q94] ** — _Male Patho_ (PDF p.42)
@@ -2508,19 +2509,19 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** 38yo man, left inguinal cryptorchid testis, normal right scrotal testis. Management?
 
-  - A. Orchiopexy ✅
+  - A. Orchiopexy
 
   - B. Bilateral orchiectomy
 
-  - C. Remove cryptorchid testis
+  - C. Remove cryptorchid testis ✅
 
   - D. Testosterone therapy
 
   - E. Chromosome analysis
 
-- **Answer:** A (Orchiopexy) — Note from memo: lists atrophy/infertility & malignancy risk but does not specify adult unilateral management.
+- **Answer:** C (Remove cryptorchid testis) — In a post-pubertal adult (38yo) with a unilateral undescended (inguinal) testis and a normal contralateral scrotal testis, orchiectomy (removing the cryptorchid testis) is recommended due to high germ cell tumor risk and negligible spermatogenic benefit from orchiopexy.
 
-- _Note:_ Original PDF explanation notes that the memo did not specify adult unilateral management and lists 'Orchiopexy' as the keyed choice (clinically, orchiectomy is often discussed for post-pubertal undescended testis).
+- _Note:_ Corrected from the source PDF key ('Orchiopexy') based on clinical standard for post-pubertal unilateral cryptorchidism.
 
 
 **[Q97] ** — _Male Patho_ (PDF p.43)
@@ -2693,19 +2694,19 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q107] ** — _Female Patho_ (PDF p.44)
 
-- **Q:** 19yo woman, increasing warty genital lesions x5 yrs; acanthosis + koilocytosis. Interpretation?
+- **Q:** Koilocytosis (perinuclear halo with raisinoid hyperchromatic nuclei) on Pap smear indicates infection with:
 
-  - A. Usually cystic
+  - A. Candida albicans
 
-  - B. Most often in endometrium
+  - B. Trichomonas vaginalis
 
-  - C. Associated with Candida
+  - C. Gardnerella vaginalis
 
-  - D. Develops SCC
+  - D. Treponema pallidum
 
-  - E. Human papillomavirus ✅
+  - E. Human papillomavirus (HPV) ✅
 
-- **Answer:** E (Human papillomavirus) — Condyloma acuminatum = HPV 6 & 11 (koilocytosis + acanthosis).
+- **Answer:** E (Human papillomavirus (HPV)) — Koilocytosis (perinuclear cytoplasmic halo with enlarged, hyperchromatic 'raisinoid' nuclei) on a cervical Pap smear is the pathognomonic cytopathic effect of HPV infection.
 
 
 **[Q108] ** — _Female Patho_ (PDF p.44)
@@ -2873,7 +2874,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Early first birth
 
-- **Answer:** C (Late age at first birth) — Late first birth & nulliparity increase risk (memo p.1).
+- **Answer:** C (Late age at first birth) — Late age at first full-term birth and nulliparity prolong unopposed estrogen exposure and increase breast carcinoma risk.
 
 
 **[Q118] ** — _Breast Patho_ (PDF p.46)
@@ -2888,7 +2889,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Lymphatic drainage
 
-- **Answer:** C (DNA repair) — Tumor-suppressor DNA-repair genes (memo p.1).
+- **Answer:** C (DNA repair) — BRCA1 and BRCA2 are tumor-suppressor genes essential for homologous-recombination DNA double-strand break repair.
 
 
 **[Q119] ** — _Breast Patho_ (PDF p.46)
@@ -2944,11 +2945,11 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - B. Micropapillary
 
-  - C. Cribriform (Crebriform) ✅
+  - C. Cribriform ✅
 
   - D. Comedo
 
-- **Answer:** C (Cribriform (Crebriform)) — Cribriform DCIS forms multiple intraductal lumina.
+- **Answer:** C (Cribriform) — Cribriform DCIS forms multiple intraductal lumina.
 
 
 **[Q123] ** — _Breast Patho_ (PDF p.47)
@@ -3323,7 +3324,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. DCIS ✅
 
-- **Answer:** D (DCIS) — Intact BM = DCIS.
+- **Answer:** D (DCIS) — Atypical ductal epithelial cells confined within an intact basement membrane (no stromal invasion) define ductal carcinoma in situ (DCIS), classically producing mammographic microcalcifications.
 
 
 **[Q148] ** — _Breast Case_ (PDF p.51)
@@ -3428,7 +3429,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Classic LCIS ✅
 
-- **Answer:** D (Classic LCIS) — Classic LCIS.
+- **Answer:** D (Classic LCIS) — Small, uniform, discohesive (E-cadherin−) neoplastic cells filling and distending acini without basement-membrane invasion define classic lobular carcinoma in situ (LCIS), typically an incidental finding.
 
 
 **[Q155] ** — _Breast Case_ (PDF p.52)
@@ -3458,7 +3459,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Puerperal mastitis
 
-- **Answer:** C (Male breast carcinoma) — Male breast carcinoma (1:125 ratio, worse prognosis).
+- **Answer:** C (Male breast carcinoma) — Male breast cancer presents at a later stage due to minimal breast tissue and delayed recognition; stage-for-stage survival is similar to female breast cancer.
 
 
 **[Q157] ** — _Breast Case_ (PDF p.53)
@@ -3473,7 +3474,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Luminal A
 
-- **Answer:** A (Luminal B) — Luminal B subtype.
+- **Answer:** A (Luminal B) — Luminal B breast carcinoma is ER+/PR+ with higher grade/Ki-67 (and variable HER2 overexpression), carrying a worse prognosis than Luminal A.
 
 
 **[Q158] ** — _Breast Case_ (PDF p.53)
@@ -3578,7 +3579,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Phyllodes
 
-- **Answer:** A (Gynecomastia) — Gynecomastia.
+- **Answer:** A (Gynecomastia) — Subareolar ductal epithelial hyperplasia with periductal stromal hyalinization/edema in a male (e.g. triggered by digitalis/estrogenic drugs) defines gynecomastia.
 
 
 **[Q165] ** — _Breast Case_ (PDF p.54)
@@ -3675,7 +3676,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Comedocarcinoma is a high-grade subtype of:
 
-  - A. DCIS with central necrosis and dystrophic calcification ✅
+  - A. DCIS ✅
 
   - B. LCIS
 
@@ -3683,7 +3684,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Phyllodes tumor
 
-- **Answer:** A (DCIS with central necrosis and dystrophic calcification) — Central necrotic debris oozes like comedones and calcifies on mammogram.
+- **Answer:** A (DCIS) — Central necrotic debris oozes like comedones and calcifies on mammogram.
 
 
 **[Q172] ★** — _Breast Patho+_ (PDF p.55)
@@ -3928,7 +3929,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q188] ★** — _Male Patho+_ (PDF p.58)
 
-- **Q:** Most common site of primary urethral/penile squamous cell carcinoma:
+- **Q:** Most common site of primary penile squamous cell carcinoma:
 
   - A. Testicular rete
 
@@ -4058,7 +4059,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. FIGO stage
 
-- **Answer:** B (Gleason score) — Sum of primary + secondary predominant glandular patterns (2–10).
+- **Answer:** B (Gleason score) — Gleason score sums primary + secondary patterns (theoretical range 2–10; scores 6–10 reported clinically today, grouped into ISUP Grade Groups 1–5).
 
 
 **[Q197] ★** — _Male Patho+_ (PDF p.59)
@@ -4186,7 +4187,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Explain how rupture of the penile (spongy) urethra causes urine to reach the anterior abdominal wall.
 
-- **Model Answer:** Urine escapes into the superficial perineal pouch. | Colles' fascia (superficial perineal fascia) is continuous superiorly with Scarpa's fascia of the anterior abdominal wall. | Because Colles' fascia attaches posteriorly to the perineal membrane and laterally to the fascia lata of the thigh, urine is forced to track upward into the anterior abdominal wall.
+- **Model Answer:** Because Colles' fascia attaches posteriorly to the posterior border of the perineal membrane and laterally to the ischiopubic rami (while Scarpa's fascia on the abdominal wall fuses with the fascia lata of the thigh below the inguinal ligament), urine cannot enter the thighs or anal triangle and tracks upward into the anterior abdominal wall.
 
 
 **[Q8] (1.0M) ** — _Past Exam Essays_ (PDF p.62)
@@ -4212,72 +4213,72 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[AC1] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.62)
 
-- **Q:** Case 1 — Post-Partum Uterine Prolapse: A 62-year-old multiparous woman presents with uterine prolapse after years of straining and difficult vaginal deliveries. Pelvic exam shows laxity of the central tendon of the perineum.
+- **Q:** Case 1 — Post-Partum Uterine Prolapse: A 62-year-old multiparous woman presents with uterine prolapse after years of straining and difficult vaginal deliveries. Pelvic exam shows laxity of the central tendon of the perineum. Explain the anatomical structures injured.
 
-- **Model Answer:** Injury to the sphincter vaginae (pubovaginalis) fibers of levator ani + perineal body + Mackenrodt's (transverse cervical) ligaments (main uterine support) predisposes to RVF alignment and prolapse.
+- **Model Answer:** Injury to the pubovaginalis (sphincter vaginae) fibers of levator ani + perineal body + Mackenrodt's (transverse cervical/cardinal) ligaments (main uterine support) predisposes to retroversion/retroflexion (RVF) alignment and prolapse.
 
 
 **[AC2] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.62)
 
-- **Q:** Case 2 — Hysterectomy Ureteric Injury: During a radical hysterectomy, severe arterial bleeding occurs 2 cm lateral to the supravaginal cervix and is clamped blindly.
+- **Q:** Case 2 — Hysterectomy Ureteric Injury: During a radical hysterectomy, severe arterial bleeding occurs 2 cm lateral to the supravaginal cervix and is clamped blindly. Explain which vital structure is endangered and its anatomical relation.
 
 - **Model Answer:** The uterine artery crosses directly ABOVE the ureter ~2 cm lateral to the cervix within the parametrium ('water under the bridge'). Blind clamping puts the ureter at high risk of ligation.
 
 
 **[AC3] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.63)
 
-- **Q:** Case 3 — Ischiorectal Abscess → Fistula: A patient develops a painful swelling beside the anus that drains purulent fluid both onto the perianal skin and into the anal canal.
+- **Q:** Case 3 — Ischiorectal Abscess → Fistula: A patient develops a painful swelling beside the anus that drains purulent fluid both onto the perianal skin and into the anal canal. Explain the anatomical basis of this fistula.
 
-- **Model Answer:** An ischiorectal abscess spreads easily in the loose fat of the fossa and can open inferiorly through base skin and medially into the anal canal, forming an anal fistula.
+- **Model Answer:** An ischiorectal abscess spreads easily in the loose fat of the fossa and can open inferiorly through the perianal skin (base of the fossa) and medially into the anal canal, forming an anal fistula.
 
 
 **[AC4] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.63)
 
-- **Q:** Case 4 — Pudendal Nerve Block Landmark: An obstetrician performs a transvaginal pudendal nerve block to anesthetize the lower vagina, vulva, and perineum during delivery.
+- **Q:** Case 4 — Pudendal Nerve Block Landmark: An obstetrician performs a transvaginal pudendal nerve block to anesthetize the lower vagina, vulva, and perineum during delivery. State the target bony landmark and nerve course.
 
 - **Model Answer:** The target bony landmark is the ischial spine (just behind the sacrospinous ligament), where the pudendal nerve (S2–S4) exits the gluteal region to enter the lesser sciatic foramen & Alcock's canal.
 
 
 **[AC5] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.63)
 
-- **Q:** Case 5 — Ruptured Bulbar Urethra Extravasation: A man suffers a straddle injury tearing the spongy urethra beneath the perineal membrane.
+- **Q:** Case 5 — Ruptured Bulbar Urethra Extravasation: A man suffers a straddle injury tearing the spongy urethra beneath the perineal membrane. Explain where urine and blood extravasate and why.
 
 - **Model Answer:** Urine and blood collect in the superficial perineal pouch, which is closed posteriorly and laterally but OPEN anteriorly — spreading up into the anterior abdominal wall deep to Scarpa's fascia.
 
 
 **[AC6] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.63)
 
-- **Q:** Case 6 — Left-Sided Varicocele: A 22-year-old man presents with a 'bag of worms' swelling on the left side of the scrotum that worsens on standing.
+- **Q:** Case 6 — Left-Sided Varicocele: A 22-year-old man presents with a 'bag of worms' swelling on the left side of the scrotum that worsens on standing. Explain why varicocele predominates on the left side.
 
 - **Model Answer:** The left testicular vein drains at a 90° angle into the left renal vein (vs. right → IVC directly), creating higher hydrostatic pressure in the left pampiniform plexus.
 
 
 **[AC7] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.63)
 
-- **Q:** Case 7 — Prostate Cancer Back Pain: A 68-year-old man has a hard nodule on the posterior prostate surface on DRE and new lumbar vertebral lytic/blastic metastases.
+- **Q:** Case 7 — Prostate Cancer Back Pain: A 68-year-old man has a hard nodule on the posterior prostate surface on DRE and new lumbar vertebral lytic/blastic metastases. Explain the anatomical site and venous route of vertebral spread.
 
 - **Model Answer:** Prostate carcinoma typically arises in the posterior lobe (palpable via DRE through rectovesical fascia) and spreads to vertebral bodies via valveless lateral sacral veins connecting prostatic plexus → internal vertebral (Batson's) plexus.
 
 
 **[AC8] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.63)
 
-- **Q:** Case 8 — Breast Medial Quadrant Spread: A patient has a carcinoma in the medial quadrant of her right breast.
+- **Q:** Case 8 — Breast Medial Quadrant Spread: A patient has a carcinoma in the medial quadrant of her right breast. Describe its primary lymphatic drainage pathway and contrast with overall breast drainage.
 
 - **Model Answer:** Medial quadrant lymphatics drain to internal thoracic (parasternal) LNs and can cross the midline to the opposite breast (whereas 75% overall drains to axillary nodes).
 
 
 **[AC9] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.64)
 
-- **Q:** Case 9 — Cryptorchidism & Malignancy: A full-term infant has an empty right hemiscrotum at 4 months; the testis is palpable in the inguinal canal and cannot be pulled down.
+- **Q:** Case 9 — Cryptorchidism & Malignancy: A full-term infant has an empty right hemiscrotum at 4 months; the testis is palpable in the inguinal canal and cannot be pulled down. State the diagnosis, incidence, and management rationale.
 
 - **Model Answer:** True undescended testis (cryptorchidism) (more common on right; 3% full-term, 30% premature). Needs surgical orchidopexy to preserve spermatogenesis and reduce malignancy risk (unlike retractile testis).
 
 
 **[AC10] (2.0M) ** — _Clinical Anatomy Correlations_ (PDF p.64)
 
-- **Q:** Case 10 — Primary Amenorrhea & Cyclic Pain: A 15-year-old girl presents with cyclic lower abdominal pain, absent menarche, and a bulging bluish vaginal membrane.
+- **Q:** Case 10 — Primary Amenorrhea & Cyclic Pain: A 15-year-old girl presents with cyclic lower abdominal pain, absent menarche, and a bulging bluish vaginal membrane. State the diagnosis, embryologic cause, and resultant blood collection.
 
-- **Model Answer:** Imperforate hymen (failure of canalization of sinovaginal plate) leading to retention of menstrual blood in the vagina (hematocolpos).
+- **Model Answer:** Imperforate hymen (failure of canalization of the hymenal membrane / inferior end of the vaginal plate) leading to retention of menstrual blood in the vagina (hematocolpos).
 
 
 **[AE1] (2.0M) ** — _Extended Anatomy Essays_ (PDF p.64)
@@ -4333,7 +4334,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Summarize the 4 anatomical parts of the male urethra from bladder neck to external meatus.
 
-- **Model Answer:** Prostatic (widest, verumontanum, ejaculatory ducts), Membranous (shortest, deep pouch, external sphincter), Bulbar/Spongy (longest, Cowper's gland openings, navicular fossa).
+- **Model Answer:** 1. Preprostatic (intramural): internal urethral sphincter. | 2. Prostatic: widest & most dilatable, verumontanum, ejaculatory ducts. | 3. Membranous: shortest, least dilatable, deep pouch, external sphincter. | 4. Spongy (penile): longest, includes proximal bulbar dilation (Cowper's gland openings) & distal fossa navicularis.
 
 
 ### Anatomy — MCQs (94)
@@ -4695,7 +4696,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Pampiniform plexus
 
-- **Answer:** A (Ureter) — The ureter passes under the uterine artery ('water under the bridge') just ~2 cm lateral to the cervix/ fornix.
+- **Answer:** A (Ureter) — The ureter passes under the uterine artery ('water under the bridge') just ~2 cm lateral to the cervix/fornix.
 
 
 **[Q25] ★★★** — _2018–20 · URO2_ (PDF p.70)
@@ -4890,7 +4891,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 50%
 
-- **Answer:** C (30%) — Dr. Youssef's memo explicitly notes 30% of cases have an abnormal obturator artery arising from the pubic branch of the inferior epigastric.
+- **Answer:** C (30%) — An abnormal/aberrant obturator artery arising from the pubic branch of the inferior epigastric occurs in ~20–30% of individuals (replacing the normal artery in ~10–20%; clinically important during femoral hernia repair).
 
 
 **[Q38] ** — _Genital Anat HY_ (PDF p.72)
@@ -5047,15 +5048,15 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Which testicular coat is absent posteriorly where blood vessels and nerves enter the gland?
 
-  - A. Tunica vaginalis (parietal)
+  - A. Tunica vaginalis (visceral layer) ✅
 
-  - B. Tunica albuginea ✅
+  - B. Tunica albuginea
 
   - C. Tunica vasculosa
 
   - D. Internal spermatic fascia
 
-- **Answer:** B (Tunica albuginea) — Tunica albuginea is covered by visceral tunica vaginalis except posteriorly where testicular vessels and nerves enter.
+- **Answer:** A (Tunica vaginalis (visceral layer)) — The visceral layer of the tunica vaginalis covers the testis except posteriorly where blood vessels, nerves, and the epididymis attach. (The tunica albuginea is complete and thickens posteriorly into the mediastinum testis.)
 
 
 **[Q49] ** — _Genital Anat HY_ (PDF p.74)
@@ -5360,7 +5361,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q69] ** — _Genital Anat HY_ (PDF p.77)
 
-- **Q:** Which incidence of cryptorchidism (undescended testis) is cited for PREMATURE infants in the memo?
+- **Q:** What is the approximate incidence of cryptorchidism (undescended testis) in PREMATURE infants?
 
   - A. 3%
 
@@ -5445,7 +5446,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Urethral gland of Littre
 
-- **Answer:** C (Bulbourethral (Cowper's) gland) — Caudal UG sinus buds → bulbourethral (Cowper's) in male & Bartholin's in female. Cranial buds → prostate in male & Littre's in female.
+- **Answer:** C (Bulbourethral (Cowper's) gland) — Caudal UG sinus buds → bulbourethral (Cowper's) in males & Bartholin's in females. Cranial buds → prostate in males & paraurethral (Skene's) glands in females.
 
 
 **[Q75] ★** — _Pelvis Anat+_ (PDF p.78)
@@ -5480,7 +5481,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q77] ★** — _Pelvis Anat+_ (PDF p.78)
 
-- **Q:** Primary lymphatic drainage of the SCROTAL SKIN and distal penis goes to:
+- **Q:** Lymph from scrotal skin and distal penile SKIN drains primarily to which lymph node group?
 
   - A. Para-aortic nodes
 
@@ -5490,7 +5491,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Mesenteric nodes
 
-- **Answer:** B (Superficial inguinal nodes) — Superficial tissues drain to superficial inguinal nodes.
+- **Answer:** B (Superficial inguinal nodes) — Scrotal skin and penile skin drain to superficial inguinal nodes. (Note: the glans penis drains to deep inguinal nodes.)
 
 
 **[Q78] ★** — _Pelvis Anat+_ (PDF p.78)
@@ -5763,7 +5764,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Mention two parenteral drugs used in the treatment of prostate cancer.
 
-- **Model Answer:** 1. Gonadorelin / Leuprolide (GnRH agonist — parenteral) | 2. Degarelix (GnRH antagonist — parenteral)
+- **Model Answer:** 1. Leuprolide (or goserelin / triptorelin — long-acting GnRH superagonist, depot parenteral) | 2. Degarelix (GnRH antagonist — parenteral)
 
 
 **[Q3] (1.0M) ★★★★★** — _Past Exam Essays_ (PDF p.82)
@@ -5789,72 +5790,72 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[PhC1] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.82)
 
-- **Q:** Case 1 — BPH + Essential Hypertension: 62-year-old man with obstructive BPH symptoms (prostate 32 g) AND essential HTN.
+- **Q:** Case 1 — BPH + Essential Hypertension: 62-year-old man with obstructive BPH symptoms (prostate 32 g) AND essential HTN. Can uroselective α₁a-blocker (Tamsulosin) treat both?
 
-- **Model Answer:** Can uroselective α₁a-blocker (Tamsulosin) treat both? | NO — use non-uroselective α₁-blocker (Doxazosin) or separate HTN therapy; Tamsulosin also risks IFIS in cataract surgery.
+- **Model Answer:** NO — use a non-uroselective α₁-blocker (e.g., doxazosin as adjunct/2nd-line for HTN) or separate 1st-line antihypertensive therapy. Tamsulosin also risks intraoperative floppy iris syndrome (IFIS) during cataract surgery.
 
 
 **[PhC2] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.83)
 
-- **Q:** Case 2 — BPH + Large Prostate (65 g): 68-year-old man with obstructive symptoms and ultrasound showing 65 g prostate.
+- **Q:** Case 2 — BPH + Large Prostate (65 g): 68-year-old man with obstructive symptoms and ultrasound showing a 65 g prostate. Which drug shrinks the prostate and how long until full effect?
 
-- **Model Answer:** Which drug shrinks the prostate & how long until full effect? | 5α-RI (Finasteride [Type II] or Dutasteride [I & II], faster/complete). Takes up to 6 months! CI in prostate cancer.
+- **Model Answer:** 5α-reductase inhibitor — finasteride (Type II) or dutasteride (Types I & II, more complete DHT suppression). Maximal shrinkage takes 6 months (up to 6–12 mo). Avoid for prostate cancer prevention (FDA warning: ↑ high-grade tumor risk; halves PSA — double measured value).
 
 
 **[PhC3] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.83)
 
-- **Q:** Case 3 — Nitrate User Asking for Tadalafil: 59-year-old man on sublingual nitrates for angina asks for Tadalafil.
+- **Q:** Case 3 — Nitrate User Asking for Tadalafil: 59-year-old man on sublingual nitrates for angina asks for tadalafil. What is the risk and minimum interval?
 
-- **Model Answer:** Risk & minimum interval? | Severe/fatal hypotension! CI with nitrates by any route; ≥48-hour interval required after Tadalafil.
+- **Model Answer:** Risk: severe/fatal hypotension (contraindicated with nitrates by any route). | Minimum interval: ≥48 hours after the last tadalafil dose before giving nitrates.
 
 
 **[PhC4] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.83)
 
-- **Q:** Case 4 — BPH + Sudden Acute Retention: 66-year-old man started on Oxybutynin for urgency develops painful inability to void.
+- **Q:** Case 4 — BPH + Sudden Acute Retention: 66-year-old man started on oxybutynin for urgency develops painful inability to void. Why did this occur?
 
-- **Model Answer:** Why did this occur? | M₃ blockade causes detrusor flaccidity → acute urinary retention (most serious SE of antimuscarinics; ↑ risk w/ Mirabegron).
+- **Model Answer:** M₃ muscarinic blockade causes detrusor flaccidity → acute urinary retention (most serious adverse effect of antimuscarinics; ↑ risk when combined with mirabegron or in severe bladder outlet obstruction).
 
 
 **[PhC5] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.83)
 
-- **Q:** Case 5 — Prostate Cancer Patient w/ Epilepsy: 70-year-old man with hormone-sensitive prostate cancer and history of generalized seizures.
+- **Q:** Case 5 — Prostate Cancer Patient w/ Epilepsy: 70-year-old man with hormone-sensitive prostate cancer and history of generalized seizures. Which AR blocker must be avoided?
 
-- **Model Answer:** Which AR blocker must be AVOIDED? | AVOID Enzalutamide (seizure risk)! Also pair Leuprolide with Bicalutamide (prevent flare) & Abiraterone with prednisolone.
+- **Model Answer:** Avoid enzalutamide (seizure risk). Pair leuprolide initially with bicalutamide (prevents GnRH flare) and co-prescribe abiraterone with prednisone/prednisolone (prevents mineralocorticoid excess).
 
 
 **[PhC6] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.83)
 
-- **Q:** Case 6 — Old Man on Alprostadil Injection: 64-year-old man using intracavernosal Alprostadil has painful erection for 5 hours.
+- **Q:** Case 6 — Old Man on Alprostadil Injection: 64-year-old man using intracavernosal alprostadil has a painful erection for 5 hours. What is the diagnosis and prevention?
 
-- **Model Answer:** Diagnosis & prevention? | Priapism (>4 h)! Use lowest effective dose (erection ≤1 h) and max 3 injections/week.
+- **Model Answer:** Priapism (>4 h — urologic emergency). | Prevention: titrate to lowest effective dose (erection ≤1 h) and limit to max 3 injections/week.
 
 
 **[PhC7] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.83)
 
-- **Q:** Case 7 — 38-Year-Old Smoker Requesting OCPs: 38-year-old woman who smokes 15 cigarettes/day requests combined oral contraceptives.
+- **Q:** Case 7 — 38-Year-Old Smoker Requesting OCPs: 38-year-old woman who smokes 15 cigarettes/day requests combined oral contraceptives. Why is this contraindicated?
 
-- **Model Answer:** Why is this contraindicated? | Major CI (>35 yrs + smoker) → high risk of thromboembolism (PE, stroke, MI) from estrogen component.
+- **Model Answer:** WHO MEC Category 4 absolute contraindication: age ≥35 years AND ≥15 cigarettes/day (<15/day = Category 3) → markedly elevated risk of thromboembolism (DVT/PE, stroke, MI) from the estrogen component.
 
 
 **[PhC8] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.84)
 
-- **Q:** Case 8 — Breast Cancer Survivor w/ Osteoporosis: 55-year-old woman with osteoporosis wants a bone-protective SERM without uterine cancer risk.
+- **Q:** Case 8 — Breast Cancer Survivor w/ Osteoporosis: 55-year-old woman with osteoporosis wants a bone-protective SERM without uterine cancer risk. Which SERM is best and what is the key contraindication?
 
-- **Model Answer:** Best SERM & key CI? | Raloxifene (bone agonist ONLY; no breast/uterus risk). CI in history of VTE! Contrast Tamoxifen (↑ endometrial cancer).
+- **Model Answer:** Raloxifene (bone agonist, breast/uterus antagonist — no increased endometrial cancer risk). Contraindicated in history of VTE. Contrast tamoxifen (↑ endometrial cancer risk).
 
 
 **[PhC9] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.84)
 
-- **Q:** Case 9 — Pregnant Woman w/ Gonorrhea: 26-year-old pregnant woman diagnosed with uncomplicated N. gonorrhoeae cervicitis.
+- **Q:** Case 9 — Pregnant Woman w/ Gonorrhea: 26-year-old pregnant woman diagnosed with uncomplicated N. gonorrhoeae cervicitis. What is the safe regimen and why?
 
-- **Model Answer:** Safe regimen & why? | Ceftriaxone IM + Azithromycin PO + 0.5% erythromycin eye ointment. Quinolones & tetracyclines are CI (#) in pregnancy!
+- **Model Answer:** Mother: Ceftriaxone IM (+ azithromycin 1 g PO if Chlamydia is not excluded). | Neonate at birth: 0.5% erythromycin eye ointment (ophthalmia neonatorum prophylaxis). | Why: Fluoroquinolones and tetracyclines (doxycycline) are contraindicated in pregnancy.
 
 
 **[PhC10] (2.0M) ** — _Clinical Pharmacology Vignettes_ (PDF p.84)
 
-- **Q:** Case 10 — Pregnant Woman w/ Penicillin Allergy & Syphilis: 24-year-old pregnant woman has +ve syphilis serology & severe penicillin allergy.
+- **Q:** Case 10 — Pregnant Woman w/ Penicillin Allergy & Syphilis: 24-year-old pregnant woman has positive syphilis serology and severe penicillin allergy. What is the correct next step?
 
-- **Model Answer:** Correct next step? | Desensitize & treat with Penicillin G (+ extra 2.4 MU IM 1 wk post-regimen)! Do NOT use Doxycycline in pregnancy.
+- **Model Answer:** Desensitize and treat with Penicillin G (early syphilis: 2.4 MU IM × 1 + optional 2nd dose 1 wk later; late latent/unknown duration: 2.4 MU IM weekly × 3 doses total). Do NOT use doxycycline in pregnancy.
 
 
 **[PhE1] (2.0M) ** — _Extended Pharmacology Comparisons_ (PDF p.84)
@@ -5948,7 +5949,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q4] ★★★** — _2018–20_ (PDF p.86)
 
-- **Q:** According to the PYQ sheet, which drug gives rapid symptomatic relief in BPH (also ED)?
+- **Q:** Which drug gives rapid symptomatic relief in BPH (and is also approved for ED)?
 
   - A. Tadalafil ✅
 
@@ -6003,7 +6004,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Osteoporosis ✅
 
-- **Answer:** D (Osteoporosis) — Raloxifene acts as an estrogen agonist in bone (prevents osteoporosis) and antagonist in breast/ uterus.
+- **Answer:** D (Osteoporosis) — Raloxifene acts as an estrogen agonist in bone (prevents osteoporosis) and antagonist in breast/uterus.
 
 
 **[Q8] ★★★** — _2018–20 · URO2_ (PDF p.87)
@@ -6023,17 +6024,17 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q9] ★★★** — _2018–20_ (PDF p.87)
 
-- **Q:** Which adverse effect of combined OCPs is NOT attributed to progesterone?
+- **Q:** Which adverse effect of combined OCPs is driven primarily by the estrogen component (progestin-only methods avoid this major risk)?
 
   - A. Weight gain
 
-  - B. Risk of breast cancer ✅
+  - B. Venous thromboembolism (DVT/PE) ✅
 
   - C. Mood changes
 
   - D. Mild acne (androgenic progestins)
 
-- **Answer:** B (Risk of breast cancer) — Breast cancer risk concerns are linked mainly to estrogenic stimulation rather than progesterone.
+- **Answer:** B (Venous thromboembolism (DVT/PE)) — Combined OCP-associated venous thromboembolism (DVT/PE) is driven primarily by estrogen-induced hepatic clotting factor synthesis. Note: modern RCT/cohort data (WHI, Mørch 2017) show progestogens DO also contribute to breast cancer risk, so VTE is the cleaner non-progestin estrogen adverse effect.
 
 
 **[Q10] ★★★** — _URO2 · Complete_ (PDF p.87)
@@ -6078,7 +6079,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Prazosin
 
-- **Answer:** C (Silodosin) — Memo states α₁-blockers don't need renal dose adjustment EXCEPT Silodosin.
+- **Answer:** C (Silodosin) — Unlike most α₁-blockers, silodosin requires dose adjustment (and is contraindicated in severe) renal impairment.
 
 
 **[Q13] ** — _Genital Pharma HY_ (PDF p.88)
@@ -6138,7 +6139,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. PDE-10A in corpora
 
-- **Answer:** C (PDE-6 in retina) — Inhibition of PDE-6 in retinal cones causes blue–green color vision loss; PDE-1 affects cardiac contractility.
+- **Answer:** C (PDE-6 in retina) — PDE-6 inhibition in the retina causes blue-tinted vision (especially sildenafil; tadalafil causes back pain/myalgia via PDE-11). PDE-1 affects vascular smooth muscle tone (flushing/vasodilation) and heart; PDE-3 regulates cardiac contractility.
 
 
 **[Q17] ** — _Genital Pharma HY_ (PDF p.88)
@@ -6198,7 +6199,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Neither affects DHT
 
-- **Answer:** B (Finasteride blocks Type II selectively; Dutasteride blocks Types I & II) — Dutasteride is non-selective (I & II), faster & more complete; both are CI (#) in prostate cancer!
+- **Answer:** B (Finasteride blocks Type II selectively; Dutasteride blocks Types I & II) — 5α-reductase inhibitors take 6 months (up to 6–12 mo) for maximal prostate shrinkage; they halve PSA and carry an FDA warning regarding high-grade prostate cancer (avoid for cancer prevention).
 
 
 **[Q21] ** — _Genital Pharma HY_ (PDF p.89)
@@ -6243,7 +6244,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Cyproterone
 
-- **Answer:** C (Enzalutamide) — Enzalutamide carries seizure risk (# in epilepsy); Apalutamide needs corticosteroids to prevent adrenal insufficiency.
+- **Answer:** C (Enzalutamide) — Enzalutamide carries seizure risk (contraindicated in epilepsy). Abiraterone (CYP17A1 inhibitor) requires prednisone/prednisolone to prevent ACTH-driven mineralocorticoid excess (hypokalemia, HTN, fluid retention). Apalutamide is an AR antagonist (rash, hypothyroidism, seizures) and strong CYP3A4 inducer.
 
 
 **[Q24] ** — _Genital Pharma HY_ (PDF p.89)
@@ -6273,7 +6274,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Avanafil
 
-- **Answer:** C (Tadalafil) — Tadalafil: onset 15 min, duration 36 h, unaffected by food.
+- **Answer:** C (Tadalafil) — Tadalafil: onset ~30–60 min (peak ~2 h; earliest reported ~16 min with 20 mg), duration up to 36 h, unaffected by fatty food.
 
 
 **[Q26] ** — _Genital Pharma HY_ (PDF p.90)
@@ -6323,17 +6324,17 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q29] ** — _Genital Pharma HY_ (PDF p.90)
 
-- **Q:** Which oral anabolic steroid has LESS first-pass metabolism and is paired with Tamoxifen to prevent azoospermia?
+- **Q:** Which 17α-alkylated oral anabolic steroid resists hepatic first-pass metabolism (unlike IM esters such as nandrolone decanoate which bypass FPM)?
 
-  - A. Nandrolone
+  - A. Nandrolone decanoate (IM)
 
-  - B. Stanozolol ✅
+  - B. Stanozolol (oral 17α-alkylated) ✅
 
-  - C. Testosterone propionate
+  - C. Testosterone propionate (IM)
 
-  - D. Methyltestosterone
+  - D. Dihydrotestosterone patch
 
-- **Answer:** B (Stanozolol) — Stanozolol is oral (less FPM); Nandrolone is injectable (extensive FPM).
+- **Answer:** B (Stanozolol (oral 17α-alkylated)) — Stanozolol is a 17α-alkylated oral anabolic steroid with reduced hepatic first-pass metabolism (carries hepatotoxicity risk). Parenteral esters such as nandrolone decanoate and testosterone propionate are injected IM specifically to bypass first-pass metabolism.
 
 
 **[Q30] ** — _Genital Pharma HY_ (PDF p.90)
@@ -6353,7 +6354,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q31] ** — _Genital Pharma HY_ (PDF p.91)
 
-- **Q:** How long do Norgestrel contraceptive implants and Depot MPA injections act, respectively?
+- **Q:** Which long-acting contraceptive option uses levonorgestrel subdermal implants?
 
   - A. 3 mo / 5 yrs
 
@@ -6363,7 +6364,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 10 yrs / 1 yr
 
-- **Answer:** B (5 yrs / 3 mo) — Norgestrel implant = 5 years; Depot MPA IM injection = 3 months.
+- **Answer:** B (5 yrs / 3 mo) — Levonorgestrel/etonogestrel subdermal implants inhibit ovulation and thicken cervical mucus for 3–5 years.
 
 
 **[Q32] ** — _Genital Pharma HY_ (PDF p.91)
@@ -6393,14 +6394,14 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Primary dysmenorrhea
 
-- **Answer:** B (Smoker age >35 years) — >35 yrs & smoker carries major thromboembolism/MI/stroke risk with estrogen.
+- **Answer:** B (Smoker age >35 years) — WHO MEC Category 4: age ≥35 years AND ≥15 cigarettes/day (<15/day = Category 3) markedly raises thromboembolism risk.
 
 
 **[Q34] ** — _Genital Pharma HY_ (PDF p.91)
 
 - **Q:** How does Clomiphene induce ovulation in female infertility?
 
-  - A. Blocks central ER in hypothalamus → ↑ GnRH/ FSH/LH ✅
+  - A. Blocks central ER in hypothalamus → ↑ GnRH/FSH/LH ✅
 
   - B. Directly mimics hCG
 
@@ -6483,22 +6484,22 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Mifepristone & Tamoxifen
 
-- **Answer:** B (Bromocriptine & Cabergoline) — Both are listed among the 6 ovulation-inducing agents in the memo.
+- **Answer:** B (Bromocriptine & Cabergoline) — Bromocriptine and cabergoline are dopamine D₂ agonists that suppress prolactin secretion and restore ovulation in hyperprolactinemia.
 
 
 **[Q40] ** — _Genital Pharma HY_ (PDF p.92)
 
-- **Q:** Why are ergot alkaloids (Methergine) BETTER than oxytocin for postpartum hemorrhage (PPH)?
+- **Q:** What advantage do ergot alkaloids (methylergometrine) offer as a 2nd-line uterotonic in refractory uterine atony (versus oxytocin)?
 
   - A. Safe for labor induction
 
-  - B. Produce prolonged sustained uterine contraction & less toxic ✅
+  - B. Produce prolonged sustained (tetanic) uterine contraction ✅
 
   - C. Given IV safely
 
   - D. Increase milk secretion
 
-- **Answer:** B (Produce prolonged sustained uterine contraction & less toxic) — Ergots are CI in labor induction (oxytocin is better) & CI IV (severe vasoconstriction!).
+- **Answer:** B (Produce prolonged sustained (tetanic) uterine contraction) — Oxytocin remains 1st-line for PPH with a safer side-effect profile. Ergometrine/methylergometrine is 2nd-line because it produces prolonged sustained tetanic contraction, but it carries greater toxicity (hypertension, vasospasm, stroke, MI) and is contraindicated in labor induction, IV push, and hypertension/preeclampsia.
 
 
 **[Q41] ** — _Genital Pharma HY_ (PDF p.92)
@@ -6513,7 +6514,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Metronidazole
 
-- **Answer:** B (Ceftriaxone IM single dose) — Ceftriaxone single IM dose; if severe cephalosporin allergy → oral Azithromycin 2 g single dose.
+- **Answer:** B (Ceftriaxone IM single dose) — Ceftriaxone single IM dose (BASHH/WHO: 1 g; CDC 2021: 500 mg, or 1 g if ≥150 kg). If severe cephalosporin allergy: IM gentamicin 240 mg + oral azithromycin 2 g single dose (NOT azithromycin monotherapy due to macrolide resistance).
 
 
 **[Q42] ** — _Genital Pharma HY_ (PDF p.92)
@@ -6528,7 +6529,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Macrolides & topical erythromycin
 
-- **Answer:** B (Quinolones & tetracyclines) — Use Ceftriaxone IM + Azithromycin + 0.5% erythromycin eye ointment (prevents ophthalmia neonatorum).
+- **Answer:** B (Quinolones & tetracyclines) — Mother: Ceftriaxone IM (+ azithromycin 1 g PO if Chlamydia is unexcluded). Neonate at delivery: 0.5% erythromycin eye ointment for ophthalmia neonatorum prophylaxis. Quinolones & tetracyclines are contraindicated in pregnancy.
 
 
 **[Q43] ** — _Genital Pharma HY_ (PDF p.93)
@@ -6578,17 +6579,17 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q46] ** — _Genital Pharma HY_ (PDF p.93)
 
-- **Q:** What is the first-line oral single-dose regimen for Trichomoniasis?
+- **Q:** What is the preferred oral CDC 2021 regimen for Trichomonas vaginalis in women (vs. single-dose regimen in men)?
 
-  - A. Acyclovir 400 mg
+  - A. Metronidazole 500 mg PO BID × 7 d (women); 2 g single dose (men) ✅
 
-  - B. Metronidazole 2 g PO single dose ✅
+  - B. Ceftriaxone 500 mg IM single dose
 
-  - C. Ceftriaxone 250 mg IM
+  - C. Azithromycin 1 g PO single dose
 
-  - D. Doxycycline 100 mg
+  - D. Doxycycline 100 mg BID × 7 d
 
-- **Answer:** B (Metronidazole 2 g PO single dose) — If failed: Metronidazole 500 mg BID × 7 d. CI (#) in 1st trimester of pregnancy!
+- **Answer:** A (Metronidazole 500 mg PO BID × 7 d (women); 2 g single dose (men)) — CDC 2021 recommends metronidazole 500 mg PO BID × 7 days as preferred 1st-line for women (higher cure rate than 2 g single dose; 2 g single dose is preferred for men). Oral metronidazole is safe in ALL trimesters of pregnancy (tinidazole is avoided in pregnancy).
 
 
 **[Q47] ** — _Genital Pharma HY_ (PDF p.93)
@@ -6623,7 +6624,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q49] ** — _Genital Pharma HY_ (PDF p.94)
 
-- **Q:** Which topical HPV wart treatment is NO LONGER recommended according to the CDC update in the memo?
+- **Q:** Which topical HPV wart treatment is NO LONGER recommended under CDC STI guidelines?
 
   - A. Cryotherapy (liquid N₂)
 
@@ -6633,12 +6634,12 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. BCA 80–90%
 
-- **Answer:** C (Podophyllin resin 10–25%) — CDC update explicitly states podophyllin resin 10–25% in benzoin is no longer recommended.
+- **Answer:** C (Podophyllin resin 10–25%) — CDC STI guidelines explicitly advise against podophyllin resin 10–25% in benzoin due to variable potency and toxicity.
 
 
 **[Q50] ** — _Genital Pharma HY_ (PDF p.94)
 
-- **Q:** What is the IV Penicillin G dose regimen for congenital syphilis in the memo?
+- **Q:** What is the IV aqueous crystalline penicillin G dose regimen for neonatal congenital syphilis?
 
   - A. 2.4 MU IM single dose
 
@@ -6648,7 +6649,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Ceftriaxone 250 mg IM
 
-- **Answer:** B (50,000 U/kg q12h × 7 d, then q8h (10 d total)) — Exact memo neonatal congenital syphilis dosing: 50,000 U/ kg q12h × 7 d then q8h to complete 10 days.
+- **Answer:** B (50,000 U/kg q12h × 7 d, then q8h (10 d total)) — Neonatal congenital syphilis dosing: aqueous penicillin G 50,000 U/kg IV q12h × 7 days, then q8h to complete 10 days.
 
 
 **[Q51] ★** — _Genital Pharma+_ (PDF p.94)
@@ -6843,7 +6844,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Rifampicin
 
-- **Answer:** B (Depot medroxyprogesterone acetate (DMPA)) — High-dose progestin; may cause reversible amenorrhea/ weight gain.
+- **Answer:** B (Depot medroxyprogesterone acetate (DMPA)) — High-dose progestin; may cause reversible amenorrhea/weight gain.
 
 
 **[Q64] ★** — _Obs Pharma+_ (PDF p.96)
@@ -6905,7 +6906,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Explain two mechanisms responsible for external testicular descent.
 
-- **Model Answer:** 1. Hormonal: Testosterone and Müllerian Inhibiting Substance (MIS). | 2. Mechanical: Shortening of the gubernaculum and increased intra-abdominal pressure.
+- **Model Answer:** 1. Transabdominal phase: primarily driven by INSL3 (insulin-like peptide 3; older texts also cite MIS). | 2. Inguinoscrotal phase: driven by androgens (testosterone/DHT) acting via the gubernaculum.
 
 
 **[Q5] (2.0M) ★★★★★** — _Past Exam Essays_ (PDF p.97)
@@ -6945,72 +6946,72 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[PyC1] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.98)
 
-- **Q:** Case 1 — Bilateral Undescended Testes: A 22-year-old man presents with infertility. Both testes are palpable in the inguinal canal. His beard, deep voice, and muscle bulk are completely normal.
+- **Q:** Case 1 — Bilateral Undescended Testes: A 22-year-old man presents with infertility. Both testes are palpable in the inguinal canal. His beard, deep voice, and muscle bulk are completely normal. Explain the semen/hormone findings and recommended surgical timing.
 
-- **Model Answer:** Semen shows azoospermia; testosterone is normal. | Spermatogonia are thermosensitive (damaged at 37°C → sterility), while Sertoli & Leydig cells are thermoresistant (normal T & 2° sex chars). Orchiopexy should have been done BEFORE age 10 to prevent sterility & cancer.
+- **Model Answer:** Semen shows azoospermia; serum testosterone is normal. | - Spermatogonia are thermosensitive (damaged at 37°C → sterility), whereas Sertoli & Leydig cells are thermoresistant (normal testosterone & 2° sex characteristics). | - Orchiopexy is recommended at 6–18 months (before 1–2 years; older sheets cited <10 years) to preserve fertility and reduce malignancy risk.
 
 
 **[PyC2] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.98)
 
-- **Q:** Case 2 — Post-Viagra Visual Complaint: A 56-year-old man taking an oral medication for erectile dysfunction reports difficulty telling blue from green.
+- **Q:** Case 2 — Post-Viagra Visual Complaint: A 56-year-old man taking an oral medication for erectile dysfunction reports difficulty telling blue from green. Identify the drug class and explain the mechanism of this side effect.
 
-- **Model Answer:** Sildenafil / Vardenafil therapy. | These drugs inhibit PDE-5 (prolonging cGMP → erection), but cross-inhibit retinal PDE-6, causing impaired blue–green color discrimination.
+- **Model Answer:** Sildenafil / vardenafil (PDE-5 inhibitors). | - Inhibit PDE-5 (prolonging cGMP → erection), but cross-inhibit retinal PDE-6, causing impaired blue–green color discrimination.
 
 
 **[PyC3] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.98)
 
-- **Q:** Case 3 — Tall Eunuchoid Male: A 19-year-old male has sparse pubic hair, infantile genitalia, very long limbs/tall stature, high voice, and elevated FSH & LH.
+- **Q:** Case 3 — Tall Eunuchoid Male: A 19-year-old male has sparse pubic hair, infantile genitalia, very long limbs/tall stature, high voice, and elevated FSH & LH. Identify the hormonal profile and explain the tall stature.
 
-- **Model Answer:** Low serum testosterone, high FSH & LH. | Primary hypogonadism (hypergonadotropic): loss of testosterone before puberty prevents epiphyseal closure (via aromatase → E2) → very tall stature, and loss of −ve feedback elevates FSH/LH.
+- **Model Answer:** Primary (hypergonadotropic) hypogonadism — low serum testosterone with high FSH & LH. | - Loss of testosterone before puberty prevents epiphyseal closure (via aromatase → E2) → tall eunuchoid stature; loss of negative feedback elevates FSH/LH.
 
 
 **[PyC4] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.99)
 
 - **Q:** Case 4 — Cycle Day Calculation: A healthy woman has a regular 26-day menstrual cycle with 3 days of bleeding. She asks when she is most likely to ovulate.
 
-- **Model Answer:** Luteal phase is constant = 14 days. | 26 − 14 = Day 12 starting from the 1st day of menstrual bleeding (or Day 9 after the last day of bleeding).
+- **Model Answer:** Day 12 from the 1st day of menstrual bleeding (or Day 9 after the end of menstruation). | - Luteal phase is constant ≈ 14 days (26 − 14 = 12).
 
 
 **[PyC5] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.99)
 
-- **Q:** Case 5 — Persistent Progesterone Effect?: A patient's basal body temperature rises by 0.5°C on Day 15 and her cervical mucus becomes thick, scanty, and acidic.
+- **Q:** Case 5 — Mid-Cycle Progesterone Effect: A patient's basal body temperature rises by 0.5°C on Day 15 and her cervical mucus becomes thick, scanty, and acidic. What physiological event does this confirm and why?
 
-- **Model Answer:** Confirms ovulation has occurred. | Corpus luteum secretes progesterone, which is thermogenic (+0.5°C on hypothalamus + ↑ thyroid) and converts cervical mucus from thin alkaline to thick acidic.
+- **Model Answer:** Confirms ovulation has occurred. | - Corpus luteum secretes progesterone, which is thermogenic (+0.3–0.5°C via hypothalamus) and converts cervical mucus from thin alkaline to thick acidic.
 
 
 **[PyC6] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.99)
 
-- **Q:** Case 6 — Early Breast Development Without FSH/LH: A 6-year-old girl develops breast buds and vaginal bleeding. Labs show VERY HIGH estrogen with suppressed FSH & LH.
+- **Q:** Case 6 — Early Breast Development Without FSH/LH: A 6-year-old girl develops breast buds and vaginal bleeding. Labs show very high estrogen with suppressed FSH & LH. State the diagnosis and likely underlying cause.
 
-- **Model Answer:** Ovarian mass on ultrasound (granulosa cell tumor). | Precocious pseudopuberty — 2° sex characters appear WITHOUT HPG activation or gametogenesis.
+- **Model Answer:** Precocious pseudopuberty — secondary sex characteristics appear WITHOUT HPG axis activation or gametogenesis. | - Likely cause: estrogen-secreting ovarian mass (e.g., granulosa cell tumor).
 
 
 **[PyC7] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.99)
 
-- **Q:** Case 7 — Morning Sickness Timing: A pregnant woman develops severe nausea and vomiting at 7 weeks' gestation. Urine test using anti-hCG antibody is strongly positive.
+- **Q:** Case 7 — Morning Sickness Timing: A pregnant woman develops severe nausea and vomiting at 7 weeks' gestation. Urine test using anti-hCG antibody is strongly positive. Explain the hormone curve causing these symptoms.
 
-- **Model Answer:** Peak hCG occurs during the 2nd month. | hCG appears in blood Day 6 / urine Day 14, peaks in month 2, and stimulates the CTZ → morning sickness before falling by week 10.
+- **Model Answer:** Peak hCG occurs around weeks 8–10 (up to 10–12 weeks) and then declines toward weeks 16–20. | - hCG appears in blood ~Day 6 / urine ~Day 14 and stimulates the chemoreceptor trigger zone (CTZ) → morning sickness.
 
 
 **[PyC8] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.99)
 
-- **Q:** Case 8 — Fetoplacental Monitoring: An obstetrician tracks maternal estriol levels during late pregnancy to assess fetal wellbeing.
+- **Q:** Case 8 — Fetoplacental Monitoring: An obstetrician tracks maternal estriol levels during late pregnancy to assess fetal wellbeing. What finding raises alarm and why?
 
-- **Model Answer:** Sudden sharp drop in estriol. | Estriol requires BOTH the placenta and fetal adrenal cortex (DHEA). A drop signals impaired fetal viability.
+- **Model Answer:** A sudden sharp drop in maternal estriol signals impaired fetal/placental viability. | - Estriol synthesis requires the intact fetoplacental unit (fetal adrenal DHEAS + fetal liver 16α-hydroxylation + placental aromatase).
 
 
 **[PyC9] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.99)
 
 - **Q:** Case 9 — Onset of Labor Mechanism: A medical student asks why labor starts at 40 weeks even though maternal plasma oxytocin has NOT yet risen initially.
 
-- **Model Answer:** Estrogen–progesterone shift. | High estrogen multiplies uterine oxytocin receptors ×100 and increases gap junctions → uterine excitability triggers labor, THEN positive feedback drives oxytocin surge.
+- **Model Answer:** Estrogen–progesterone shift. | - High estrogen multiplies uterine oxytocin receptors (×100) and increases gap junctions → coordinated uterine contractions.
 
 
 **[PyC10] (1.5M) ** — _Clinical Physiology Vignettes_ (PDF p.100)
 
-- **Q:** Case 10 — Lactational Amenorrhea: A mother exclusively breastfeeding 3 months postpartum has not resumed menstruation, whereas her non-breastfeeding friend resumed at 6 weeks.
+- **Q:** Case 10 — Lactational Amenorrhea: A mother exclusively breastfeeding 3 months postpartum has not resumed menstruation, whereas her non-breastfeeding friend resumed at 6 weeks. Explain the hormonal mechanism.
 
-- **Model Answer:** High prolactin from suckling. | Suckling → ↓ PIH → ↑ PRL (milk synthesis + suppresses GnRH/FSH/LH → anovulation & amenorrhea). First period: ~6 wk (non-lactating) vs ~6 mo (breastfeeding).
+- **Model Answer:** High prolactin from suckling. | - Suckling → ↓ PIH (dopamine) → ↑ PRL (milk synthesis + suppresses GnRH/FSH/LH → anovulation & amenorrhea). First period: ~6 wk (non-lactating) vs ~6 mo (exclusively breastfeeding).
 
 
 **[PyE1] (2.0M) ** — _Extended Physiology Essays_ (PDF p.100)
@@ -7429,7 +7430,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 38–40°C
 
-- **Answer:** B (32–35°C) — Spermatogenesis needs 32–35°C (maintained by descent at 7th mo, thin skin, cremaster/dartos, and counter-current heat exchange).
+- **Answer:** B (32–35°C) — Testis traverses the inguinal canal around month 7 and enters the scrotum around month 8 of gestation.
 
 
 **[Q26] ** — _Repro Physio HY_ (PDF p.106)
@@ -7451,15 +7452,15 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Surgical fixation (orchiopexy) for cryptorchidism should be performed as early as possible, before age:
 
-  - A. 1 year
+  - A. 1 year ✅
 
-  - B. 10 years ✅
+  - B. 10 years
 
   - C. 18 years
 
   - D. 25 years
 
-- **Answer:** B (10 years) — Memo rule: fix testis in scrotum before 10 years to reduce sterility and abdominal cancer risk.
+- **Answer:** A (1 year) — Current AAP/AUA/EAU pediatric urology guidelines recommend orchiopexy at 6–18 months (ideally before age 1–2 years) to preserve germ cells and reduce malignancy risk. (Older lecture sheets sometimes cited <10 years.)
 
 
 **[Q28] ** — _Repro Physio HY_ (PDF p.106)
@@ -7554,7 +7555,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q34] ** — _Repro Physio HY_ (PDF p.107)
 
-- **Q:** According to Dr. Abdelhamid's memo, a sperm count below what value defines STERILITY?
+- **Q:** According to historical WHO 1999 / lecture cutoffs, a sperm count below what value defines marked oligozoospermia (severe subfertility)?
 
   - A. 100 million/mL
 
@@ -7564,7 +7565,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 20 million/mL ✅
 
-- **Answer:** D (20 million/mL) — <50×10⁶/mL is subfertile; <20×10⁶/mL is sterile.
+- **Answer:** D (20 million/mL) — <20×10⁶/mL was the WHO 1999 oligozoospermia threshold (modern WHO 2021 lower reference limit is 16×10⁶/mL; absolute sterility requires azoospermia or complete immotility).
 
 
 **[Q35] ** — _Repro Physio HY_ (PDF p.107)
@@ -7654,7 +7655,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Resolution
 
-- **Answer:** C (Ejaculation proper) — Erection = parasympathetic/NANC (lumbar); Emission = sympathetic (upper lumbar); Ejaculation proper = somatic (lower lumbar/upper sacral).
+- **Answer:** C (Ejaculation proper) — Erection = parasympathetic/NANC (sacral S2–S4, pelvic splanchnic nerves); Emission = sympathetic (T10–L2, upper lumbar); Ejaculation proper = somatic (pudendal nerve, S2–S4; sacral/lower lumbar cord reflex).
 
 
 **[Q41] ** — _Repro Physio HY_ (PDF p.108)
@@ -7704,7 +7705,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q44] ** — _Repro Physio HY_ (PDF p.109)
 
-- **Q:** Ovulation occurs approximately how many hours AFTER the LH surge?
+- **Q:** Ovulation occurs approximately how many hours after the LH peak?
 
   - A. 2 hours
 
@@ -7714,22 +7715,22 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 72 hours
 
-- **Answer:** B (9 hours) — Memo rule: LH surge precedes ovulation by 9 hours.
+- **Answer:** B (9 hours) — Ovulation occurs ~9–12 hours after the LH peak (and ~34–36 hours after the onset of the LH surge).
 
 
 **[Q45] ** — _Repro Physio HY_ (PDF p.109)
 
 - **Q:** In a woman with a regular 32-day cycle and 5-day menstruation, ovulation is expected on:
 
-  - A. Day 14 from start
+  - A. Day 14 from start (Day 14 from end)
 
-  - B. Day 18 from start (Day 13 from end) ✅
+  - B. Day 18 from start (Day 13 after the end of menstruation) ✅
 
-  - C. Day 12 from start
+  - C. Day 10 from start (Day 5 after the end of menstruation)
 
-  - D. Day 22 from start
+  - D. Day 22 from start (Day 17 after the end of menstruation)
 
-- **Answer:** B (Day 18 from start (Day 13 from end)) — Subtract constant 14-day luteal phase: 32 − 14 = Day 18 from start (18 − 5 = Day 13 from end).
+- **Answer:** B (Day 18 from start (Day 13 after the end of menstruation)) — Subtract constant 14-day luteal phase: 32 − 14 = Day 18 from start of cycle (18 − 5 = Day 13 after the end of menstruation).
 
 
 **[Q46] ** — _Repro Physio HY_ (PDF p.109)
@@ -7864,12 +7865,12 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Peritoneal cavity
 
-- **Answer:** B (Outer 1/3 of the fallopian tube) — Fertilization occurs in the outer 1/3 of the fallopian tube ~30 min after ejaculation.
+- **Answer:** B (Outer 1/3 of the fallopian tube) — Sperm can reach the ampulla as early as ~30 min after ejaculation, though fertilization typically occurs several hours later following capacitation (12–24 h oocyte viability window).
 
 
 **[Q55] ** — _Repro Physio HY_ (PDF p.111)
 
-- **Q:** Which protein on the sperm head binds the zona pellucida receptor to trigger the species-specific acrosomal reaction?
+- **Q:** Which protein on the sperm head binds integrins on the oocyte plasma membrane (oolemma) during sperm–egg membrane fusion?
 
   - A. CatSper
 
@@ -7879,7 +7880,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Inhibin
 
-- **Answer:** B (Fertilin) — Fertilin mediates species-specific binding to the zona pellucida.
+- **Answer:** B (Fertilin) — Fertilin (ADAM1/ADAM2) binds oocyte plasma-membrane integrins to mediate sperm–egg membrane fusion after the acrosome reaction (zona pellucida ZP3 binding involves distinct ligands such as zonadhesin/β1,4-galactosyltransferase).
 
 
 **[Q56] ** — _Repro Physio HY_ (PDF p.111)
@@ -7894,7 +7895,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Blood Week 5 / Urine Week 10
 
-- **Answer:** B (Blood Day 6 / Urine Day 14) — hCG appears in blood at Day 6, urine at Day 14, peaks in month 2, drops by week 10.
+- **Answer:** B (Blood Day 6 / Urine Day 14) — hCG appears in blood ~Day 6 / urine ~Day 14, peaks at weeks 8–10 (up to 10–12), then declines toward weeks 16–20.
 
 
 **[Q57] ** — _Repro Physio HY_ (PDF p.111)
@@ -8149,7 +8150,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Oxytocin surge
 
-- **Answer:** B (Negative feedback by estrogen & inhibin B on FSH) — Switches to positive feedback only when E2 >200 pg/ mL for ~48h.
+- **Answer:** B (Negative feedback by estrogen & inhibin B on FSH) — Switches to positive feedback only when E2 >200 pg/mL for ~48h.
 
 
 **[Q74] ★** — _Repro Physio+_ (PDF p.114)
@@ -8189,7 +8190,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Define significant bacteriuria and list the 3 indications to treat asymptomatic bacteriuria.
 
-- **Model Answer:** ≥10⁵ CFU/mL of same organism. Treat asymptomatic ONLY in: (1) Pregnancy, (2) Urinary tract procedures, (3) Neutropenia.
+- **Model Answer:** Significant bacteriuria: ≥10⁵ CFU/mL in midstream clean-catch urine (lower thresholds apply to catheterized/suprapubic samples). | Treat asymptomatic bacteriuria in: (1) pregnancy, (2) endoscopic urologic procedures with mucosal trauma, (3) neutropenia (note: IDSA 2019 considers evidence insufficient/makes no formal recommendation for high-risk neutropenia).
 
 
 **[Mi3] (1.5M) ** — _STIs & TORCH Core_ (PDF p.115)
@@ -8203,28 +8204,28 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Compare non-specific (VDRL/RPR) vs specific (FTA-ABS/TP-PA) syphilis serology.
 
-- **Model Answer:** Non-specific detect reagin (cardiolipin), cheap screening, decline with tx (monitor efficacy), false +ve (SLE/leprosy) & false −ve (prozone/3°). Specific detect T. pallidum Nichol's strain, confirmatory, stay +ve for life.
+- **Model Answer:** Non-specific detect reagin (cardiolipin), cheap screening, decline with tx (monitor efficacy), false +ve (SLE/leprosy) & false −ve (prozone/3°). Specific detect T. pallidum Nichols strain, confirmatory, stay +ve for life.
 
 
 **[Mi5] (1.5M) ** — _STIs & TORCH Core_ (PDF p.115)
 
 - **Q:** Describe the Jarisch–Herxheimer reaction.
 
-- **Model Answer:** 2–12 h after treating 2° syphilis; rapid lysis releases lipoproteins → headache, malaise, fever, chills, hypotension, intensified lesions; resolves within 12 h.
+- **Model Answer:** Jarisch–Herxheimer reaction: acute febrile reaction (fever, chills, myalgia, hypotension) within ~2–24 h of initiating penicillin for any stage of syphilis (most common in secondary syphilis); self-limiting within ~12–24 h.
 
 
 **[Mi6] (1.5M) ** — _STIs & TORCH Core_ (PDF p.116)
 
 - **Q:** Compare Syphilis, Chancroid, and LGV clinically.
 
-- **Model Answer:** Syphilis: painless hard chancre + bilateral LNs. Chancroid (H. ducreyi): painful soft ulcer + unilateral painful LNs. LGV (C. trachomatis L1–3): painless ulcer + bilateral painful discharging LNs.
+- **Model Answer:** Syphilis (T. pallidum): painless indurated chancre, rubbery painless nodes. Chancroid (H. ducreyi): painful soft ulcer, tender suppurative buboes. LGV (C. trachomatis L1–L3): transient painless papule → painful matted inguinal buboes (unilateral in ~2/3 of cases; groove sign).
 
 
 **[Mi7] (1.5M) ** — _STIs & TORCH Core_ (PDF p.116)
 
 - **Q:** List the two recombinant HPV vaccines and their target types.
 
-- **Model Answer:** Quadrivalent (types 6, 11 warts + 16, 18 cancer) and bivalent Cervarix (types 16, 18 + AS04 adjuvant).
+- **Model Answer:** Bivalent (16, 18), quadrivalent (6, 11, 16, 18), and 9-valent / Gardasil 9 (6, 11, 16, 18, 31, 33, 45, 52, 58) recombinant L1 capsid vaccines.
 
 
 **[Mi8] (1.5M) ** — _STIs & TORCH Core_ (PDF p.116)
@@ -8259,35 +8260,35 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Outline the screening, lab ID, and prevention of neonatal Group B Streptococcus (GBS).
 
-- **Model Answer:** Screen ALL pregnant women at 35–37 wks (vaginal + rectal swabs). ID: β-hemolytic, CAMP +ve, Hippurate +ve. Prevent: intrapartum IV penicillin G (or ampicillin).
+- **Model Answer:** Universal rectovaginal swab screening for GBS at 36 0/7–37 6/7 weeks gestation (ACOG 797; previously 35–37 wks per CDC 2010), plus intrapartum IV penicillin G prophylaxis if positive or risk factors present.
 
 
 **[Mi13] (1.5M) ** — _STIs & TORCH Core_ (PDF p.117)
 
 - **Q:** Why is Listeria monocytogenes called a cold-growing, cell-to-cell pathogen?
 
-- **Model Answer:** Grows at 4°C (cold enrichment; cheese/coleslaw); tumbling motility 18–22°C; Listeriolysin O escapes phagosome & spreads cell-to-cell (avoids Ab/complement → CMI immunity).
+- **Model Answer:** Listeriolysin O lyses the phagolysosome (escapes phagosome); ActA mediates actin-polymerization rocket motility and cell-to-cell spread without exposing Listeria to extracellular antibody.
 
 
 **[Mi14] (1.5M) ** — _STIs & TORCH Core_ (PDF p.117)
 
 - **Q:** Differentiate early vs late congenital syphilis.
 
-- **Model Answer:** Early (<2 yrs): snuffles (rhinitis), rash, HSM, LNs, saddle nose. Late (>2 yrs): interstitial keratitis, Hutchinson's teeth, saddle nose, periostitis, deafness, optic atrophy, CNS anomalies.
+- **Model Answer:** Early congenital syphilis (<2 yrs): rhinitis (snuffles), maculopapular rash, hepatosplenomegaly, osteochondritis. Late (>2 yrs): Hutchinson triad (notched incisors, interstitial keratitis, CN VIII deafness), saber shins, and saddle nose (sequela of early snuffles).
 
 
 **[Mi15] (1.5M) ** — _STIs & TORCH Core_ (PDF p.117)
 
 - **Q:** Name the critical fetal window and classic triad/features of congenital Rubella.
 
-- **Model Answer:** First 16 weeks (organogenesis): LBW, CHD, cataracts, deafness, microcephaly, mental retardation. MMR contraindicated 1 mo before pregnancy.
+- **Model Answer:** Critical window: first 16 weeks (especially 1st trimester; highest risk of severe defects). | Classic triad: (1) Sensorineural deafness, (2) Cataracts, (3) Congenital heart disease (classically PDA). | Prevention: MMR vaccine is live-attenuated and strictly contraindicated during pregnancy (vaccinate non-pregnant susceptible women).
 
 
 **[Mi16] (1.5M) ** — _STIs & TORCH Core_ (PDF p.117)
 
 - **Q:** Give the risk figures for primary CMV infection in pregnancy.
 
-- **Model Answer:** 40% chance fetus gets infected; 5% chance symptomatic; up to 30% CNS sequelae if 1st trimester.
+- **Model Answer:** Primary maternal CMV: ~30–40% vertical transmission; ~10–15% symptomatic at birth (petechiae, jaundice, microcephaly, hepatosplenomegaly, periventricular calcifications); ~20% overall develop long-term sequelae (most commonly sensorineural hearing loss).
 
 
 **[Mi17] (1.5M) ** — _STIs & TORCH Core_ (PDF p.117)
@@ -8341,9 +8342,9 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[MiE6] (2.0M) ** — _Extended Microbiology Comparisons_ (PDF p.119)
 
-- **Q:** Contrast Candidiasis, Bacterial Vaginosis, and Trichomoniasis (pH, discharge, microscopy).
+- **Q:** Contrast Candidiasis, Bacterial Vaginosis, and Trichomoniasis (pH, discharge, microscopy, and treatment).
 
-- **Model Answer:** Candida: pH ≤4.5, white cottage-cheese, pseudohyphae on KOH. BV: pH >4.5, thin gray fishy odor, clue cells. Trich: pH >4.5, frothy yellow-green + strawberry cervix, motile trophozoites.
+- **Model Answer:** Candida albicans: pH ≤4.5, thick white cottage-cheese discharge, budding yeast/pseudohyphae on 10% KOH; tx: topical azole (e.g. clotrimazole) or oral fluconazole 150 mg single dose. | Bacterial vaginosis (G. vaginalis): pH >4.5, thin gray fishy-odor discharge, clue cells + positive 10% KOH whiff test; tx: oral/vaginal metronidazole (or clindamycin). | Trichomonas vaginalis: pH >4.5, frothy yellow-green discharge + strawberry cervix, motile flagellated trophozoites; tx: oral metronidazole 500 mg BID × 7 d (women) / 2 g single dose (men) + treat partner.
 
 
 ### Microbiology — MCQs (60)
@@ -8440,7 +8441,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q7] ★★★** — _2018–20 · URO2_ (PDF p.121)
 
-- **Q:** What is the regimen for latent syphilis in a patient allergic to penicillin?
+- **Q:** What is the regimen for late/unknown-duration latent syphilis in a patient allergic to penicillin?
 
   - A. Doxycycline twice daily for 28 days ✅
 
@@ -8450,7 +8451,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Metronidazole for 3 days
 
-- **Answer:** A (Doxycycline twice daily for 28 days) — Late/unknown-duration latent syphilis with penicillin allergy requires 28 days of oral doxycycline.
+- **Answer:** A (Doxycycline twice daily for 28 days) — Late/unknown-duration latent syphilis (>1 yr) with penicillin allergy requires doxycycline 100 mg BID × 28 days (primary, secondary, or early latent <1 yr = 14 days).
 
 
 **[Q8] ★★★★** — _2019 P2 · URO2_ (PDF p.121)
@@ -8465,7 +8466,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Oral fluconazole single dose
 
-- **Answer:** B (Weekly benzathine penicillin G × 3 wks) — Penicillin is the only proven safe therapy in pregnancy (original 2019 sheet note: '3 wks ampicillin + 1 dose').
+- **Answer:** B (Weekly benzathine penicillin G × 3 wks) — Benzathine penicillin G is the only proven safe and effective therapy for syphilis in pregnancy (late latent/unknown duration: 2.4 MU IM weekly × 3 weeks; early syphilis: 1 dose, optional 2nd dose 1 wk later).
 
 
 **[Q9] ★★★** — _2018–20_ (PDF p.121)
@@ -8510,7 +8511,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Gram-negative diplococci
 
-- **Answer:** A (Multinucleated giant cells & inclusions) — HSV produces characteristic multinucleated giant cells and Cowdry A intranuclear inclusion bodies.
+- **Answer:** A (Multinucleated giant cells & inclusions) — Routine Giemsa Tzanck smears show multinucleated giant cells, nuclear molding, and ballooning degeneration. Cowdry A intranuclear inclusions are classically seen on H&E biopsy histology or Pap stain (PCR is the modern gold standard).
 
 
 **[Q12] ★★★** — _2018–20_ (PDF p.121)
@@ -8665,7 +8666,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q22] ** — _STIs/TORCH HY_ (PDF p.123)
 
-- **Q:** What is the 2nd most common cause of honeymoon cystitis in sexually active women (13– 40 yrs)?
+- **Q:** What is the 2nd most common cause of honeymoon cystitis in sexually active women (13–40 yrs)?
 
   - A. Enterococcus faecalis
 
@@ -8720,7 +8721,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. All honeymoon cystitis cases
 
-- **Answer:** B (Pregnant women, UT procedures, or neutropenia) — Memo restricts asymptomatic bacteriuria treatment strictly to pregnancy, urinary procedures, and neutropenia.
+- **Answer:** B (Pregnant women, UT procedures, or neutropenia) — Treat asymptomatic bacteriuria in pregnancy and before endoscopic urologic procedures with mucosal trauma. (Neutropenia is often listed in classic texts; IDSA 2019 notes insufficient evidence for a formal recommendation.)
 
 
 **[Q26] ** — _STIs/TORCH HY_ (PDF p.124)
@@ -8825,7 +8826,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 2–3 weeks
 
-- **Answer:** B (2–12 hours) — Rapid lysis releases lipoproteins causing fever, chills, hypotension & worse lesions (resolves in 12 h).
+- **Answer:** B (2–12 hours) — Jarisch–Herxheimer reaction occurs after treating any stage of syphilis (most common in 2°) and typically resolves within ~12–24 h.
 
 
 **[Q33] ** — _STIs/TORCH HY_ (PDF p.125)
@@ -8890,7 +8891,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q37] ** — _STIs/TORCH HY_ (PDF p.126)
 
-- **Q:** Which specimen is NOT suitable for diagnosing female gonorrhea?
+- **Q:** Which specimen is NOT suitable for diagnosing female gonorrhea by culture/microscopy?
 
   - A. Endocervical swab
 
@@ -8900,7 +8901,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Joint aspirate (in DGI)
 
-- **Answer:** C (High vaginal swab (HVS)) — HVS is unsuitable in adult females because adult squamous vagina is not infected by N. gonorrhoeae.
+- **Answer:** C (High vaginal swab (HVS)) — HVS is unsuitable for culture/microscopy in adult females because adult squamous vaginal epithelium is not infected by N. gonorrhoeae (use endocervical swab for culture; vulvovaginal swab IS preferred for NAAT).
 
 
 **[Q38] ** — _STIs/TORCH HY_ (PDF p.126)
@@ -8945,7 +8946,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Unpasteurized cheese
 
-- **Answer:** B (Prolonged ROM >18 hours) — GBS causes 81% early-onset sepsis; screen ALL pregnant women at 35–37 wks + intrapartum IV penicillin G.
+- **Answer:** B (Prolonged ROM >18 hours) — GBS is the leading cause of early-onset neonatal sepsis (~30–40% of cases); note ~81% of term EO-GBS cases occur in infants born to screen-negative mothers. Screen ALL pregnant women at 36 0/7–37 6/7 wks (previously 35–37 wks per CDC 2010) + intrapartum IV penicillin G.
 
 
 **[Q41] ** — _STIs/TORCH HY_ (PDF p.126)
@@ -8965,7 +8966,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q42] ** — _STIs/TORCH HY_ (PDF p.126)
 
-- **Q:** What percentage of babies with neonatal HSV infection may present WITHOUT skin lesions?
+- **Q:** What percentage of babies with disseminated neonatal HSV infection may present WITHOUT skin lesions?
 
   - A. 5%
 
@@ -8975,7 +8976,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 75%
 
-- **Answer:** C (39%) — Up to 39% lack skin lesions; start IV acyclovir immediately without waiting for PCR results.
+- **Answer:** C (39%) — Per Kimberlin et al. (2001), 39% of disseminated neonatal HSV cases lack skin lesions (vs. 32% CNS disease and 17% SEM disease). Start IV acyclovir empirically without waiting for PCR.
 
 
 **[Q43] ** — _STIs/TORCH HY_ (PDF p.127)
@@ -9059,7 +9060,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - A. HSV-2
 
-  - B. Lymphogranuloma venereum (C. trachomatis L1– L3) ✅
+  - B. Lymphogranuloma venereum (C. trachomatis L1–L3) ✅
 
   - C. Condyloma acuminatum
 
@@ -9263,7 +9264,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Explain why the placental barrier differs in early pregnancy compared to late pregnancy.
 
-- **Model Answer:** Early pregnancy (4 layers): (1) Syncytiotrophoblast, (2) Cytotrophoblast, (3) Basement membrane of trophoblast, (4) Fetal capillary endothelium. | Late pregnancy: The cytotrophoblast disappears and CT decreases, making the barrier thinner for faster maternal–fetal exchange.
+- **Model Answer:** Early pregnancy barrier: (1) Syncytiotrophoblast, (2) Cytotrophoblast (& basal lamina), (3) Villous connective tissue (extraembryonic mesoderm) core, (4) Fetal capillary endothelium (& basal lamina). | Late pregnancy: cytotrophoblast becomes sparse/discontinuous, villous CT thins markedly, and basal laminae fuse to maximize maternal–fetal exchange.
 
 
 **[Q3] (1.0M) ★★★★★** — _Past Exam Essays_ (PDF p.130)
@@ -9282,72 +9283,72 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[HC1] (1.0M) ** — _Histology Spotters_ (PDF p.130)
 
-- **Q:** Spotter 1 — Largest Tubule Cell: Biopsy of normal testis shows large cells with swirling chromatin inside the adluminal compartment.
+- **Q:** Spotter 1 — Largest Tubule Cell: Biopsy of normal testis shows large cells with swirling chromatin inside the adluminal compartment. Identify the cell and state its chromosomal/DNA content.
 
-- **Model Answer:** 46-d chromosomes, 4n DNA; remains 22 days in prophase I. | Primary spermatocytes — the largest & commonest spermatogenic cells seen in sections.
+- **Model Answer:** Primary spermatocytes — the largest & commonest spermatogenic cells seen in sections. | - 46-d chromosomes, 4n DNA; remains ~22 days in prophase I.
 
 
 **[HC2] (1.0M) ** — _Histology Spotters_ (PDF p.130)
 
-- **Q:** Spotter 2 — Tubular Fibrosis After Cryptorchidism: An adult with an undescended testis undergoes biopsy showing tubules lined exclusively by elongated columnar cells with indented basal nuclei.
+- **Q:** Spotter 2 — Tubular Fibrosis After Cryptorchidism: An adult with an undescended testis undergoes biopsy showing tubules lined exclusively by elongated columnar cells with indented basal nuclei. Identify this finding.
 
-- **Model Answer:** No germ cells seen anywhere. | Sertoli-cell-only appearance from irreversible thermal damage in cryptorchidism.
+- **Model Answer:** Sertoli-cell-only appearance from irreversible thermal damage in cryptorchidism. | - No germ cells seen anywhere.
 
 
 **[HC3] (1.0M) ** — _Histology Spotters_ (PDF p.131)
 
-- **Q:** Spotter 3 — Steroid Cell Crystals: EM of polygonal interstitial cells shows extensive SER, tubular mitochondrial cristae, lipid droplets, NO secretory vesicles, and rod-shaped crystals.
+- **Q:** Spotter 3 — Steroid Cell Crystals: EM of polygonal interstitial cells shows extensive SER, tubular mitochondrial cristae, lipid droplets, NO secretory vesicles, and rod-shaped crystals. Identify the cell, crystals, and tropic hormone.
 
-- **Model Answer:** ICSH/LH target. | Interstitial cells of Leydig containing Reinke crystals (testosterone-producing).
+- **Model Answer:** Interstitial cells of Leydig containing Reinke crystals (testosterone-producing). | - ICSH/LH target.
 
 
 **[HC4] (1.0M) ** — _Histology Spotters_ (PDF p.131)
 
-- **Q:** Spotter 4 — Narrow Star-Shaped Lumen: Cross-section of a male genital duct shows a tiny folded lumen, pseudostratified columnar epithelium with stereocilia, and 3 massive smooth muscle layers.
+- **Q:** Spotter 4 — Narrow Star-Shaped Lumen: Cross-section of a male genital duct shows a tiny folded lumen, pseudostratified columnar epithelium with stereocilia, and 3 massive smooth muscle layers. Identify the duct and list its muscle layers.
 
-- **Model Answer:** Inner long, middle circular, outer long. | Vas deferens (ductus deferens) — site of vasectomy.
+- **Model Answer:** Vas deferens (ductus deferens) — site of vasectomy. | - Smooth muscle layers: inner longitudinal, middle circular, outer longitudinal.
 
 
 **[HC5] (1.0M) ** — _Histology Spotters_ (PDF p.131)
 
-- **Q:** Spotter 5 — Elderly Man Obstruction: Histology of prostate from a 72-year-old man shows pink concentric calcified bodies inside glandular lumina and enlarged inner periurethral glands.
+- **Q:** Spotter 5 — Elderly Man Obstruction: Histology of prostate from a 72-year-old man shows pink concentric calcified bodies inside glandular lumina and enlarged inner periurethral glands. Identify both findings.
 
-- **Model Answer:** V-shaped prostatic urethra. | Corpora amylacea (incidental) + mucosal/submucosal zone hypertrophy causing urinary obstruction.
+- **Model Answer:** Corpora amylacea (incidental aging concretions) + transition-zone/periurethral glandular hyperplasia (BPH) causing urinary obstruction. | - Note: prostatic urethra appears crescentic/V-shaped in cross-section due to the urethral crest.
 
 
 **[HC6] (1.0M) ** — _Histology Spotters_ (PDF p.131)
 
-- **Q:** Spotter 6 — Blood–Follicle Barrier Failure?: Ovarian cortex shows a degenerating follicle invaded by fibroblasts and macrophages with apoptotic granulosa cells.
+- **Q:** Spotter 6 — Degenerating Ovarian Follicle: Ovarian cortex shows a degenerating follicle invaded by fibroblasts and macrophages with apoptotic granulosa cells. Identify this structure and its frequency.
 
-- **Model Answer:** 99.8% of follicles suffer this fate. | Atretic follicle (only 0.1–0.2% mature and ovulate).
+- **Model Answer:** Atretic follicle (only 0.1–0.2% of follicles mature and ovulate). | - ~99.8% of follicles undergo atresia.
 
 
 **[HC7] (1.0M) ** — _Histology Spotters_ (PDF p.131)
 
-- **Q:** Spotter 7 — Festooned Tube Lining: Biopsy of fallopian tube ampulla shows secretory peg cells projecting taller than ciliated cells.
+- **Q:** Spotter 7 — Festooned Tube Lining: Biopsy of fallopian tube ampulla shows secretory peg cells projecting taller than ciliated cells. Identify the phase and dominant hormone.
 
-- **Model Answer:** Progesterone-dominated phase. | Post-ovulatory (secretory) fallopian tube mucosa — festooned appearance.
+- **Model Answer:** Post-ovulatory (secretory) fallopian tube mucosa — festooned appearance. | - Progesterone-dominated phase.
 
 
 **[HC8] (1.0M) ** — _Histology Spotters_ (PDF p.131)
 
-- **Q:** Spotter 8 — Figure-'8' Hemostasis: A thick smooth muscle layer of the uterus contains interlacing circular & oblique bundles surrounding large blood vessels.
+- **Q:** Spotter 8 — Figure-'8' Hemostasis: A thick smooth muscle layer of the uterus contains interlacing circular & oblique bundles surrounding large blood vessels. Identify this layer and its clinical role.
 
-- **Model Answer:** Prevents postpartum hemorrhage. | Stratum vasculare (middle thickest layer of myometrium).
+- **Model Answer:** Stratum vasculare (middle thickest layer of myometrium). | - Compresses blood vessels after delivery to prevent postpartum hemorrhage.
 
 
 **[HC9] (1.0M) ** — _Histology Spotters_ (PDF p.132)
 
-- **Q:** Spotter 9 — Vacuolated Gland-Free Mucosa: Slide shows stratified squamous non-keratinized epithelium appearing pale/vacuolated, with Langerhans cells and NO glands in the lamina propria.
+- **Q:** Spotter 9 — Vacuolated Gland-Free Mucosa: Slide shows stratified squamous non-keratinized epithelium appearing pale/vacuolated, with Langerhans cells and NO glands in the lamina propria. Identify this organ and its protective mechanism.
 
-- **Model Answer:** Low pH via fermentation. | Vagina — glycogen-rich vacuolated epithelium, only gland-free female tract organ.
+- **Model Answer:** Vagina — glycogen-rich vacuolated epithelium lacking true glands (note: fallopian tube also lacks multicellular glands). | - Lactobacilli ferment glycogen to lactic acid (low pH).
 
 
 **[HC10] (1.0M) ** — _Histology Spotters_ (PDF p.132)
 
-- **Q:** Spotter 10 — First Milk After Labor: Microscopy of alveoli 2 days postpartum shows watery secretion high in protein, lactose & IgA, and low in fat.
+- **Q:** Spotter 10 — First Milk After Labor: Microscopy of mammary alveoli 2 days postpartum shows a thick, yellowish secretion high in protein & secretory IgA, and LOW in fat and lactose. Identify this secretion and state its duration and main function.
 
-- **Model Answer:** Continues ~3 days postpartum. | Colostrum — provides passive gut immunity to the newborn.
+- **Model Answer:** Colostrum — provides passive gut immunity (secretory IgA) to the newborn. | - Continues ~3 days postpartum.
 
 
 **[HE1] (2.0M) ** — _Extended Histology Comparisons_ (PDF p.132)
@@ -9489,7 +9490,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Transitional urothelium
 
-- **Answer:** C (Two cuboidal layers + myoepithelial cells) — Lactiferous/interlobular ducts are lined by a bilayer of cuboidal/ columnar luminal cells and outer myoepithelial cells.
+- **Answer:** C (Two cuboidal layers + myoepithelial cells) — Lactiferous/interlobular ducts are lined by a bilayer of cuboidal/columnar luminal cells and outer myoepithelial cells.
 
 
 **[Q8] ★★★** — _2018–20_ (PDF p.135)
@@ -9511,15 +9512,15 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** Which cellular component secretes progesterone after ovulation (corpus luteum)?
 
-  - A. Theca lutein cells (with granulosa lutein) ✅
+  - A. Granulosa lutein cells (with theca lutein) ✅
 
-  - B. Oocyte zona pellucida
+  - B. Sertoli cells
 
-  - C. Germinal epithelium
+  - C. Primary oocyte
 
-  - D. Primordial follicle flattening cells
+  - D. Ovarian surface epithelium
 
-- **Answer:** A (Theca lutein cells (with granulosa lutein)) — After ovulation, granulosa and theca interna cells luteinize to form the progesterone-secreting corpus luteum.
+- **Answer:** A (Granulosa lutein cells (with theca lutein)) — Granulosa lutein cells (~80% of corpus luteum) are the primary progesterone secretors, assisted by smaller theca lutein cells.
 
 
 **[Q10] ★★★** — _2018–20_ (PDF p.135)
@@ -9569,7 +9570,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q13] ** — _Genital Histo HY_ (PDF p.136)
 
-- **Q:** According to Dr. Hegazy's Histology memo, the duration of spermatogenesis is:
+- **Q:** In classic histology texts, the duration of spermatogenesis is commonly cited as:
 
   - A. 22 days
 
@@ -9579,7 +9580,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 90 days
 
-- **Answer:** C (64 days) — Dr. Hegazy Histology memo states 64 days (note: Dr. Abdelhamid Physiology memo states 74 days).
+- **Answer:** C (64 days) — Histology texts typically cite ~64 days (physiology texts such as Guyton cite ~74 days).
 
 
 **[Q14] ** — _Genital Histo HY_ (PDF p.136)
@@ -9779,7 +9780,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q27] ** — _Genital Histo HY_ (PDF p.138)
 
-- **Q:** Which accessory gland contributes ~70% of the ejaculate (Dr. Hegazy memo) and has highly folded mucosa?
+- **Q:** Which accessory gland has highly folded mucosa and contributes the majority (~60–70%) of ejaculate volume?
 
   - A. Prostate
 
@@ -9849,7 +9850,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Mesothelium of broad ligament
 
-- **Answer:** B (Germinal epithelium (cubical/flat)) — Germinal epithelium (cubical/flat, NOT mesothelium) covers the ovary → 70% of ovarian tumors.
+- **Answer:** B (Germinal epithelium (cubical/flat)) — Ovarian surface ('germinal') epithelium is a simple cuboidal/flattened modified mesothelium (continuous with peritoneal mesothelium) → gives rise to ~70% of ovarian tumors.
 
 
 **[Q32] ** — _Genital Histo HY_ (PDF p.139)
@@ -9939,12 +9940,12 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Interstitial gland
 
-- **Answer:** B (Corpus albicans) — Corpus albicans decreases in size but never disappears.
+- **Answer:** B (Corpus albicans) — Corpora albicantia are fibrous hyaline scars that slowly involute/resorb over months to years.
 
 
 **[Q38] ** — _Genital Histo HY_ (PDF p.140)
 
-- **Q:** The usual site of fertilization inside the fallopian tube (Dr. Hegazy memo) is the:
+- **Q:** The usual site of fertilization inside the fallopian tube is the:
 
   - A. Intramural portion
 
@@ -9954,7 +9955,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Cervical canal
 
-- **Answer:** B (Ampulla (ampulla–isthmus junction)) — Fallopian tube is 12 cm; fertilization occurs in the ampulla / ampulla– isthmus junction.
+- **Answer:** B (Ampulla (ampulla–isthmus junction)) — Fallopian tube is 12 cm; fertilization occurs in the ampulla / ampulla–isthmus junction.
 
 
 **[Q39] ** — _Genital Histo HY_ (PDF p.140)
@@ -10019,7 +10020,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q43] ** — _Genital Histo HY_ (PDF p.141)
 
-- **Q:** Which is the ONLY organ of the female reproductive tract that contains NO glands?
+- **Q:** Which organ of the female reproductive tract is lined by stratified squamous epithelium and contains NO glands?
 
   - A. Cervix
 
@@ -10029,7 +10030,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Vagina ✅
 
-- **Answer:** D (Vagina) — Vagina (8–9 cm) has no glands; lubricated by cervical mucus & capillary plexus transudate.
+- **Answer:** D (Vagina) — Vagina (8–9 cm) has no glands; lubricated by cervical mucus & capillary plexus transudate. (Note: the fallopian tube also lacks true multicellular glands, relying on unicellular peg cells.)
 
 
 **[Q44] ** — _Genital Histo HY_ (PDF p.141)
@@ -10044,7 +10045,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Keratin
 
-- **Answer:** B (Glycogen) — Glycogen feeds sperm & ferments into lactic acid (low pH) preventing bacterial invasion.
+- **Answer:** B (Glycogen) — Glycogen is metabolized by Lactobacilli (Döderlein bacilli) into lactic acid (low pH ~3.8–4.5), protecting against bacterial invasion. (Sperm use seminal fructose, not vaginal glycogen.)
 
 
 **[Q45] ** — _Genital Histo HY_ (PDF p.141)
@@ -10304,7 +10305,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q62] ★** — _Breast Histo+_ (PDF p.144)
 
-- **Q:** During active LACTATION, the mammary gland shows a dramatic decrease in stroma/ adipose tissue and marked:
+- **Q:** During active LACTATION, the mammary gland shows a dramatic decrease in stroma/adipose tissue and marked:
 
   - A. Loss of alveoli
 
@@ -10325,35 +10326,35 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 - **Q:** List habitat, morphology, stage & modes of infection of Trichomonas vaginalis.
 
-- **Model Answer:** Habitat: ♀ vagina/cervix/urethra/bladder/Bartholin & Skene; ♂ ant. urethra/prostate/SV. Stage: trophozoite ONLY (no cyst). Morphology: 4 ant. + 1 post. flagellum, undulating membrane ½ body length, costa, axostyle + granules. Modes: sexual (primary), towels/seats/clothes, birth canal (rare).
+- **Model Answer:** Primarily sexual intercourse (non-sexual fomite transmission via wet towels/seats is exceedingly rare/theoretical); also rarely perinatal during delivery.
 
 
 **[TV2] (1.0M) ** — _Trichomonas vaginalis_ (PDF p.145)
 
 - **Q:** Explain pathogenesis & predisposing factors of T. vaginalis.
 
-- **Model Answer:** Obligatory non-invasive, contact-dependent cytopathic effect; proteases & cell-detaching factors cause epithelial sloughing. Needs pH 5–5.5 (vs normal 4–4.5 by Doderlein bacilli). Predisposed by: ↓ Doderlein (OCP/steroids/Abx), ↓ estrogen, ↓ IgA, gonorrhea.
+- **Model Answer:** Elevated vaginal pH (>4.5), loss of normal Lactobacilli (Döderlein bacilli; e.g., broad-spectrum antibiotics, hypoestrogenism), menstruation, and unprotected sexual intercourse.
 
 
 **[TV3] (1.0M) ** — _Trichomonas vaginalis_ (PDF p.145)
 
 - **Q:** Compare clinical picture of T. vaginalis in females vs males + complications.
 
-- **Model Answer:** ♀: pruritis, burning, dyspareunia, dysuria, frothy yellow/creamy leucorrhea, strawberry vagina. ♂: 95% asymptomatic; prostatitis (deep groin pain, tender prostate), urethritis, white discharge. Complications: PROM/preterm/LBW, vertical transmission, ↑ cervical neoplasia, ↑ AIDS, ♂ stricture/infertility.
+- **Model Answer:** Majority (~50–77%; older lecture texts quote up to 95%) of infected men are asymptomatic carriers; women commonly present with frothy yellow-green malodorous discharge, pruritus, dysuria, and strawberry cervix.
 
 
 **[TV4] (1.0M) ** — _Trichomonas vaginalis_ (PDF p.145)
 
 - **Q:** Outline lab diagnosis of Trichomonas vaginalis.
 
-- **Model Answer:** Samples: ♀ vaginal swab/urine sediment; ♂ prostatic secretion/urine sediment/semen. Wet mount (motile trophozoites; widely used, low sensitivity), Giemsa/Pap smears, and culture on modified Diamond's or Trussel's & Johnson's medium (most sensitive; read daily × 4 days).
+- **Model Answer:** 1. Saline wet mount (40–60% sensitive; motile pear-shaped trophozoites with jerky motility). | 2. Culture on modified Diamond's (or Trussell & Johnson) medium — most sensitive culture method (historical gold standard, superseded by NAAT where available). | 3. NAAT (>95% sensitivity/specificity — modern gold standard).
 
 
 **[TV5] (1.0M) ** — _Trichomonas vaginalis_ (PDF p.145)
 
 - **Q:** Outline treatment, pregnancy alternative & prevention of T. vaginalis.
 
-- **Model Answer:** Treat BOTH partners. Metronidazole (Flagyl) 250 mg TID × 10 d or 2 g single PO (+ ♀ supp. 500 mg/d × 5 d). Pregnancy CI → Clotrimazole vaginal supp. 100 mg/d × 7 d in early pregnancy. Prevention: condoms, hygiene, no shared towels/clothes, disinfect toilet seats.
+- **Model Answer:** Treat BOTH sexual partners. CDC 2021 regimen: oral metronidazole 500 mg BID × 7 days (women, preferred) or 2 g PO single dose (men; alternative for women). Do NOT rely on vaginal suppositories/gels (fail to eradicate urethral/glandular reservoirs). Pregnancy: oral metronidazole is safe in ALL trimesters and recommended for symptomatic women (avoid tinidazole in pregnancy). Prevent by safe sex/condoms & simultaneous partner therapy.
 
 
 ### Parasitology — MCQs (15)
@@ -10445,7 +10446,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. 95% ✅
 
-- **Answer:** D (95%) — 95% of infected males are asymptomatic carriers; symptomatic men show prostatitis/urethritis.
+- **Answer:** D (95%) — Majority (~50–77%; some older lecture texts quote up to 95%) of infected males are asymptomatic carriers, making simultaneous partner treatment essential.
 
 
 **[Q7] ** — _T. vaginalis HY_ (PDF p.147)
@@ -10471,11 +10472,11 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - B. Giemsa smear
 
-  - C. Modified Diamond's / Trussel's & Johnson's culture (daily × 4 days) ✅
+  - C. Modified Diamond's / Trussell & Johnson culture (daily × 4 days) ✅
 
   - D. Urine filtration
 
-- **Answer:** C (Modified Diamond's / Trussel's & Johnson's culture (daily × 4 days)) — Culture on modified Diamond's or Trussel's & Johnson's medium (read daily up to 4 days) is most sensitive; wet mount is most widely used.
+- **Answer:** C (Modified Diamond's / Trussell & Johnson culture (daily × 4 days)) — Modified Diamond's (or Trussell & Johnson) medium is the most sensitive culture method (~75–85% sensitivity; historical gold standard, superseded by NAAT >95%).
 
 
 **[Q9] ** — _T. vaginalis HY_ (PDF p.147)
@@ -10495,17 +10496,17 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q10] ** — _T. vaginalis HY_ (PDF p.147)
 
-- **Q:** Which treatment relieves T. vaginalis during EARLY pregnancy when metronidazole is contraindicated?
+- **Q:** How should symptomatic Trichomonas vaginalis infection be treated during pregnancy (including the 1st trimester)?
 
-  - A. Oral doxycycline
+  - A. Oral metronidazole (safe in all trimesters) ✅
 
-  - B. Clotrimazole local vaginal suppository (100 mg/ day × 7 days) ✅
+  - B. Oral tinidazole single dose
 
-  - C. Oral ciprofloxacin
+  - C. Topical clotrimazole alone (curative)
 
-  - D. Praziquantel
+  - D. No treatment until 6 months postpartum
 
-- **Answer:** B (Clotrimazole local vaginal suppository (100 mg/day × 7 days)) — Metronidazole is CI in pregnancy → Clotrimazole local vaginal suppository 100 mg/day for 7 days in early pregnancy.
+- **Answer:** A (Oral metronidazole (safe in all trimesters)) — Under CDC 2021 STI Guidelines, oral metronidazole is NOT contraindicated in the 1st trimester or any trimester and is recommended for symptomatic pregnant women to reduce preterm birth/PROM risk (avoid tinidazole in pregnancy). Clotrimazole is an antifungal with negligible cure rates for T. vaginalis (historical palliative exam note only).
 
 
 **[Q11] ★** — _T. vaginalis+_ (PDF p.148)
@@ -10550,7 +10551,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Benzathine penicillin
 
-- **Answer:** B (Metronidazole or Tinidazole) — Alcohol must be avoided during treatment (disulfiram-like reaction).
+- **Answer:** B (Metronidazole or Tinidazole) — Metronidazole is classically associated with a disulfiram-like reaction with alcohol (note CDC 2021 removed strict abstinence for metronidazole due to limited evidence; still strictly required for tinidazole).
 
 
 **[Q14] ★** — _T. vaginalis+_ (PDF p.148)
@@ -10589,7 +10590,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q1] ** — _Clinical STIs_ (PDF p.149)
 
-- **Q:** Which organism is the MOST common cause of sexually transmitted infections (highest prevalence ages 15–24)?
+- **Q:** Which organism is the MOST common bacterial cause of sexually transmitted infections (highest prevalence ages 15–24)?
 
   - A. N. gonorrhoeae
 
@@ -10649,17 +10650,17 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q5] ** — _Clinical STIs_ (PDF p.149)
 
-- **Q:** Which Chlamydia antibiotic regimen is CONTRAINDICATED in pregnancy and breastfeeding?
+- **Q:** Which antibiotics are avoided in pregnancy for Chlamydia treatment (note: short-course doxycycline is compatible with breastfeeding)?
 
-  - A. Azithromycin 1 g single dose
+  - A. Azithromycin 1 g PO single dose
 
-  - B. Erythromycin 500 mg/12h
+  - B. Erythromycin 500 mg QID × 7 d
 
-  - C. Doxycycline 100 mg/12h × 7d & Ofloxacin ✅
+  - C. Doxycycline 100 mg/12h × 7 d & Ofloxacin ✅
 
-  - D. Amoxicillin
+  - D. Amoxicillin 500 mg TID × 7 d
 
-- **Answer:** C (Doxycycline 100 mg/12h × 7d & Ofloxacin) — Azithromycin or erythromycin are safe in pregnancy.
+- **Answer:** C (Doxycycline 100 mg/12h × 7 d & Ofloxacin) — Fluoroquinolones (ofloxacin) and tetracyclines (doxycycline) are avoided during pregnancy. Short-course doxycycline (≤21 d) is compatible with breastfeeding (AAP/CDC/LactMed). CDC alternative in pregnancy: erythromycin 500 mg QID × 7 d (or amoxicillin 500 mg TID × 7 d).
 
 
 **[Q6] ** — _Clinical STIs_ (PDF p.149)
@@ -10674,7 +10675,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Only after 2 years
 
-- **Answer:** C (Recommended during PREGNANCY (not routinely otherwise)) — Repeat testing in 3–6 months for patients under 25.
+- **Answer:** C (Recommended during PREGNANCY (not routinely otherwise)) — CDC 2021 recommends Chlamydia TOC at ~4 weeks post-treatment during pregnancy only. Routine 3-month retesting (3–6 months <25 yrs in UK BASHH) screens for reinfection.
 
 
 **[Q7] ** — _Clinical STIs_ (PDF p.150)
@@ -10732,9 +10733,9 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - C. Metronidazole 2 g
 
-  - D. Aciclovir 400 mg
+  - D. Acyclovir 400 mg
 
-- **Answer:** B (Ceftriaxone 1 g IM single dose) — Ciprofloxacin 500 mg PO only if susceptibility is confirmed.
+- **Answer:** B (Ceftriaxone 1 g IM single dose) — BASHH/WHO recommends ceftriaxone 1 g IM single dose (CDC 2021: 500 mg IM, or 1 g if ≥150 kg). Acyclovir is for HSV, not gonorrhea.
 
 
 **[Q11] ** — _Clinical STIs_ (PDF p.150)
@@ -10764,7 +10765,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Never
 
-- **Answer:** B (ALL patients diagnosed with gonorrhea) — Plus partner notification & abstention for 7 days post-therapy.
+- **Answer:** B (ALL patients diagnosed with gonorrhea) — UK BASHH guidelines recommend TOC for all gonorrhea (2 wks by NAAT; 72 h culture if symptomatic). Note US CDC 2021 restricts TOC to pharyngeal gonorrhea (7–14 d) and pregnancy. Always include partner notification & 7-day abstention.
 
 
 **[Q13] ** — _Clinical STIs_ (PDF p.151)
@@ -10794,7 +10795,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Clear watery odorless
 
-- **Answer:** B (Thin frothy foul-smelling green/yellow discharge, ↑ vaginal pH) — Strawberry cervix seen in ~40% of patients.
+- **Answer:** B (Thin frothy foul-smelling green/yellow discharge, ↑ vaginal pH) — Strawberry cervix (colpitis macularis — punctate cervical hemorrhages) is seen in only ~1–2% on naked-eye speculum exam, rising to ~45% under colposcopy.
 
 
 **[Q15] ** — _Clinical STIs_ (PDF p.151)
@@ -10809,7 +10810,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Culture only
 
-- **Answer:** B (NAAT) — Wet mount shows motile flagellated trichomonads.
+- **Answer:** B (NAAT) — NAAT is the modern gold standard for T. vaginalis (>95% sensitivity and specificity), detecting low-burden or non-viable organisms without requiring immediate wet-mount microscopy.
 
 
 **[Q16] ** — _Clinical STIs_ (PDF p.151)
@@ -10848,13 +10849,13 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - A. Lymph nodes
 
-  - B. Periaxonal sheath of sensory/autonomic ganglia ✅
+  - B. Neuronal cell bodies of sensory/autonomic ganglia ✅
 
   - C. Hepatocytes
 
   - D. Bone marrow
 
-- **Answer:** B (Periaxonal sheath of sensory/autonomic ganglia) — Trigeminal, cervical, lumbosacral, or autonomic ganglia.
+- **Answer:** B (Neuronal cell bodies of sensory/autonomic ganglia) — HSV persists as circular episomes inside neuronal cell bodies of trigeminal, cervical, lumbosacral, or autonomic ganglia.
 
 
 **[Q19] ** — _Clinical STIs_ (PDF p.152)
@@ -10884,7 +10885,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Never recur at favored sites
 
-- **Answer:** B (Less severe, often unilateral, self-limiting) — Antivirals (Aciclovir 400 mg/8h, Valaciclovir 500 mg/12h) must start within 5 days for 1st episode.
+- **Answer:** B (Less severe, often unilateral, self-limiting) — Antivirals must start promptly for 1st episode: Acyclovir 400 mg TID or Valacyclovir 1 g BID × 7–10 days (note: valacyclovir 500 mg BID × 3 days is for recurrent episodes).
 
 
 **[Q21] ** — _Clinical STIs_ (PDF p.152)
@@ -10989,7 +10990,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Azithromycin
 
-- **Answer:** B (Metronidazole) — Advise avoiding alcohol during therapy and 48–72 hours after.
+- **Answer:** B (Metronidazole) — Classic texts cite a disulfiram-like reaction with metronidazole + alcohol; note CDC 2021 dropped strict alcohol abstinence for metronidazole (insufficient evidence), though it still applies to tinidazole and BNF advises caution.
 
 
 **[Q28] ★** — _Clinical STIs+_ (PDF p.153)
@@ -11039,7 +11040,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[Q31] ★** — _Clinical STIs+_ (PDF p.154)
 
-- **Q:** Best test-of-cure timing for Chlamydia/Gonorrhea after completing treatment:
+- **Q:** Best timing to re-screen for reinfection after Chlamydia/Gonorrhea treatment (noting test-of-cure is earlier when indicated):
 
   - A. Same day
 
@@ -11049,7 +11050,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Never retest
 
-- **Answer:** B (3 months post-treatment (reinfection screen; NAAT stays + early)) — Dead organism DNA stays positive on NAAT for 2–3 weeks.
+- **Answer:** B (3 months post-treatment (reinfection screen; NAAT stays + early)) — Test-of-cure (when indicated, e.g., pregnant Chlamydia at 4 wks, pharyngeal GC at 7–14 d, or BASHH all-GC at 2 wks) must wait for dead organism DNA to clear (2–4 wks on NAAT). Routine 3-month testing is for reinfection screening.
 
 
 ## Predicted Training Pool (8 Essays + 50 MCQs)
@@ -11062,7 +11063,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 **[P2]** (Histology, PDF p.173)
 - **Q:** Compare the resting vs. lactating mammary gland AND early vs. late placental barrier.
-- **Model Answer:** Mammary gland: Resting = dense CT + adipose stroma, ducts only, narrow lumens. Lactating = thin CT septa, reduced fat, abundant dilated secretory alveoli filled with milk. | Placental barrier: Early = thick (4 layers incl. cytotrophoblast). Late = thin (cytotrophoblast disappears) for faster maternal-fetal exchange.
+- **Model Answer:** Mammary gland: Resting (many ducts, minimal alveoli, abundant fibrous/adipose stroma) vs Lactating (markedly expanded secretory alveoli, minimal stroma, lipid-rich eosinophilic secretion). | Placental barrier: Early (syncytiotrophoblast, cytotrophoblast, villous CT core, fetal endothelium) vs Late (cytotrophoblast sparse/discontinuous, CT thins, fused basal laminae).
 
 **[P3]** (Pharmacology, PDF p.173)
 - **Q:** Explain the mechanism of action of combined OCPs and why rifampicin causes contraceptive failure.
@@ -11121,15 +11122,15 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 **[M3]** (Pathology — _PREDICTED · Patho_, PDF p.164)
 - **Q:** A 26-year-old man has painless scrotal swelling with elevated serum β-hCG and normal AFP. Which testicular tumor is most compatible?
 
-  - A. Yolk sac tumor
+  - A. Spermatocytic tumor (formerly spermatocytic seminoma)
 
-  - B. Leydig cell tumor
+  - B. Classic seminoma
 
-  - C. Spermatocytic seminoma
+  - C. Choriocarcinoma (or subset of seminoma)
 
-  - D. Choriocarcinoma (or subset of seminoma) ✅
+  - D. Mature teratoma ✅
 
-- **Answer:** D (Choriocarcinoma (or subset of seminoma)) — Markedly elevated β-hCG with normal AFP points strongly to choriocarcinoma (syncytiotrophoblast) rather than yolk sac tumor.
+- **Answer:** D (Mature teratoma) — Markedly elevated β-hCG with normal AFP points strongly to choriocarcinoma (syncytiotrophoblast) rather than yolk sac tumor.
 
 
 **[M4]** (Physiology — _PREDICTED · Physio_, PDF p.164)
@@ -11245,7 +11246,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 
 **[M12]** (Histology — _PREDICTED · Histo_, PDF p.165)
-- **Q:** Which layer disappears from the placental barrier in late pregnancy to increase maternal-fetal exchange?
+- **Q:** Which layer becomes sparse/discontinuous in the placental barrier during late pregnancy to increase maternal–fetal exchange?
 
   - A. Cytotrophoblast ✅
 
@@ -11255,7 +11256,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Basal lamina
 
-- **Answer:** A (Cytotrophoblast) — Loss/thinning of the cytotrophoblast reduces diffusion distance in the 3rd trimester.
+- **Answer:** A (Cytotrophoblast) — The cytotrophoblast attenuates/becomes discontinuous and villous CT thins markedly in late pregnancy, reducing diffusion distance.
 
 
 **[M13]** (Anatomy — _PREDICTED · Anatomy_, PDF p.166)
@@ -11297,7 +11298,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Single-file 'targetoid' pattern & higher bilaterality ✅
 
-- **Answer:** D (Single-file 'targetoid' pattern & higher bilaterality) — Loss of E-cadherin causes ILC cells to invade in single-file concentric rings ('targetoid' pattern) and be ER+/PR+, HER2−.
+- **Answer:** D (Single-file 'targetoid' pattern & higher bilaterality) — Loss of E-cadherin (CDH1) causes discohesive single-file/targetoid infiltration; ILC is also typically ER+/PR+ and HER2− (separate biological feature).
 
 
 **[M16]** (Physiology — _PREDICTED · Physio_, PDF p.166)
@@ -11325,7 +11326,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. DHT
 
-- **Answer:** C (Müllerian Inhibiting Hormone (MIH)) — MIH/AMH from Sertoli cells causes Müllerian duct regression; deficiency causes persistent Müllerian duct syndrome.
+- **Answer:** C (Müllerian Inhibiting Hormone (MIH)) — Persistent Müllerian duct syndrome (PMDS) from absent MIH/AMH results in retained uterus and fallopian tubes in an otherwise normal 46,XY male (often with cryptorchidism).
 
 
 **[M18]** (Pathology — _PREDICTED · Patho_, PDF p.166)
@@ -11511,7 +11512,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 
 **[M31]** (Pathology — _PREDICTED · Patho_, PDF p.169)
-- **Q:** Which ovarian tumor classically shows 'blue-dome' gross cysts? Wait — which BREAST condition shows blue-dome cysts?
+- **Q:** Which breast condition classically shows 'blue-dome' gross cysts?
 
   - A. Fibrocystic disease of the breast ✅
 
@@ -11521,7 +11522,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Duct ectasia
 
-- **Answer:** A (Fibrocystic disease of the breast) — Dilated ducts filled with translucent fluid in fibrocystic change appear blue through intact stroma ('blue-dome cysts').
+- **Answer:** A (Fibrocystic disease of the breast) — Dilated ducts filled with translucent fluid in fibrocystic change appear blue through intact overlying stroma ('blue-dome cysts').
 
 - _Note:_ Original PDF phrasing self-corrects mid-stem from 'ovarian tumor' to 'BREAST condition' — blue-dome cysts belong to fibrocystic disease of the breast.
 
@@ -11649,7 +11650,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
   - D. Transdermal combined ring
 
-- **Answer:** B (Copper IUD or progestin-only pill (POP)) — Smoking >35 years is an absolute contraindication to estrogen-containing COCs due to thromboembolism risk.
+- **Answer:** B (Copper IUD or progestin-only pill (POP)) — WHO MEC Category 4: age ≥35 years AND ≥15 cigarettes/day (<15/day = Category 3) due to elevated cardiovascular/VTE risk.
 
 
 **[M41]** (Pharmacology — _PREDICTED · Pharma_, PDF p.170)
@@ -11805,7 +11806,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Ovarian tumor: (1) Call-Exner bodies (small follicle-like spaces with eosinophilic secretions), (2) Coffee-bean nuclei (ovoid with longitudinal grooves). | Endometrial biopsy: Endometrial hyperplasia (↑ gland-to-stroma ratio, back-to-back glands).
 
 - **Part C (2.0M):** Normal Ovarian Histology
-  - **Answer:** Follicles: Primordial, primary, and secondary follicles inside the cortex. | Stroma: Spindle-shaped fibroblast-like cells and collagen fibers.
+  - **Answer:** Cortex: primordial, primary, secondary, and mature (Graafian) follicles plus corpora lutea/albicantia in spindle-cell stroma. | Medulla: loose fibroelastic connective tissue with blood vessels, lymphatics, and nerves.
 
 - **Part D (1.0M):** Arterial Ligation
   - **Answer:** Ovarian artery (within suspensory ligament) and ovarian branch of uterine artery (within broad ligament).
@@ -11836,7 +11837,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Endometrial carcinoma.
 
 - **Part B (1.0M):** Expected Microscopic Types
-  - **Answer:** (1) Endometrioid carcinoma: Resembles normal endometrial glands. (2) Serous carcinoma: Papillary growth with high-grade nuclei (aggressive).
+  - **Answer:** (1) Type I endometrioid carcinoma (expected classic association with obesity, diabetes, and unopposed estrogen): resembles normal endometrial glands (PTEN mutations). | (2) Type II serous carcinoma (typically older thin women, estrogen-independent): papillary growth with high-grade nuclei (TP53 mutations).
 
 
 ### [Case 4] The Breast Biopsy Case (Official PYQ Cases, PDF p.157)
@@ -11858,12 +11859,12 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Interstitial cells of Leydig.
 
 - **Part B:** Correlate Microscopic Picture to Function
-  - **Answer:** Microscopic: Acidophilic cytoplasm, abundant smooth ER, tubular cristae mitochondria, and Reinke crystals. | Function: Secretes testosterone → induces male secondary sexual characteristics.
+  - **Answer:** Light microscopy: eosinophilic cytoplasm and rod-shaped Reinke crystals. | Electron microscopy: abundant smooth ER, lipid droplets, and tubular mitochondrial cristae. | Function: secretes testosterone → induces male secondary sexual characteristics.
 
 
 ### [Case 6] The Targetoid Pattern Case (Official PYQ Cases, PDF p.158)
 
-> A breast pathology biopsy shows invasive tumor cells arranged around benign ducts producing a classic 'targetoid' pattern. (Stem completed from original fragment.)
+> A breast pathology biopsy shows invasive tumor cells arranged around benign ducts producing a classic 'targetoid' pattern.
 
 - **Part A (0.5M):** Diagnosis
   - **Answer:** Invasive lobular carcinoma (of the breast).
@@ -11872,20 +11873,20 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Usually ER/PR positive and HER2/NEU negative.
 
 - **Part C (1.0M):** Method of Spread
-  - **Answer:** High frequency of multicentricity (same breast) and bilaterality (contralateral breast).
+  - **Answer:** Lymphatic spread to axillary lymph nodes and hematogenous spread with characteristic predilection for serosal surfaces (peritoneum/retroperitoneum), GI tract, ovaries/uterus, bone marrow, and leptomeninges. (Also note: high frequency of multicentricity within the same breast and bilaterality in the contralateral breast.)
 
 
 ### [Case 7] The Menstrual Bleeding / Progesterone Case (Official PYQ Cases, PDF p.158)
 
 > A 48-year-old woman presents with excessive menstrual bleeding and receives progesterone therapy. Describe the microscopic picture of the endometrium after 3 weeks of treatment.
 
-- **Part A (1.0M):** Answer (Decidual Reaction)
+- **Part A (1.0M):** Describe the expected microscopic changes of the endometrium after 3 weeks of progesterone therapy.
   - **Answer:** Stroma: Edema and congestion of blood vessels. | Glands: Wide, tortuous, and sacculated glands filled with glycogen. | Cells: Stromal cells become large, pale, and polyhedral (decidual cells).
 
 
 ### [Case 8] The Leiomyoma Case (Official PYQ Cases, PDF p.158)
 
-> A pregnant woman with a known uterine leiomyoma presents with vomiting, fever, and acute abdominal pain. (Stem completed from original fragment.)
+> A pregnant woman with a known uterine leiomyoma presents with vomiting, fever, and acute abdominal pain.
 
 - **Part A (0.5M):** Diagnosis
   - **Answer:** Red degeneration (necrobiosis).
@@ -11901,16 +11902,16 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 > A 24-year-old man falls astride a metal bar (straddle injury), fracturing his pelvis and rupturing the bulbar part of the spongy urethra. Over the next 6 hours, swelling spreads into the scrotum, penis, and upward onto the anterior abdominal wall, but NOT into the thighs.
 
-- **Part A (1.0M):** Ruptured Compartment
+- **Part A (1.0M):** Which fascial compartment receives the extravasated urine?
   - **Answer:** Urine extravasates into the superficial perineal pouch (beneath Colles' fascia).
 
-- **Part B (2.0M):** Fascial Explanation
-  - **Answer:** Colles' fascia is continuous superiorly with Scarpa's fascia of the anterior abdominal wall, so urine tracks upward. It fuses posteriorly with the perineal membrane and laterally with the fascia lata of the thigh, preventing spread into the thighs or anal triangle.
+- **Part B (2.0M):** Explain anatomically why urine tracks onto the anterior abdominal wall but not into the thighs or anal triangle.
+  - **Answer:** Colles' fascia is continuous superiorly with Scarpa's fascia of the anterior abdominal wall, allowing urine to track upward. It fuses posteriorly with the perineal membrane and laterally with the ischiopubic rami (while Scarpa's fascia fuses with the fascia lata of the thigh just below the inguinal ligament), preventing spread into the thighs or anal triangle.
 
-- **Part C (1.0M):** Contrast with Deep Pouch Rupture
+- **Part C (1.0M):** Contrast where urine would extravasate if the membranous urethra ruptured above the perineal membrane.
   - **Answer:** If the membranous urethra ruptured above the perineal membrane, urine would enter the deep perineal pouch and extraperitoneal pelvic space.
 
-- **Part D (1.0M):** Related Gland in Deep Pouch
+- **Part D (1.0M):** Which paired accessory gland sits inside the deep perineal pouch?
   - **Answer:** Bulbourethral (Cowper's) gland sits inside the deep perineal pouch (NOT the superficial pouch).
 
 
@@ -11925,7 +11926,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Rifampicin is a potent hepatic CYP450 enzyme inducer → accelerates metabolism of estrogen/progestin → reduces blood levels → contraceptive failure & unintended pregnancy.
 
 - **Part C (1.0M):** Suitable Replacements
-  - **Answer:** Progestin-only pills (POP) or copper IUD.
+  - **Answer:** Copper IUD (non-hormonal), LNG-IUS, or DMPA injection (rifampicin is a potent CYP3A4 inducer that also reduces POP and subdermal implant efficacy — avoid POP during rifampicin and for 28 days after).
 
 - **Part D (1.0M):** Non-Contraceptive Benefits of COCs
   - **Answer:** Reduces endometrial and ovarian cancer risk; decreases dysmenorrhea and menstrual blood loss; improves acne/hirsutism.
@@ -11973,7 +11974,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Para-aortic (lateral aortic) lymph nodes (follows the testicular artery back to L2).
 
 - **Part C (1.5M):** Contrast with Cryptorchidism Risk
-  - **Answer:** An undescended/atrophic testis carries risk of malignant transformation in both the affected and contralateral testis.
+  - **Answer:** Cryptorchidism primarily predisposes to adult-type GCNIS-derived germ cell tumors (especially seminoma) with elevated bilateral malignancy risk — distinct from infant yolk sac tumor, which is non-GCNIS pediatric disease.
 
 - **Part D (1.0M):** Normal Testis Blood-Testis Barrier Cell
   - **Answer:** Sertoli cells (tight junctions + indistinct apical borders + secrete ABP & MIH).
@@ -11990,7 +11991,7 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
   - **Answer:** Normally secreted by syncytiotrophoblast starting around day 6 after conception (implantation).
 
 - **Part C (1.5M):** Normal Early vs. Late Placental Barrier
-  - **Answer:** Early: 4 layers (syncytiotrophoblast, cytotrophoblast, basement membrane, fetal endothelium). Late: Cytotrophoblast disappears, thinning the barrier for faster exchange.
+  - **Answer:** Early placental barrier: syncytiotrophoblast, cytotrophoblast (and its basal lamina), villous connective tissue (mesoderm) core, and fetal capillary endothelium (and basal lamina). | Late pregnancy: cytotrophoblast becomes sparse/discontinuous, villous CT thins markedly, and basal laminae fuse for faster exchange.
 
 - **Part D (1.0M):** Contrast with Embryonal Rhabdomyosarcoma
   - **Answer:** Grape-like vaginal mass in a 4-year-old girl with strap cells = sarcoma botryoides (NOT a mole).
@@ -12019,16 +12020,16 @@ Full un-deduplicated list of **every single item** from `FINAL UROGENITAL 1 MCQ&
 
 _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted cases (and skips P-Case 2). Both are preserved intact with distinct IDs.
 
-- **Part A (1.5M):** Enzyme Deficiency & Triad
+- **Part A (1.5M):** State the deficient enzyme and classic clinical/electrolyte triad.
   - **Answer:** 21α-hydroxylase deficiency — classic triad: masculinization (virilization) + hyperkalemia + hyponatremia.
 
-- **Part B (1.5M):** Contrast with Normal Male Fetal Differentiation
+- **Part B (1.5M):** Contrast this with normal 46,XY male fetal sexual differentiation.
   - **Answer:** In normal XY fetuses, testosterone maintains mesonephric ducts and masculinizes external genitalia (via DHT), while MIH (from Sertoli cells) regresses paramesonephric ducts.
 
-- **Part C (1.0M):** Structure Developing from Mesonephric Duct
+- **Part C (1.0M):** Name the adult male structures derived from the mesonephric (Wolffian) duct.
   - **Answer:** Vas deferens, epididymis, seminal vesicles, and ejaculatory duct.
 
-- **Part D (1.0M):** Structure Developing from Urethral Folds in Females
+- **Part D (1.0M):** Name the adult female structure derived from the urethral (urogenital) folds.
   - **Answer:** Labia minora (labia majora derive from labioscrotal swellings).
 
 
@@ -12040,10 +12041,10 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
   - **Answer:** A: Treponema pallidum (Syphilis chancre). B: HSV-2 (Genital herpes). C: Haemophilus ducreyi (Chancroid).
 
 - **Part B (1.5M):** Diagnostic Test for Each
-  - **Answer:** A: Dark-field microscopy (motile spirochetes) + serology. B: Tzanck/Giemsa smear (multinucleated giant cells + Cowdry A inclusions). C: Gram stain / culture.
+  - **Answer:** A: Dark-field microscopy (motile spirochetes) + serology. B: PCR (gold standard); Tzanck/Giemsa shows multinucleated giant cells (Cowdry A inclusions classically on H&E/Pap, rarely Giemsa). C: Gram stain / culture.
 
 - **Part C (1.0M):** First-Line Treatment
-  - **Answer:** A: Benzathine penicillin G (if allergic in latent → doxycycline 28 days). B: Oral acyclovir/valacyclovir. C: Azithromycin or ceftriaxone.
+  - **Answer:** A: Benzathine penicillin G (if penicillin-allergic in primary/early syphilis → doxycycline 14 d; late/unknown latent → 28 d). B: Oral acyclovir/valacyclovir. C: Azithromycin or ceftriaxone.
 
 - **Part D (1.0M):** Pregnancy Risk of Syphilis/HSV
   - **Answer:** Transplacental congenital syphilis; neonatal HSV carries high risk of severe encephalitis.
@@ -12056,10 +12057,10 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted cases (and skips P-Case 2). Both are preserved intact with distinct IDs.
 
 - **Part A (1.5M):** Diagnosis & Pathogenesis
-  - **Answer:** BPH — DHT accumulation stimulates hyperplasia of stromal & epithelial cells in the transition/median lobe.
+  - **Answer:** BPH — DHT accumulation stimulates stromal & epithelial hyperplasia in the transition zone (periurethral region).
 
 - **Part B (1.0M):** Posterior Relation & Cancer Site
-  - **Answer:** Posterior surface faces the rectum (via Denonvilliers' fascia); prostatic cancer favors the posterior/peripheral lobe.
+  - **Answer:** Posterior surface faces the rectum (via Denonvilliers' fascia); prostate cancer most commonly arises in the peripheral zone.
 
 - **Part C (1.5M):** Dual-Action Drug & Contraindication
   - **Answer:** Tadalafil (PDE5 inhibitor) relieves both BPH LUTS and ED — strictly contraindicated with nitrates (severe hypotension).
@@ -12087,7 +12088,7 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form A E1]** (Pathology, 2.5M)
 - **Q:** Explain the nomenclature of inflammatory breast carcinoma AND the clinical significance of HER2/NEU.
-- **Model Answer:** Dermal lymphatic invasion → peau d'orange; HER2/NEU = poor prognosis + trastuzumab target.
+- **Model Answer:** Termed 'inflammatory' because tumor emboli invade and obstruct dermal lymphatics → erythema, warmth, edema, and peau d'orange mimicking acute mastitis/inflammation (without true infection). HER2/NEU amplification indicates aggressive baseline prognosis and predicts response to anti-HER2 therapy (trastuzumab).
 
 
 **[Form A E2]** (Pathology, 2.5M)
@@ -12137,7 +12138,8 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form A E4]** (Microbiology, 1.5M)
 - **Q:** Contrast N. gonorrhoeae vs. C. trachomatis ophthalmia neonatorum (timing & lab).
-- **Model Answer:** Gonococcal 2–5d vs Chlamydial 5–14d.
+- **Model Answer:** N. gonorrhoeae ophthalmia neonatorum: presents 2–5 days after birth; hyperacute profuse purulent exudate; lab: intracellular Gram-negative diplococci on smear, Thayer–Martin culture, or NAAT.
+C. trachomatis ophthalmia neonatorum: presents 5–14 days after birth; milder mucopurulent exudate; lab: Giemsa intracytoplasmic inclusions or NAAT (gold standard).
 
 
 **[Form A E5]** (Histology, 1.0M)
@@ -12358,7 +12360,8 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form B E1]** (Pathology, 2.5M)
 - **Q:** Compare complete vs. partial hydatidiform mole (karyotype, fetal tissue, villi, and risk of choriocarcinoma).
-- **Model Answer:** Complete (46XX, no fetus, diffuse hydropic villi, 2% choriocarcinoma) vs Partial (69XXY, fetal parts present, focal villi, rare choriocarcinoma).
+- **Model Answer:** Complete mole: empty ovum; 46,XX (or 46,XY); diffuse villous edema & trophoblastic hyperplasia; NO fetal tissue; higher risk of choriocarcinoma (~2–3%).
+Partial mole: normal ovum + 2 sperm; triploid (69,XXX / 69,XXY / 69,XYY); focal edema & mild trophoblastic hyperplasia; fetal tissue present; rare choriocarcinoma.
 
 
 **[Form B E2]** (Pathology, 2.5M)
@@ -12368,12 +12371,14 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form B E3]** (Pathology, 2.0M)
 - **Q:** Contrast invasive ductal carcinoma vs. invasive lobular carcinoma (pattern, bilaterality, E-cadherin).
-- **Model Answer:** Ductal (cohesive glands, E-cad+, unilateral) vs Lobular (single-file, E-cad−, bilateral).
+- **Model Answer:** Invasive ductal carcinoma (IDC): cohesive tubules/glands, E-cadherin+, usually unilateral.
+Invasive lobular carcinoma (ILC): discohesive single-file ('Indian file')/targetoid pattern, E-cadherin−, higher frequency of bilaterality & multicentricity (~20%).
 
 
 **[Form B E1]** (Anatomy, 2.5M)
 - **Q:** List the true ligamentous supports of the uterus (3 major ligaments + perineal body role).
-- **Model Answer:** Cardinal (transverse cervical), uterosacral, pubocervical ligaments + perineal body support.
+- **Model Answer:** Three true uterine ligaments: (1) Transverse cervical (Mackenrodt's/cardinal) — main support, (2) Uterosacral, (3) Pubocervical.
+Perineal body role: central fibromuscular node anchoring levator ani and perineal muscles to prevent pelvic organ prolapse.
 
 
 **[Form B E2]** (Anatomy, 2.5M)
@@ -12393,7 +12398,7 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form B E3]** (Pharmacology, 2.0M)
 - **Q:** State the mechanism of action of degarelix (GnRH antagonist) vs. leuprolide (continuous GnRH agonist) in prostate cancer (include flare effect).
-- **Model Answer:** Degarelix (immediate suppression, no flare) vs Leuprolide (initial LH/ T flare).
+- **Model Answer:** Degarelix (immediate suppression, no flare) vs Leuprolide (initial LH/T flare).
 
 
 **[Form B E1]** (Physiology, 1.5M)
@@ -12403,12 +12408,12 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form B E2]** (Physiology, 1.5M)
 - **Q:** Explain the hormonal basis of the mid-cycle LH surge (positive feedback threshold).
-- **Model Answer:** Sustained high estrogen → positive feedback LH surge.
+- **Model Answer:** Positive feedback threshold: sustained estradiol >200 pg/mL for ~48 hours switches hypothalamic–pituitary feedback from negative to positive → triggers the mid-cycle LH surge.
 
 
 **[Form B E3]** (Microbiology, 1.5M)
 - **Q:** Contrast primary, secondary, and latent syphilis (key lesions & VDRL/RPR vs. FTA-ABS roles).
-- **Model Answer:** 1° chancre, 2° rash/ condyloma lata, latent (+serology, no Sx); VDRL/RPR screen, FTA-ABS confirm.
+- **Model Answer:** 1° chancre, 2° rash/condyloma lata, latent (+serology, no Sx); VDRL/RPR screen, FTA-ABS confirm.
 
 
 **[Form B E4]** (Microbiology, 1.5M)
@@ -12603,7 +12608,7 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
   - D. Acyclovir
 
-- **Answer:** B (Podophyllotoxin / imiquimod / cryotherapy) — HPV 6/11 warts respond to topical destructive/ immunomodulatory therapy.
+- **Answer:** B (Podophyllotoxin / imiquimod / cryotherapy) — HPV 6/11 warts respond to topical destructive/immunomodulatory therapy.
 
 ## Mock Exam Form C (47.0M raw — 1 Case + 15 Essays + 14 MCQs)
 
@@ -12631,12 +12636,13 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form C E2]** (Pathology, 2.5M)
 - **Q:** Compare testicular seminoma vs. yolk sac tumor (age peak, gross/micro, tumor marker, radiation sensitivity).
-- **Model Answer:** Seminoma (30–40y, fried-egg + lymphocytes, no AFP, radiosensitive) vs Yolk sac (child <3y, Schiller-Duval bodies, ↑ AFP).
+- **Model Answer:** Seminoma: peak 30–40 yrs; gross homogeneous pale fleshy lobulated mass without hemorrhage/necrosis; micro uniform fried-egg clear cells with lymphocytic septa; markers never ↑ AFP (~10–15% mildly ↑ β-hCG, ↑ LDH); exquisitely radiosensitive.
+Yolk sac (endodermal sinus) tumor: peak <3 yrs (infants/children); gross yellow-gray mucinous/cystic mass with hemorrhage/necrosis; micro Schiller–Duval bodies; marker markedly ↑ AFP; radioresistant (treated with platinum-based chemotherapy).
 
 
 **[Form C E3]** (Pathology, 2.0M)
 - **Q:** Define choriocarcinoma and explain why serum β-hCG is essential for post-evacuation follow-up of a hydatidiform mole.
-- **Model Answer:** Malignant trophoblastic tumor lacking villi; rising/persistent β-hCG flags persistent GTD/choriocarcinoma.
+- **Model Answer:** Choriocarcinoma: highly malignant trophoblastic neoplasm composed of both cytotrophoblasts and syncytiotrophoblasts with NO chorionic villi, extensive hemorrhage/necrosis, and early hematogenous spread (lungs, brain, liver). Rising or plateauing serum β-hCG post-evacuation flags persistent GTD/choriocarcinoma.
 
 
 **[Form C E1]** (Anatomy, 2.5M)
@@ -12646,7 +12652,7 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form C E2]** (Anatomy, 2.5M)
 - **Q:** State the exact structures crossed by the vas deferens on the lateral pelvic wall AND the duct connecting vas deferens to prostatic urethra.
-- **Model Answer:** Vas crosses obliterated umbilical a., external iliac vessels, obturator n./v., inf. vesical vessels; ejaculatory duct enters prostatic urethra.
+- **Model Answer:** Lateral pelvic wall structures crossed by vas deferens: external iliac vessels, obliterated umbilical artery, obturator nerve/vessels, superior vesical vessels, and ureter (near bladder base). Joins duct of seminal vesicle to form the ejaculatory duct, which traverses the prostate to open into the prostatic urethra.
 
 
 **[Form C E3]** (Anatomy, 2.0M)
@@ -12656,7 +12662,8 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form C E1]** (Pharmacology, 2.0M)
 - **Q:** Explain the mechanism, clinical uses, and adverse effects of danazol OR clomiphene citrate.
-- **Model Answer:** Clomiphene (SERM blocking hypothalamic ER → ↑ FSH/LH → ovulation; multiple gestation/OHSS). Danazol (attenuated androgen for endometriosis).
+- **Model Answer:** Clomiphene citrate: SERM blocking hypothalamic ER → prevents negative feedback → ↑ GnRH, FSH, LH → ovulation induction (PCOS); SEs: hot flushes, multiple gestation, OHSS.
+Danazol: synthetic attenuated androgen suppressing midcycle GnRH/LH/FSH surge (binds androgen/progestin/glucocorticoid receptors); uses: endometriosis, fibrocystic breast disease; SEs: virilization, acne, hirsutism, voice deepening, weight gain, hepatotoxicity, dyslipidemia.
 
 
 **[Form C E2]** (Pharmacology, 2.0M)
@@ -12666,7 +12673,9 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form C E3]** (Pharmacology, 2.0M)
 - **Q:** Give the mechanism and key clinical use of mifepristone (RU-486) vs. dinoprostone/misoprostol.
-- **Model Answer:** Mifepristone (progesterone receptor antagonist) vs Misoprostol (PGE1 analog → uterine contraction & cervical ripening).
+- **Model Answer:** Mifepristone (RU-486): competitive progesterone/glucocorticoid receptor antagonist; uses: medical termination of pregnancy (with misoprostol), Cushing syndrome.
+Misoprostol (PGE₁ analog): uterine contraction & cervical ripening (labor induction, PPH, medical abortion).
+Dinoprostone (PGE₂ analog): cervical ripening and labor induction.
 
 
 **[Form C E1]** (Physiology, 1.5M)
@@ -12676,7 +12685,7 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form C E2]** (Physiology, 1.5M)
 - **Q:** Explain the lipid and bone changes seen in a 60-year-old postmenopausal woman due to estrogen loss.
-- **Model Answer:** Postmenopause = ↑ cholesterol/LDL, osteoporosis, hot flashes.
+- **Model Answer:** Postmenopausal estrogen loss: (1) Bone — loss of estrogen's inhibition of osteoclasts increases bone resorption → osteoporosis. (2) Lipids — reduced hepatic LDL-receptor clearance elevates total cholesterol and LDL while lowering HDL, increasing cardiovascular risk. (3) Vasomotor — hot flashes.
 
 
 **[Form C E3]** (Microbiology, 1.0M)
@@ -12691,14 +12700,15 @@ _Note:_ Original PDF uses the label 'P-Case 10' for two different predicted case
 
 **[Form C E5]** (Histology, 1.0M)
 - **Q:** List the 3 layers of the uterine wall and describe endometrial changes in the proliferative vs. secretory phase.
-- **Model Answer:** Proliferative (straight glands, estrogen) vs Secretory (tortuous saw-tooth glands, progesterone).
+- **Model Answer:** The 3 layers of the uterine wall are: (1) Endometrium (inner mucosal lining), (2) Myometrium (thick smooth muscle — stratum submucosum, vasculare, and subserosum), and (3) Perimetrium (outer serosa/adventitia). Endometrial changes: Proliferative phase (estrogen-driven; straight tubular glands, dense cellular stroma) vs. Secretory phase (progesterone-driven; tortuous saw-tooth glands containing glycogen secretions, edematous stroma, prominent spiral arterioles).
 
-- _Note:_ Original PDF key summarizes proliferative vs. secretory endometrial changes; remember the 3 uterine wall layers are endometrium, myometrium (stratum submucosum/vasculare/subserosum), and perimetrium.
+- _Note:_ Expanded from the source PDF key to explicitly list all 3 uterine wall layers.
 
 
 **[Form C E6]** (Parasitology, 1.0M)
 - **Q:** Describe the classic clinical triad & trophozoite morphology (flagella count, membrane) of Trichomonas vaginalis.
-- **Model Answer:** 4 anterior + 1 recurrent flagellum, undulating membrane, axostyle; frothy yellow-green discharge + strawberry cervix.
+- **Model Answer:** Clinical triad/features: profuse frothy yellow-green malodorous discharge, vulvovaginal pruritus/dysuria, and strawberry cervix (colpitis macularis; pH >4.5).
+Trophozoite morphology: pear-shaped with 4 anterior + 1 recurrent flagellum, undulating membrane, axostyle, and single oval nucleus (no cyst stage).
 
 
 ### Mock C — MCQs (14)

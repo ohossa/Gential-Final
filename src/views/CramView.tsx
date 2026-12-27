@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, Eye, EyeOff, Printer } from 'lucide-react';
 import { SourceNoteBanner, StarRating, SubjectBadge } from '../components/Badges';
 import { ALL_STUDY_ITEMS, BANK } from '../lib/bank';
@@ -11,6 +11,18 @@ export function CramView() {
   const [showAllAnswers, setShowAllAnswers] = useState(true);
   const [openIds, setOpenIds] = useState<Record<string, boolean>>({});
   const [limit, setLimit] = useState(60);
+  const [isPrinting, setIsPrinting] = useState(false);
+
+  useEffect(() => {
+    const onBefore = () => setIsPrinting(true);
+    const onAfter = () => setIsPrinting(false);
+    window.addEventListener('beforeprint', onBefore);
+    window.addEventListener('afterprint', onAfter);
+    return () => {
+      window.removeEventListener('beforeprint', onBefore);
+      window.removeEventListener('afterprint', onAfter);
+    };
+  }, []);
 
   const items = useMemo(() => {
     return ALL_STUDY_ITEMS.filter((item) => {
@@ -21,7 +33,7 @@ export function CramView() {
     });
   }, [subject, kind, minStars]);
 
-  const visible = items.slice(0, limit);
+  const visible = isPrinting ? items : items.slice(0, limit);
 
   return (
     <div className="animate-view-enter mx-auto max-w-5xl px-4 py-8 sm:px-6 space-y-6">
@@ -49,7 +61,10 @@ export function CramView() {
           </button>
           <button
             type="button"
-            onClick={() => window.print()}
+            onClick={() => {
+              setIsPrinting(true);
+              requestAnimationFrame(() => window.print());
+            }}
             className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[var(--fg)] px-4 text-sm font-semibold text-[var(--bg)] cursor-pointer"
           >
             <Printer size={15} aria-hidden="true" />
@@ -225,7 +240,7 @@ export function CramView() {
           );
         })}
 
-        {items.length > limit && (
+        {!isPrinting && items.length > limit && (
           <div className="text-center pt-2 no-print">
             <button
               type="button"

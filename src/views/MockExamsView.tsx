@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -17,7 +17,7 @@ import { navigate } from '../lib/router';
 import { clearMockDraft, loadMockDraft, saveMockDraft } from '../lib/storage';
 import type { MockDraft, MockExam, ProgressStore } from '../types/bank';
 
-const LETTERS = ['A', 'B', 'C', 'D'] as const;
+const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
 
 export function MocksHubView({ progress }: { progress: ProgressStore }) {
   return (
@@ -142,6 +142,7 @@ export function MockRunnerView({
     score: number;
     total: number;
     durationSeconds: number;
+    historyId: string;
   }) => void;
 }) {
   const mock: MockExam | undefined = MOCK_BY_FORM.get(form);
@@ -149,20 +150,54 @@ export function MockRunnerView({
   const [paused, setPaused] = useState(false);
   const [showTimer, setShowTimer] = useState(true);
   const [savedNotice, setSavedNotice] = useState(false);
+  const [historyId, setHistoryId] = useState(() => `mock-${form}-${Date.now()}`);
+  const draftRef = useRef(draft);
+  draftRef.current = draft;
 
-  // Save draft whenever changed
+  const totalAllowedSec = (mock?.durationMinutes ?? 90) * 60;
+
+  // Persist draft immediately on substantive edits (excluding 1 Hz timer ticks), and flush on pagehide
   useEffect(() => {
     saveMockDraft({ ...draft, updatedAt: Date.now() });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [
+    draft.caseDrafts,
+    draft.essayDrafts,
+    draft.mcqAnswers,
+    draft.caseGrades,
+    draft.essayGrades,
+    draft.submitted,
+    draft.activeTab,
+  ]);
+
+  // Throttle timer-tick persistence to every 10s + flush on hide/unmount
+  useEffect(() => {
+    if (draft.elapsedSeconds > 0 && draft.elapsedSeconds % 10 === 0) {
+      saveMockDraft({ ...draft, updatedAt: Date.now() });
+    }
   }, [draft]);
 
-  // Countdown tick
+  useEffect(() => {
+    const flush = () => saveMockDraft({ ...draftRef.current, updatedAt: Date.now() });
+    window.addEventListener('pagehide', flush);
+    return () => {
+      window.removeEventListener('pagehide', flush);
+      flush();
+    };
+  }, []);
+
+  // Countdown tick (caps at exam duration)
   useEffect(() => {
     if (draft.submitted || paused) return;
     const id = window.setInterval(() => {
-      setDraft((d) => ({ ...d, elapsedSeconds: d.elapsedSeconds + 1 }));
+      setDraft((d) =>
+        d.elapsedSeconds >= totalAllowedSec
+          ? d
+          : { ...d, elapsedSeconds: d.elapsedSeconds + 1 },
+      );
     }, 1000);
     return () => window.clearInterval(id);
-  }, [draft.submitted, paused]);
+  }, [draft.submitted, paused, totalAllowedSec]);
 
   if (!mock) {
     return (
@@ -206,6 +241,7 @@ export function MockRunnerView({
   const resetExam = () => {
     clearMockDraft(form);
     setDraft(emptyDraft(form));
+    setHistoryId(`mock-${form}-${Date.now()}`);
     setPaused(false);
     setSavedNotice(false);
   };
@@ -217,6 +253,7 @@ export function MockRunnerView({
       score: Math.round(totalScore * 10) / 10,
       total: rawTotal,
       durationSeconds: draft.elapsedSeconds,
+      historyId,
     });
     setSavedNotice(true);
   };
@@ -300,6 +337,22 @@ export function MockRunnerView({
       </div>
 
       <SourceNoteBanner note={mock.blueprintNote} />
+
+      {!draft.submitted && remaining === 0 && (
+        <div
+          role="alert"
+          className="rounded-2xl border border-[var(--warn-border)] bg-[var(--warn-soft)] px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-sm text-[var(--warn-text)]"
+        >
+          <span className="font-semibold">Time is up (90:00 elapsed). Submit whenever you are ready to grade your exam.</span>
+          <button
+            type="button"
+            onClick={submitExam}
+            className="min-h-[38px] rounded-full bg-[var(--brand)] px-4 text-xs font-bold text-white cursor-pointer"
+          >
+            Submit &amp; Grade Now
+          </button>
+        </div>
+      )}
 
       {/* Section Tabs */}
       <div
@@ -578,12 +631,13 @@ export function MockRunnerView({
                         key={val}
                         type="button"
                         aria-pressed={(draft.caseGrades[p.label] ?? -1) === val}
-                        onClick={() =>
+                        onClick={() => {
+                          setSavedNotice(false);
                           setDraft((d) => ({
                             ...d,
                             caseGrades: { ...d.caseGrades, [p.label]: val },
-                          }))
-                        }
+                          }));
+                        }}
                         className={`min-h-[40px] min-w-[48px] rounded-full px-3 text-xs font-bold tabular-nums cursor-pointer ${
                           (draft.caseGrades[p.label] ?? 0) === val && draft.caseGrades[p.label] !== undefined
                             ? 'bg-[var(--brand)] text-white'
@@ -616,12 +670,13 @@ export function MockRunnerView({
                         key={val}
                         type="button"
                         aria-pressed={(draft.essayGrades[e.id] ?? -1) === val}
-                        onClick={() =>
+                        onClick={() => {
+                          setSavedNotice(false);
                           setDraft((d) => ({
                             ...d,
                             essayGrades: { ...d.essayGrades, [e.id]: val },
-                          }))
-                        }
+                          }));
+                        }}
                         className={`min-h-[40px] min-w-[48px] rounded-full px-3 text-xs font-bold tabular-nums cursor-pointer ${
                           (draft.essayGrades[e.id] ?? 0) === val && draft.essayGrades[e.id] !== undefined
                             ? 'bg-[var(--brand)] text-white'

@@ -35,23 +35,77 @@ export function touchStreak(progress: ProgressStore): ProgressStore {
   return { ...progress, streak: { lastDate: today, days } };
 }
 
+const VALID_STATUSES = new Set(['correct', 'incorrect', 'review']);
+const VALID_CASE_GRADES = new Set(['got-it', 'review']);
+
+function sanitizeItems(raw: unknown): ProgressStore['items'] {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+  const out: ProgressStore['items'] = {};
+  for (const [id, entry] of Object.entries(raw as Record<string, unknown>)) {
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) continue;
+    const e = entry as Record<string, unknown>;
+    if (typeof e.status !== 'string' || !VALID_STATUSES.has(e.status)) continue;
+    out[id] = {
+      status: e.status as 'correct' | 'incorrect' | 'review',
+      selectedIndex:
+        typeof e.selectedIndex === 'number' && Number.isFinite(e.selectedIndex)
+          ? e.selectedIndex
+          : undefined,
+      attempts: typeof e.attempts === 'number' && Number.isFinite(e.attempts) && e.attempts >= 0 ? e.attempts : 1,
+      lastSeenAt: typeof e.lastSeenAt === 'number' && Number.isFinite(e.lastSeenAt) ? e.lastSeenAt : 0,
+    };
+  }
+  return out;
+}
+
+function sanitizeCases(raw: unknown): ProgressStore['cases'] {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+  const out: ProgressStore['cases'] = {};
+  for (const [id, entry] of Object.entries(raw as Record<string, unknown>)) {
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) continue;
+    const e = entry as Record<string, unknown>;
+    const completedParts: Record<string, 'got-it' | 'review'> = {};
+    if (e.completedParts && typeof e.completedParts === 'object' && !Array.isArray(e.completedParts)) {
+      for (const [part, grade] of Object.entries(e.completedParts as Record<string, unknown>)) {
+        if (typeof grade === 'string' && VALID_CASE_GRADES.has(grade)) {
+          completedParts[part] = grade as 'got-it' | 'review';
+        }
+      }
+    }
+    out[id] = {
+      completedParts,
+      lastSeenAt: typeof e.lastSeenAt === 'number' && Number.isFinite(e.lastSeenAt) ? e.lastSeenAt : 0,
+    };
+  }
+  return out;
+}
+
+function normalizeStore(candidate: Partial<ProgressStore>): ProgressStore {
+  return {
+    version: 1,
+    items: sanitizeItems(candidate.items),
+    cases: sanitizeCases(candidate.cases),
+    flagged: Array.isArray(candidate.flagged) ? candidate.flagged.filter((x) => typeof x === 'string') : [],
+    history: Array.isArray(candidate.history)
+      ? candidate.history.filter((h) => h && typeof h === 'object' && typeof h.id === 'string').slice(0, 60)
+      : [],
+    streak:
+      candidate.streak && typeof candidate.streak === 'object'
+        ? {
+            lastDate: typeof candidate.streak.lastDate === 'string' ? candidate.streak.lastDate : null,
+            days: typeof candidate.streak.days === 'number' && Number.isFinite(candidate.streak.days) ? candidate.streak.days : 0,
+          }
+        : { lastDate: null, days: 0 },
+  };
+}
+
 export function loadProgress(): ProgressStore {
   try {
     const raw = localStorage.getItem(PROGRESS_KEY);
     if (!raw) return emptyProgress();
     const parsed = JSON.parse(raw) as Partial<ProgressStore>;
     if (!parsed || typeof parsed !== 'object') return emptyProgress();
-    return {
-      version: 1,
-      items: parsed.items && typeof parsed.items === 'object' ? parsed.items : {},
-      cases: parsed.cases && typeof parsed.cases === 'object' ? parsed.cases : {},
-      flagged: Array.isArray(parsed.flagged) ? parsed.flagged.filter((x) => typeof x === 'string') : [],
-      history: Array.isArray(parsed.history) ? parsed.history.slice(0, 60) : [],
-      streak:
-        parsed.streak && typeof parsed.streak === 'object'
-          ? { lastDate: parsed.streak.lastDate ?? null, days: Number(parsed.streak.days) || 0 }
-          : { lastDate: null, days: 0 },
-    };
+    return normalizeStore(parsed);
   } catch {
     return emptyProgress();
   }
@@ -120,9 +174,14 @@ export function recordCasePart(
 }
 
 export function appendHistory(store: ProgressStore, entry: HistoryEntry): ProgressStore {
+  const existingIdx = store.history.findIndex((h) => h.id === entry.id);
+  const nextHistory =
+    existingIdx >= 0
+      ? store.history.map((h, i) => (i === existingIdx ? entry : h))
+      : [entry, ...store.history];
   const updated = touchStreak({
     ...store,
-    history: [entry, ...store.history].slice(0, 60),
+    history: nextHistory.slice(0, 60),
   });
   saveProgress(updated);
   return updated;
@@ -146,20 +205,10 @@ export function parseImportedProgress(raw: string): ProgressStore | null {
   try {
     const parsed = JSON.parse(raw) as { progress?: Partial<ProgressStore> } & Partial<ProgressStore>;
     const candidate = parsed.progress ?? parsed;
-    if (!candidate || typeof candidate !== 'object' || !candidate.items || typeof candidate.items !== 'object') {
+    if (!candidate || typeof candidate !== 'object' || !candidate.items || typeof candidate.items !== 'object' || Array.isArray(candidate.items)) {
       return null;
     }
-    return {
-      version: 1,
-      items: candidate.items,
-      cases: candidate.cases && typeof candidate.cases === 'object' ? candidate.cases : {},
-      flagged: Array.isArray(candidate.flagged) ? candidate.flagged.filter((x) => typeof x === 'string') : [],
-      history: Array.isArray(candidate.history) ? candidate.history.slice(0, 60) : [],
-      streak:
-        candidate.streak && typeof candidate.streak === 'object'
-          ? { lastDate: candidate.streak.lastDate ?? null, days: Number(candidate.streak.days) || 0 }
-          : { lastDate: null, days: 0 },
-    };
+    return normalizeStore(candidate);
   } catch {
     return null;
   }

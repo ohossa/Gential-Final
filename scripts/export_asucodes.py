@@ -197,6 +197,24 @@ def clean_note_expl(base: str, source_note: str | None = None) -> str:
     return s
 
 
+def resolve_clinical_route(code: str) -> tuple[str, int] | None:
+    # Lazy map mirroring integrate_genital_final_into_mug3.py (prevents ANY STI item from entering ch 209 Renal!)
+    routes = {
+        "Q1": ("microbiology", 2), "Q2": ("microbiology", 2), "Q3": ("microbiology", 2), "Q4": ("microbiology", 2),
+        "Q5": ("pharma", 5), "Q6": ("microbiology", 2), "Q7": ("pharma", 5), "Q8": ("microbiology", 2),
+        "Q9": ("microbiology", 2), "Q10": ("pharma", 5), "Q11": ("microbiology", 2), "Q12": ("microbiology", 2),
+        "Q13": ("parasitology", 2), "Q14": ("parasitology", 2), "Q15": ("parasitology", 2), "Q16": ("pharma", 5),
+        "Q17": ("microbiology", 2), "Q18": ("microbiology", 2), "Q19": ("microbiology", 2), "Q20": ("microbiology", 2),
+        "Q21": ("pharma", 5), "Q22": ("microbiology", 2), "Q23": ("microbiology", 2), "Q24": ("microbiology", 2),
+        "Q25": ("microbiology", 2), "Q26": ("microbiology", 2), "Q27": ("pharma", 5), "Q28": ("pharma", 5),
+        "Q29": ("microbiology", 3), "Q30": ("microbiology", 2), "Q31": ("microbiology", 2),
+        "A-M13": ("microbiology", 2), "A-M14": ("microbiology", 2),
+        "B-M13": ("parasitology", 2), "B-M14": ("pharma", 5),
+        "C-M13": ("microbiology", 3), "C-M14": ("pharma", 5),
+    }
+    return routes.get(code)
+
+
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     bank = json.loads(BANK_PATH.read_text(encoding="utf-8"))
@@ -211,6 +229,11 @@ def main() -> None:
         stem = strip_bold(item["question"])
         options = [strip_bold(o) for o in item["options"]]
         lec = infer_lecture(meta["id"], f"{item.get('topic', '')} {stem} {' '.join(options)} {item.get('explanation', '')}")
+        if raw_subj == "clinical":
+            routed = resolve_clinical_route(code)
+            if routed:
+                meta = SUBJECT_MAP[routed[0]]
+                lec = routed[1]
         expl = clean_note_expl(item.get("explanation") or f"Correct answer: {LETTERS[item['correctIndex']]} — {options[item['correctIndex']]}.", item.get("sourceNote"))
         questions.append({
             "chapterId": meta["chapterId"],
@@ -233,7 +256,13 @@ def main() -> None:
         stem = strip_bold(item["question"])
         model = strip_bold(item["modelAnswer"])
         lec = infer_lecture(meta["id"], f"{item.get('topic', '')} {stem} {model}")
-        expl_base = f"Key points ({item.get('marks')} Marks): {model}" if item.get("marks") else f"Model answer summary: {model}"
+        marks_val = item.get("marks")
+        marks_clean = int(marks_val) if isinstance(marks_val, (int, float)) and float(marks_val).is_integer() else marks_val
+        expl_base = (
+            f"Exam rubric ({marks_clean} {'mark' if marks_clean == 1 else 'marks'}) — compare your response against the reference answer above."
+            if marks_clean is not None
+            else "Exam rubric — compare your response against the reference answer above."
+        )
         expl = clean_note_expl(expl_base, item.get("sourceNote"))
         entry: dict[str, Any] = {
             "chapterId": meta["chapterId"],
@@ -262,7 +291,12 @@ def main() -> None:
             p_ans = strip_bold(p.get("answer") or p.get("modelAnswer") or "")
             p_prompt = strip_bold(p.get("prompt") or f"Part {p.get('label', idx)}")
             p_marks = p.get("marks")
-            sq_expl = f"Part {p.get('label', idx)} model key" + (f" ({p_marks} Marks)" if p_marks is not None else "") + f": {p_ans}"
+            pm_clean = int(p_marks) if isinstance(p_marks, (int, float)) and float(p_marks).is_integer() else p_marks
+            sq_expl = (
+                f"Part {p.get('label', idx)} rubric ({pm_clean} {'mark' if pm_clean == 1 else 'marks'}) — compare your response against the reference answer above."
+                if pm_clean is not None
+                else f"Part {p.get('label', idx)} rubric — compare your response against the reference answer above."
+            )
             sub_qs.append({
                 "type": "essay",
                 "text": f"Part {p.get('label', idx)}. {p_prompt}",
@@ -424,7 +458,7 @@ def main() -> None:
         "| Subject | Chapter ID | Total Items |",
         "| :--- | :---: | :---: |",
     ]
-    for s_key in ("Pathology", "Anatomy", "Pharmacology", "Physiology", "Microbiology", "Histology", "Parasitology", "Clinical"):
+    for s_key in ("Pathology", "Anatomy", "Pharmacology", "Physiology", "Microbiology", "Histology", "Parasitology"):
         cid = next(v["chapterId"] for v in SUBJECT_MAP.values() if v["display"] == s_key)
         header.append(f"| {s_key} | `{cid}` | {subj_counts[s_key]} |")
     header += ["", "---", ""]
@@ -439,10 +473,10 @@ Generated deterministically from `src/data/question-bank.json` via `python3 scri
 
 | File | Purpose |
 | :--- | :--- |
-| `{BATCH_NAME}` | Exact `asu.codes` Data Format v2 incoming batch JSON (`{{"moduleCode": "MUG-3", "questions": [...]}}`) containing **all 1,030 items** verbatim (zero duplicates removed). |
+| `{BATCH_NAME}` | Full `asu.codes` Data Format v2 incoming batch JSON (`{{"moduleCode": "MUG-3", "questions": [...]}}`) containing **all 1,030 items** (including the 37 Clinical STI MCQs routed directly to `Microbiology`/`Pharmacology`/`Parasitology` — zero `ch 209` Renal contamination). |
 | `FINAL_UROGENITAL_1_ALL_1030_QUESTIONS.md` | Complete human-readable list of all 1,030 questions, answers, explanations, model answers, case parts, and the 22-row 2019 Paper 2 Recall Tracker index. |
 
-## Exact Counts (1,030 Total — Zero Duplicates Stripped)
+## Exact Batch Counts (1,030 Total — Deduplicated During Integration)
 
 - **MCQs:** `{type_counts['mcq']}` (602 subject + 50 predicted + 42 across Mock Forms A/B/C)
 - **Essays:** `{type_counts['essay']}` (265 subject + 8 predicted + 42 across Mock Forms A/B/C)
@@ -450,26 +484,18 @@ Generated deterministically from `src/data/question-bank.json` via `python3 scri
 - **Chapter routing:** `{dict(sorted(ch_counts.items()))}`
 - **Subject breakdown:** `{dict(sorted(subj_counts.items()))}`
 
-## How to Import into `asu.codes` (`ASU-Medical-Portal`)
+## Deduplicated `MUG-3.json` Integration (Recommended)
 
-1. Copy `{BATCH_NAME}` into the `MUG-3` `_ready/` intake folder:
-
-```bash
-cp "exports/{BATCH_NAME}" \\
-  "/Users/omarhossa/Documents/Medcine ASU/ASU-Medical-Portal/data-format-v2/question-intake/year-3/semester-1/MUG-3 [Urogenital System]/_ready/"
-```
-
-2. Run `import-batch.ts` (note: `import-batch.ts` automatically detects and skips duplicates already present inside `MUG-3.json` and records every skipped/added item in `.import-report.json`):
+Do **not** blindly run `import-batch.ts` directly on the un-deduplicated 1,030-item batch. Use the deterministic integrator (`scripts/integrate_genital_final_into_mug3.py` + `scripts/audit_fixes.py`), which reads from the untouched pre-import backup, applies all 6-agent adversarial medical/taxonomy fixes, merges duplicates (`801` unique new additions, `229` dropped/merged, `1` weaker existing item retired, `2` misplaced existing items relocated → `MUG-3.json` **`3,347`** total), keeps `ch 209` (Renal Clinical) untouched at `10` items, and syncs `ch 301` Pathology to `15` lectures:
 
 ```bash
+python3 scripts/integrate_genital_final_into_mug3.py
 cd "/Users/omarhossa/Documents/Medcine ASU/ASU-Medical-Portal"
-npx tsx data-format-v2/scripts/import-batch.ts \\
-  "data-format-v2/question-intake/year-3/semester-1/MUG-3 [Urogenital System]/_ready/{BATCH_NAME}" \\
-  src/imports/year-3/semester-1/MUG-3.json
+node scripts/generate-bank-manifest.mjs
 npx tsx data-format-v2/scripts/validate-banks.ts src/imports/year-3/semester-1/MUG-3.json
 ```
 
-If you want to keep **even cross-chapter duplicates** during import, pass `--allow-cross-chapter-duplicates`.
+*(Note: `nextQuestionId()` in `ASU-Medical-Portal/data-format-v2/scripts/import-batch.ts` has also been fixed to scan globally across all chapters and reject non-numeric suffixes / `>9999` overflow.)*
 """
     README_PATH.write_text(readme, encoding="utf-8")
 

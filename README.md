@@ -1,6 +1,6 @@
 # FINAL UROGENITAL 1 — Interactive Study Portal
 
-A static, offline-capable web app for **Ain Shams University Faculty of Medicine (Year 3)** containing all **1,030 pure Genital System & Breast items** from `FINAL UROGENITAL 1 MCQ&ESSAY.pdf` (original compilation: **إعداد: زميلكم أمين محمد**) — zero Renal/Urinary Part 2 questions.
+A static web app with local-storage persistence for **Ain Shams University Faculty of Medicine (Year 3)** containing all **1,030 pure Genital System & Breast items** from `FINAL UROGENITAL 1 MCQ&ESSAY.pdf` (original compilation: **إعداد: زميلكم أمين محمد**) — zero Renal/Urinary Part 2 questions.
 
 - **Live Site (GitHub Pages):** https://ohossa.github.io/Gential-Final/
 - **Repository:** https://github.com/ohossa/Gential-Final
